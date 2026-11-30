@@ -9,6 +9,6 @@ lang: es
 
 ## ¿Qué es NOVA?
 
-[https://world.openfoodfacts.org/nova](https://fr.openfoodfacts.org/nova)
+[/nova](/nova)
 
 ---

@@ -11,7 +11,7 @@ lang: nl
 
 Het verwijderen van je account kan nu rechtstreeks via je voorkeuren.
 
-Na het inloggen op [https://world.openfoodfacts.org/](https://world.openfoodfacts.org/), klik je op je gebruikersnaam in de rechterbovenhoek en kies je Accountinstellingen. Dit opent je voorkeurenpagina. Scroll naar beneden op de pagina en klik op de actie "Gebruiker verwijderen".
+Na het inloggen op [Open Food Facts](/), klik je op je gebruikersnaam in de rechterbovenhoek en kies je Accountinstellingen. Dit opent je voorkeurenpagina. Scroll naar beneden op de pagina en klik op de actie "Gebruiker verwijderen".
 
 Lukt het niet om in te loggen (of je wachtwoord te resetten), neem dan contact op met dpo - at - [openfoodfacts.org](http://openfoodfacts.org) vanaf het e-mailadres waarmee je het account hebt geregistreerd.
 

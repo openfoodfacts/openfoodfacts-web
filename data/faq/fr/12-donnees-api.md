@@ -19,7 +19,7 @@ Open Food Facts ne contient que des informations sur les aliments emballés. Pou
 
   
 
-Remarque : la liste ci-dessous contient quelques-unes des principales bases de données nationales sur l'alimentation. Si vous pensez qu'une autre base de données devrait être incluse dans la liste, veuillez nous contacter à l'adresse suivante : [https://world.openfoodfacts.org/contact](https://world.openfoodfacts.org/contact)
+Remarque : la liste ci-dessous contient quelques-unes des principales bases de données nationales sur l'alimentation. Si vous pensez qu'une autre base de données devrait être incluse dans la liste, veuillez nous contacter à l'adresse suivante : [/contact](/contact)
 
   
 
@@ -87,11 +87,11 @@ La documentation de notre API : [https://openfoodfacts.github.io/api-documentati
 
   
 
-Les conditions d'utilisation d'Open Food Facts : [https://fr.openfoodfacts.org/terms-of-use](https://fr.openfoodfacts.org/terms-of-use)
+Les conditions d'utilisation d'Open Food Facts : [Terms of Use](/terms-of-use)
 
   
 
-Sur nos données : [https://fr.openfoodfacts.org/data](https://fr.openfoodfacts.org/data)
+Sur nos données : [Data](/data)
 
 ---
 
@@ -117,7 +117,7 @@ Toute la documentation sur l'utilisation de l'API peut être trouvée sur [la pa
 
   
 
-- La base de données Open Food Facts est disponible en données ouvertes sous *Open Database License* (ODbL), cf [https://world.openfoodfacts.org/terms-of-use](https://world.openfoodfacts.org/terms-of-use) pour les détails juridiques. Les deux conditions sont l'attribution et le partage. Si vous combinez les données d'Open Food Facts avec d'autres bases de données, l'ODbL exige que la base de données résultante soit également publiée en tant que données ouvertes. Cela signifie aussi que vous pouvez combiner les données uniquement avec des sources qui permettraient une telle redistribution.
+- La base de données Open Food Facts est disponible en données ouvertes sous *Open Database License* (ODbL), cf [Terms of Use](/terms-of-use) pour les détails juridiques. Les deux conditions sont l'attribution et le partage. Si vous combinez les données d'Open Food Facts avec d'autres bases de données, l'ODbL exige que la base de données résultante soit également publiée en tant que données ouvertes. Cela signifie aussi que vous pouvez combiner les données uniquement avec des sources qui permettraient une telle redistribution.
 
 - Vous devez toujours utiliser un *User-Agent* personnalisé lorsque vous effectuez des appels d'API pour identifier votre application.
 
@@ -139,12 +139,12 @@ Chaque fois qu'un produit est mis à jour, une nouvelle révision (chiffre crois
 
 Par exemple, pour obtenir la première révision (=première version du produit) de ce produit, utilisez
 
-[https://world.openfoodfacts.org/product/7623186089763/joghurt-baumnuss-migros?rev=1](https://world.openfoodfacts.org/product/7623186089763/joghurt-baumnuss-migros?rev=1).
+[/product/7623186089763/joghurt-baumnuss-migros?rev=1](/product/7623186089763/joghurt-baumnuss-migros?rev=1).
 
   
 
 De même, le paramètre rev peut être utilisé avec l'API :
 
-[https://world.openfoodfacts.org/api/v2/product/7623186089763?rev=1](https://world.openfoodfacts.org/api/v2/product/7623186089763?rev=1)
+[/api/v2/product/7623186089763?rev=1](/api/v2/product/7623186089763?rev=1)
 
 ---

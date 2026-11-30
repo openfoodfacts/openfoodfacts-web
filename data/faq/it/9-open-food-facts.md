@@ -27,7 +27,7 @@ Rendere i dati disponibili pubblicamente (il cosiddetto open data) permette a si
 
 ## Qual è il modello economico di Open Food Facts
 
-I collaboratori sono volontari. I loro contributi sono raccolti in un database aperto che può essere utilizzato da tutti e per tutti gli usi. (vedi le [Condizioni di riutilizzo](https://world.openfoodfacts.org/terms-of-use#reuse))  
+I collaboratori sono volontari. I loro contributi sono raccolti in un database aperto che può essere utilizzato da tutti e per tutti gli usi. (vedi le [Condizioni di riutilizzo](/terms-of-use#reuse))  
 
   
 
@@ -71,7 +71,7 @@ Infine, molti produttori ci inviano foto e dati sui loro prodotti utilizzando la
 
 ## Sono un produttore di prodotti alimentari, posso aggiungere i miei prodotti?
 
-Sì! L'unica condizione è accettare che i dati e le immagini siano resi disponibili con una licenza aperta. (vedere i [Termini di contribuzione](https://world.openfoodfacts.org/terms-of-use#contribution))  
+Sì! L'unica condizione è accettare che i dati e le immagini siano resi disponibili con una licenza aperta. (vedere i [Termini di contribuzione](/terms-of-use#contribution))  
 
   
 
@@ -103,7 +103,7 @@ Le scuole di programmazione (Simplon, Open Classrooms) hanno integrato Open Food
 
 ## Come posso sostenere Open Food Facts?
 
-Open Food Facts è un'associazione no-profit del 1901. Potete aiutarci [partecipando](https://fr-en.openfoodfacts.org/contribute) al progetto e sostenendoci finanziariamente con le vostre[ donazioni](https://www.helloasso.com/associations/open-food-facts/collectes/aidez-open-food-facts-a-ameliorer-l-alimentation-de-tous) (deducibili al 66%) e anche utilizzando il [motore di ricerca Lilo](https://www.lilo.org/fr/open-food-facts/?utm_source=open-food-facts).  
+Open Food Facts è un'associazione no-profit del 1901. Potete aiutarci [partecipando](/contribute) al progetto e sostenendoci finanziariamente con le vostre[ donazioni](/donate-to-open-food-facts) (deducibili al 66%) e anche utilizzando il [motore di ricerca Lilo](https://www.lilo.org/?utm_source=open-food-facts).  
 
   
 

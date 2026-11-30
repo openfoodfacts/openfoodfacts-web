@@ -17,7 +17,7 @@ The Nutri-Score, NOVA group and Green-Score (formerly Eco-Score) are calculated 
 
 The purpose of these indicators is to provide easy-to-understand information for the consumer.  
 
-The [NOVA group](https://world.openfoodfacts.org/nova) deals with the degree of food processing, the [Green-Score](https://world.openfoodfacts.org/green-score) (formerly Eco-Score) with environmental footprint, and the [Nutri-Score](https://world.openfoodfacts.org/nutriscore) with nutritional quality.
+The [NOVA group](/nova) deals with the degree of food processing, the [Green-Score](/green-score) (formerly Eco-Score) with environmental footprint, and the [Nutri-Score](/nutriscore) with nutritional quality.
 
 The 3 scores evaluate different dimensions. It is therefore not possible to compare them directly with each other.
 

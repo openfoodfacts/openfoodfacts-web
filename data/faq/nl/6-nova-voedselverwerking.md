@@ -16,6 +16,6 @@ NOVA is een wetenschappelijk classificatiesysteem ontwikkeld door onderzoekers v
 3. Bewerkte voedingsmiddelen
 4. Ultra-bewerkte voedingsmiddelen (UPF)
 
-Meer informatie vind je op [https://world.openfoodfacts.org/nova](https://world.openfoodfacts.org/nova).
+Meer informatie vind je op [/nova](/nova).
 
 ---

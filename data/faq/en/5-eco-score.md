@@ -15,7 +15,7 @@ The Green-Score is based on life cycle analysis (LCA) data produced by ADEME (th
 
 To this PEF score, bonuses and penalties are applied (certified organic or agroecological farming, raw ingredient geographic origins, impact on endangered biodiversity, and packaging recyclability) to calculate the final Green-Score grade from A to E.
 
-For more information, see the [Green-Score overview page](https://world.openfoodfacts.org/green-score) on Open Food Facts.
+For more information, see the [Green-Score overview page](/green-score) on Open Food Facts.
 
 ---
 
@@ -34,7 +34,7 @@ Detailed packaging composition is also essential: e.g. 1 plastic film to discard
 
 ## How are the values of the 15 environmental indicators combined?
 
-To learn more about the Life Cycle Assessment (LCA / PEF) system, you can consult the [Agribalyse documentation](https://doc.agribalyse.fr/documentation/methodologie-acv) and the [Open Food Facts Green-Score methodology](https://world.openfoodfacts.org/green-score).
+To learn more about the Life Cycle Assessment (LCA / PEF) system, you can consult the [Agribalyse documentation](https://doc.agribalyse.fr/documentation/methodologie-acv) and the [Open Food Facts Green-Score methodology](/green-score).
 
 ---
 

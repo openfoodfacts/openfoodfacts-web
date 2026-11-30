@@ -21,7 +21,7 @@ ingredientes, especies amenazadas, envasado) para calcular la puntuación ecoló
 
   
 
-Para más información, consulte la página de resumen [https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products](https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products) en Open Food Facts, así como en el sitio web del consorcio Eco-Score. (Presentación de Eco-Score [https://docs.score-environnemental.com/](https://docs.score-environnemental.com/))
+Para más información, consulte la página de resumen [/green-score](/green-score) en Open Food Facts, así como en el sitio web del consorcio Eco-Score. (Presentación de Eco-Score [https://docs.score-environnemental.com/](https://docs.score-environnemental.com/))
 
 ---
 

@@ -13,7 +13,7 @@ La suppression du compte se fait désormais directement dans vos préférences.
 
   
 
-Après vous être connecté sur [https://world-fr.openfoodfacts.org/](https://world-fr.openfoodfacts.org/), cliquez sur le nom d'utilisateur dans le coin supérieur droit, choisissez Paramètres du compte. Il ouvre votre page de préférences. Allez au bas de la page et utilisez l'action "supprimer l'utilisateur".
+Après vous être connecté sur [Open Food Facts](/), cliquez sur le nom d'utilisateur dans le coin supérieur droit, choisissez Paramètres du compte. Il ouvre votre page de préférences. Allez au bas de la page et utilisez l'action "supprimer l'utilisateur".
 
   
 

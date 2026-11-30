@@ -9,7 +9,7 @@ lang: en
 
 ## I have a question / claim about a product
 
-[https://world.openfoodfacts.org](https://world.openfoodfacts.org/) is a collaborative site created and fed by consumers to be able to decipher labels and compare products.   
+[Open Food Facts](/) is a collaborative site created and fed by consumers to be able to decipher labels and compare products.   
   
 
 For more information about a product or a claim, write to the manufacturer. We do not have contact information for manufacturers but they are most often on the packaging.  

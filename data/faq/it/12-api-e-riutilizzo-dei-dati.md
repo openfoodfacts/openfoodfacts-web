@@ -19,7 +19,7 @@ Open Food Facts contiene solo informazioni sugli alimenti confezionati. Per i va
 
   
 
-Nota: l'elenco seguente contiene alcuni dei più importanti database alimentari nazionali. Se ritenete che qualche altra banca dati debba essere inclusa nell'elenco, contattateci all'indirizzo: [https://world.openfoodfacts.org/contact](https://world.openfoodfacts.org/contact).
+Nota: l'elenco seguente contiene alcuni dei più importanti database alimentari nazionali. Se ritenete che qualche altra banca dati debba essere inclusa nell'elenco, contattateci all'indirizzo: [/contact](/contact).
 
   
 
@@ -85,10 +85,10 @@ La nostra documentazione API: [https://openfoodfacts.github.io/api-documentation
 
   
 
-Condizioni d'uso di Open Food Facts: [https://world.openfoodfacts.org/terms-of-use](https://world.openfoodfacts.org/terms-of-use)
+Condizioni d'uso di Open Food Facts: [Terms of Use](/terms-of-use)
 
   
 
-Sui nostri dati: [https://world.openfoodfacts.org/data](https://world.openfoodfacts.org/data)
+Sui nostri dati: [Data](/data)
 
 ---

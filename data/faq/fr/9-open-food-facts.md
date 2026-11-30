@@ -21,7 +21,7 @@ Rendre les données accessibles au public (ce qui est connu en tant que *donné
 
 ## Quel est le modèle économique d'Open Food Facts ?
 
-Les contributeurs sont des bénévoles. Leurs contributions sont rassemblées dans une base de données ouverte qui peut être utilisée par tout le monde et pour tous les usages. (voir les [Conditions de réutilisation](https://en.openfoodfacts.org/terms-of-use#reuse))
+Les contributeurs sont des bénévoles. Leurs contributions sont rassemblées dans une base de données ouverte qui peut être utilisée par tout le monde et pour tous les usages. (voir les [Conditions de réutilisation](/terms-of-use#reuse))
 
 Tout le monde (y compris mais sans s'y limiter les contributeurs et créateurs de Open Food Facts) peut ainsi redistribuer et / ou réutiliser les données pour construire des sites Web, des services, des logiciels, des applications mobiles, ou d'écrire des articles et réaliser des études. Ils sont libres de rendre le travail résultant librement disponible, ou de le vendre ou de le monétiser (par exemple avec des publicités), tant qu'ils respectent les conditions de réutilisation.
 
@@ -46,7 +46,7 @@ Si vous êtes un producteur, veuillez nous contacter à [producteurs@openfoodfa
 
 Si vous êtes un journaliste, veuillez nous contacter à [presse@openfoodfacts.org](mailto:presse@openfoodfacts.org).
 
-Sachez qu'[Open Food Facts est une base de données collaborative de produits alimentaires](https://fr.openfoodfacts.org/discover), nous ne vendons aucun produit et nous n'avons aucun lien avec leurs producteurs. Pour une question ou une réclamation sur un produit, vous devez écrire directement au producteur (adresse sur l'étiquette du produit).
+Sachez qu'[Open Food Facts est une base de données collaborative de produits alimentaires](/discover), nous ne vendons aucun produit et nous n'avons aucun lien avec leurs producteurs. Pour une question ou une réclamation sur un produit, vous devez écrire directement au producteur (adresse sur l'étiquette du produit).
 
 ---
 
@@ -62,7 +62,7 @@ Enfin, de nombreux producteurs nous envoient des photos et des données sur leur
 
 ## Je suis un fabricant de produits alimentaires, puis-je ajouter mes produits?
 
-Oui ! La seule condition est d'accepter que les données et les images soient disponibles sous licence ouverte. (voir les [Conditions de contribution ](https://en.openfoodfacts.org/terms-of-use#contribution))
+Oui ! La seule condition est d'accepter que les données et les images soient disponibles sous licence ouverte. (voir les [Conditions de contribution ](/terms-of-use#contribution))
 
 Nous avons développé une plateforme gratuite vous permettant d'importer facilement les photos et données de vos produits, peu importe la taille. Vous pourrez importer des données et graphiques exhaustifs et à jour dans Open Food Facts. Ces informations seront visibles dans plus de 100 autres applis nutritionnelles. De plus, la plateforme vous fournit des suggestions pour améliorer le Nutri-Score de vos produits. Contactez-nous pour discuter de la potentielle marche à suivre : [producteurs@openfoodfacts.org](mailto:producteurs@openfoodfacts.org)
 
@@ -84,7 +84,7 @@ Il serait trop long de citer toutes les organisations se reposant sur la platefo
 
 ## Comment soutenir Open Food Facts ?
 
-Open Food Facts est une association 1901 à but non lucratif. Vous pouvez nous aider en [participant au projet](https://fr.openfoodfacts.org/contribuer) et en nous soutenant financièrement [avec vos dons](https://www.helloasso.com/associations/open-food-facts/collectes/aidez-open-food-facts-a-ameliorer-l-alimentation-de-tous) (déductibles à 66%) et également en [utilisant le moteur de recherche Lilo](https://www.lilo.org/fr/open-food-facts/?utm_source=open-food-facts).  
+Open Food Facts est une association 1901 à but non lucratif. Vous pouvez nous aider en [participant au projet](/contribuer) et en nous soutenant financièrement [avec vos dons](/donate-to-open-food-facts) (déductibles à 66%) et également en [utilisant le moteur de recherche Lilo](https://www.lilo.org/?utm_source=open-food-facts).  
 **Merci beaucoup !**
 
 ---

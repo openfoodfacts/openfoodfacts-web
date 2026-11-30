@@ -17,7 +17,7 @@ That may depend on countries, if network is slow or expensive. anything above 50
 
 Open Food Facts contains only information about packaged food. For average values of produce (for example, tomatoes or bananas) and other food products, you can use one of the official national nutrition databases instead.
 
-**Note:** The list below contains some of the most important national food databases. If you think some other database should be included in the list, please contact us at: [https://world.openfoodfacts.org/contact](https://world.openfoodfacts.org/contact)
+**Note:** The list below contains some of the most important national food databases. If you think some other database should be included in the list, please contact us at: [/contact](/contact)
 
 **List of National Food Databases**
 
@@ -92,8 +92,8 @@ On Open Food Facts’ main page, at the top left corner of the screen, there’s
 You can also consult: 
 
 - Our API documentation:[ https://openfoodfacts.github.io/api-documentation/](https://openfoodfacts.github.io/api-documentation/)
-- Open Food Facts' Terms of Use:[ ](https://world.openfoodfacts.org/terms-of-use)[https://world.openfoodfacts.org/terms-of-use](https://world.openfoodfacts.org/terms-of-use)
-- On our data:[ https://world.openfoodfacts.org/data](https://world.openfoodfacts.org/data)
+- Open Food Facts' Terms of Use: [Terms of Use](/terms-of-use)
+- On our data:[ https://world.openfoodfacts.org/data](/data)
 
 ---
 
@@ -103,7 +103,7 @@ All the documentation about API usage can be found on the [API documentation pag
 
   
 
--  The Open Food Facts database is available as open data under the Open Database License (ODbL), see [https://world.openfoodfacts.org/terms-of-use](https://world.openfoodfacts.org/terms-of-use) for the legal details. The two conditions are attribution and share-alike. If you combine data from Open Food Facts with other databases, then the ODbL requires that the resulting database must be released as open data as well. It also means that you can combine the data only with sources that would allow such redistribution.
+-  The Open Food Facts database is available as open data under the Open Database License (ODbL), see [Terms of Use](/terms-of-use) for the legal details. The two conditions are attribution and share-alike. If you combine data from Open Food Facts with other databases, then the ODbL requires that the resulting database must be released as open data as well. It also means that you can combine the data only with sources that would allow such redistribution.
 
 - You must **always** use a custom User-Agent when performing API calls to identify your app.
 
@@ -125,12 +125,12 @@ Every time a product is updated, a new revision (increasing digit starting from 
 
 For example, to get the first revision (=first product version) of this product, use
 
-[https://world.openfoodfacts.org/product/7623186089763/joghurt-baumnuss-migros?rev=1](https://world.openfoodfacts.org/product/7623186089763/joghurt-baumnuss-migros?rev=1).
+[/product/7623186089763/joghurt-baumnuss-migros?rev=1](/product/7623186089763/joghurt-baumnuss-migros?rev=1).
 
   
 
 Similarly, the rev parameter can be used with the API:
 
-[https://world.openfoodfacts.org/api/v2/product/7623186089763?rev=1](https://world.openfoodfacts.org/api/v2/product/7623186089763?rev=1)
+[/api/v2/product/7623186089763?rev=1](/api/v2/product/7623186089763?rev=1)
 
 ---

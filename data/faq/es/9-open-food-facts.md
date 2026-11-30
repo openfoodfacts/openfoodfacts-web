@@ -57,7 +57,7 @@ Si eres un productor, por favor envíanos un correo electrónico a [producers@o
 
 Si eres un periodista, por favor envíanos un correo electrónico a [presse@openfoodfacts.org](mailto:presse@openfoodfacts.org).
 
-Tenga en cuenta que: [Open Food Facts es una base de datos colaborativa de productos alimenticios](https://es.openfoodfacts.org/discover), nosotros no vendemos ningún producto y no tenemos conexiones con sus productores. Para una pregunta o queja acerca de un producto, usted necesita escribir directamente al productor( la dirección está en la etiqueta del producto).
+Tenga en cuenta que: [Open Food Facts es una base de datos colaborativa de productos alimenticios](/discover), nosotros no vendemos ningún producto y no tenemos conexiones con sus productores. Para una pregunta o queja acerca de un producto, usted necesita escribir directamente al productor( la dirección está en la etiqueta del producto).
 
 ---
 
@@ -77,7 +77,7 @@ Por último, muchos productores nos envían fotos y datos sobre sus productos a 
 
 ## Soy fabricante de alimentos, ¿puedo añadir mis productos?
 
-Sí, la única condición es que acepte que los datos y las imágenes estén disponibles bajo una licencia abierta. (ver [Condiciones de contribución](https://world.openfoodfacts.org/terms-of-use#contribution))  
+Sí, la única condición es que acepte que los datos y las imágenes estén disponibles bajo una licencia abierta. (ver [Condiciones de contribución](/terms-of-use#contribution))  
 
   
 
@@ -109,7 +109,7 @@ Sería demasiado largo enumerar todas las organizaciones que confían en la plat
 
 ## ¿Cómo puedo apoyar a Open Food Facts?
 
-Open Food Facts es una asociación sin ánimo de lucro creada en 1901. Puedes ayudarnos [participando en el proyecto](https://fr-en.openfoodfacts.org/contribute) y apoyándonos económicamente con tus [donaciones](https://www.helloasso.com/associations/open-food-facts/collectes/aidez-open-food-facts-a-ameliorer-l-alimentation-de-tous) (66% deducible de impuestos) y también [utilizando el buscador Lilo.](https://www.lilo.org/fr/open-food-facts/?utm_source=open-food-facts)
+Open Food Facts es una asociación sin ánimo de lucro creada en 1901. Puedes ayudarnos [participando en el proyecto](/contribute) y apoyándonos económicamente con tus [donaciones](/donate-to-open-food-facts) (66% deducible de impuestos) y también [utilizando el buscador Lilo.](https://www.lilo.org/?utm_source=open-food-facts)
 
 **Muchas gracias.**
 

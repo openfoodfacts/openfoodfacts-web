@@ -19,7 +19,7 @@ Open Food Facts enthält nur Informationen über verpackte Lebensmittel. Für Du
 
   
 
-Hinweis: Die folgende Liste enthält einige der wichtigsten nationalen Lebensmitteldatenbanken. Wenn Sie der Meinung sind, dass eine andere Datenbank in die Liste aufgenommen werden sollte, kontaktieren Sie uns bitte unter: [https://world.openfoodfacts.org/contact](https://world.openfoodfacts.org/contact)
+Hinweis: Die folgende Liste enthält einige der wichtigsten nationalen Lebensmitteldatenbanken. Wenn Sie der Meinung sind, dass eine andere Datenbank in die Liste aufgenommen werden sollte, kontaktieren Sie uns bitte unter: [/contact](/contact)
 
   
 
@@ -80,7 +80,7 @@ Auf der Hauptseite von Open Food Facts befindet sich in der oberen linken Ecke d
 Sie können auch nachschlagen:
 
 - Unsere API-Dokumentation:[ https://openfoodfacts.github.io/api-documentation/](https://openfoodfacts.github.io/api-documentation/)
-- Öffnen Sie die Nutzungsbedingungen von Food Facts:[ ](https://world.openfoodfacts.org/terms-of-use)[https://world.openfoodfacts.org/terms-of-use](https://world.openfoodfacts.org/terms-of-use)
-- Über unsere Daten: [https://world.openfoodfacts.org/data](https://world.openfoodfacts.org/data)
+- Öffnen Sie die Nutzungsbedingungen von Food Facts: [Terms of Use](/terms-of-use)
+- Über unsere Daten: [Data](/data)
 
 ---

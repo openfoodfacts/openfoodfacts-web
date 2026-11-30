@@ -15,7 +15,7 @@ Le Green-Score s'appuie sur le calcul de l'analyse du cycle de vie produit par l
 
 À ce score PEF sont appliqués des bonus et malus (mode de production certifié ou bio, origine géographique des ingrédients, impact sur les espèces menacées et politique d'emballage) pour déterminer la note globale Green-Score (de A à E).
 
-Pour plus d'informations, consultez la [page consacrée au Green-Score](https://fr.openfoodfacts.org/green-score) sur Open Food Facts ainsi que le site de l'ADEME / Agribalyse.
+Pour plus d'informations, consultez la [page consacrée au Green-Score](/green-score) sur Open Food Facts ainsi que le site de l'ADEME / Agribalyse.
 
 ---
 
@@ -34,7 +34,7 @@ Il est également essentiel de renseigner la composition détaillée de l'emball
 
 ## Comment les valeurs des 15 indicateurs sont-elles combinées ?
 
-Pour mieux comprendre le système d'Analyse du Cycle de Vie (ACV / PEF), vous pouvez consulter la [documentation Agribalyse](https://doc.agribalyse.fr/documentation/methodologie-acv) ainsi que la [méthodologie détaillée du Green-Score](https://fr.openfoodfacts.org/green-score).
+Pour mieux comprendre le système d'Analyse du Cycle de Vie (ACV / PEF), vous pouvez consulter la [documentation Agribalyse](https://doc.agribalyse.fr/documentation/methodologie-acv) ainsi que la [méthodologie détaillée du Green-Score](/green-score).
 
 ---
 

@@ -19,7 +19,7 @@ Open Food Facts sólo contiene información sobre alimentos envasados. Para cono
 
   
 
-Nota: La siguiente lista contiene algunas de las bases de datos nacionales sobre alimentos más importantes. Si cree que debería incluirse en la lista alguna otra base de datos, póngase en contacto con nosotros en: [https://world.openfoodfacts.org/contact](https://world.openfoodfacts.org/contact)
+Nota: La siguiente lista contiene algunas de las bases de datos nacionales sobre alimentos más importantes. Si cree que debería incluirse en la lista alguna otra base de datos, póngase en contacto con nosotros en: [/contact](/contact)
 
   
 
@@ -83,9 +83,9 @@ También puede consultar;
 
 La documentación de nuestra API:[https://openfoodfacts.github.io/api-documentation/](https://openfoodfacts.github.io/api-documentation/)
 
-Condiciones de uso de Open Food Facts:[https://world.openfoodfacts.org/terms-of-use](https://world.openfoodfacts.org/terms-of-use)
+Condiciones de uso de Open Food Facts:[Terms of Use](/terms-of-use)
 
-Sobre nuestros datos:[https://world.openfoodfacts.org/data](https://world.openfoodfacts.org/data)
+Sobre nuestros datos:[Data](/data)
 
 ---
 
@@ -95,7 +95,7 @@ Toda la documentación sobre el uso de API se puede encontrar en [la página de 
 
   
 
-- La base de datos Open Food Facts está disponible como datos abiertos bajo la *Open Database License* (ODbL); consulte [https://world.openfoodfacts.org/terms-of-use](https://world.openfoodfacts.org/terms-of-use) para obtener detalles legales. Las dos condiciones son la atribución y la participación por igual. Si combina datos de Open Food Facts con otras bases de datos, la ODbL exige que la base de datos resultante también se publique como datos abiertos. También significa que puede combinar los datos sólo con fuentes que permitan dicha redistribución.
+- La base de datos Open Food Facts está disponible como datos abiertos bajo la *Open Database License* (ODbL); consulte [Terms of Use](/terms-of-use) para obtener detalles legales. Las dos condiciones son la atribución y la participación por igual. Si combina datos de Open Food Facts con otras bases de datos, la ODbL exige que la base de datos resultante también se publique como datos abiertos. También significa que puede combinar los datos sólo con fuentes que permitan dicha redistribución.
 
 - Siempre debes utilizar un *User-Agent* personalizado al realizar llamadas API para identificar su aplicación.
 

@@ -21,7 +21,7 @@ Herkunft der Inhaltsstoffe, gefährdete Arten, Verpackung), um den Eco-Score zu 
 
   
 
-Weitere Informationen finden Sie auf der Übersichtsseite [https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products](https://world.openfoodfacts.org/eco-score-the-environmental-impact-of-food-products) auf Open Food Facts sowie auf der Website des Eco-Score-Konsortiums. (Eco-Score-Präsentation [https://docs.score-environnemental.com/](https://docs.score-environnemental.com/))
+Weitere Informationen finden Sie auf der Übersichtsseite [/green-score](/green-score) auf Open Food Facts sowie auf der Website des Eco-Score-Konsortiums. (Eco-Score-Präsentation [https://docs.score-environnemental.com/](https://docs.score-environnemental.com/))
 
 ---
 

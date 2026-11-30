@@ -9,7 +9,7 @@ lang: de
 
 ## Ich habe eine Frage / Reklamation zu einem Produkt
 
-[https://de.openfoodfacts.org/](https://de.openfoodfacts.org/) ist eine gemeinschaftliche Website, die von Verbrauchern erstellt und gespeist wird, um Etiketten zu entziffern und Produkte zu vergleichen.
+[Open Food Facts](/) ist eine gemeinschaftliche Website, die von Verbrauchern erstellt und gespeist wird, um Etiketten zu entziffern und Produkte zu vergleichen.
 
   
 
@@ -17,7 +17,7 @@ Für weitere Informationen über ein Produkt oder eine Behauptung wenden Sie sic
 
   
 
-Wenn Sie uns helfen möchten, mehr Transparenz für Verbraucher wie Sie oder uns zu schaffen, können Sie unsere iPhone- oder Android-App verwenden, um Produkte hinzuzufügen: [https://de.openfoodfacts.org/open-food-facts-mobile-app](https://de.openfoodfacts.org/open-food-facts-mobile-app)
+Wenn Sie uns helfen möchten, mehr Transparenz für Verbraucher wie Sie oder uns zu schaffen, können Sie unsere iPhone- oder Android-App verwenden, um Produkte hinzuzufügen: [/open-food-facts-mobile-app](/open-food-facts-mobile-app)
 
   
 

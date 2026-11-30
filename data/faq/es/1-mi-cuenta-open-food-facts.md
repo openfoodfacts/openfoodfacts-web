@@ -13,7 +13,7 @@ La eliminación de la cuenta ahora ocurre directamente en sus preferencias.
 
   
 
-Después de iniciar sesión en [https://world-es.openfoodfacts.org/](https://world-es.openfoodfacts.org/), haga clic en el nombre de usuario en la esquina superior derecha, seleccione Parámetros de la cuenta. Abre su página de preferencias. Vaya al final de la página y use la acción "eliminar usuario".
+Después de iniciar sesión en [Open Food Facts](/), haga clic en el nombre de usuario en la esquina superior derecha, seleccione Parámetros de la cuenta. Abre su página de preferencias. Vaya al final de la página y use la acción "eliminar usuario".
 
   
 

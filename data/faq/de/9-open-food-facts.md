@@ -59,7 +59,7 @@ Wenn Sie Produzent sind, senden Sie uns bitte eine E-Mail an [producers@openfoo
 
 Wenn Sie Journalist sind, senden Sie uns bitte eine E-Mail an [presse@openfoodfacts.org](mailto:presse@openfoodfacts.org).
 
-Bitte beachten Sie: [Open Food Facts ist eine gemeinschaftlich zusammengetragene Datenbank von Lebensmitteln](https://de.openfoodfacts.org/discover), wir verkaufen keine Produkte und haben keine Verbindungen zu deren Herstellern. Für eine Frage oder Beschwerde über ein Produkt müssen Sie direkt an den Hersteller schreiben (Adresse auf dem Produktetikett).
+Bitte beachten Sie: [Open Food Facts ist eine gemeinschaftlich zusammengetragene Datenbank von Lebensmitteln](/discover), wir verkaufen keine Produkte und haben keine Verbindungen zu deren Herstellern. Für eine Frage oder Beschwerde über ein Produkt müssen Sie direkt an den Hersteller schreiben (Adresse auf dem Produktetikett).
 
 ---
 
@@ -79,7 +79,7 @@ Schließlich schicken uns viele Hersteller Fotos und Daten über ihre Produkte �
 
 ## Ich bin ein Lebensmittelhersteller, kann ich meine eigenen Produkte hinzufügen?
 
-Ja! Die einzige Bedingung ist, dass Sie akzeptieren, dass die Daten und Bilder unter einer offenen Lizenz zur Verfügung gestellt werden. (siehe die Beitragsbedingungen cf. [https://world.openfoodfacts.org/terms-of-use#contribution](https://world.openfoodfacts.org/terms-of-use#contribution))
+Ja! Die einzige Bedingung ist, dass Sie akzeptieren, dass die Daten und Bilder unter einer offenen Lizenz zur Verfügung gestellt werden. (siehe die Beitragsbedingungen cf. [/terms-of-use#contribution](/terms-of-use#contribution))
 
   
 
@@ -111,7 +111,7 @@ Es würde zu lange dauern, alle Organisationen aufzulisten, die sich auf die Ope
 
 ## Wie kann ich Open Food Facts unterstützen?
 
-Open Food Facts ist ein gemeinnütziger Verein von 1901. Sie können uns helfen, indem [Sie sich an dem Projekt ](https://support.openfoodfacts.org/help/en-gb/9-open-food-facts/32-how-can-i-support-open-food-facts#:~:text=participating%20in%20the%20project)beteiligen und uns finanziell mit [Ihren Spenden ](https://www.helloasso.com/associations/open-food-facts/collectes/aidez-open-food-facts-a-ameliorer-l-alimentation-de-tous)(66% absetzbar) und auch durch die Nutzung der [Lilo-Suchmaschine unterstützen.](https://www.lilo.org/fr/open-food-facts/?utm_source=open-food-facts)
+Open Food Facts ist ein gemeinnütziger Verein von 1901. Sie können uns helfen, indem [Sie sich an dem Projekt ](https://support.openfoodfacts.org/help/en-gb/9-open-food-facts/32-how-can-i-support-open-food-facts#:~:text=participating%20in%20the%20project)beteiligen und uns finanziell mit [Ihren Spenden ](/donate-to-open-food-facts)(66% absetzbar) und auch durch die Nutzung der [Lilo-Suchmaschine unterstützen.](https://www.lilo.org/?utm_source=open-food-facts)
 
 ---
 
