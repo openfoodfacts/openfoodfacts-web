@@ -17,7 +17,6 @@ Dicho esto, si desea ayudarnos a ofrecer más transparencia a los consumidores
 
 a los consumidores, puede utilizar nuestro iPhone, Android y
 
-Windows Phone para añadir productos:
 
 - [https://play.google.com/store/apps/details?id=org.openbeautyfacts.scanner](https://play.google.com/store/apps/details?id=org.openbeautyfacts.scanner)
 

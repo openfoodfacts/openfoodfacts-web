@@ -1,0 +1,905 @@
+<!-- no side column -->
+<!--
+  ============================================================================
+  Open Food Facts pour les Gouvernements, Agences de Santé Publique et Institutions Multilatérales
+  (lang/fr/texts/governments.html)
+  ============================================================================
+  Protected brand names (never translate):
+  Open Food Facts, Open Beauty Facts, Open Pet Food Facts, Open Prices,
+  Nutri-Score, Eco-Score, Green-Score, NOVA.
+  ============================================================================
+-->
+<style>
+  .off-gov-page {
+    --gov-espresso: #341100;
+    --gov-espresso-mid: #473526;
+    --gov-navy: #0f2942;
+    --gov-navy-dark: #091a2c;
+    --gov-navy-light: #eef4fa;
+    --gov-blue: #003399;
+    --gov-blue-light: #ebf3ff;
+    --gov-green: #1e7e45;
+    --gov-green-dark: #124e33;
+    --gov-green-light: #e8f5e9;
+    --gov-teal: #0e6b66;
+    --gov-teal-light: #e4f4f3;
+    --gov-orange: #d9531e;
+    --gov-orange-light: #fff3ec;
+    --gov-gold: #b45309;
+    --gov-gold-light: #fef3c7;
+    --gov-cream: #f9f8f6;
+    --gov-peach-tint: #ece0db;
+    --gov-border: #dbe3ec;
+    --gov-surface: #ffffff;
+    --gov-text-muted: #52606d;
+    --gov-radius-pill: 999px;
+    --gov-radius-card: 18px;
+    --gov-shadow-sm: 0 4px 14px rgba(15, 41, 66, 0.05);
+    --gov-shadow-md: 0 12px 32px rgba(15, 41, 66, 0.08);
+    font-family: "Plus Jakarta Sans", "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--gov-espresso);
+    max-width: 1240px;
+    margin: 0 auto 4rem auto;
+    padding: 0 1rem;
+    line-height: 1.65;
+    box-sizing: border-box;
+  }
+
+  .off-gov-page *,
+  .off-gov-page *::before,
+  .off-gov-page *::after {
+    box-sizing: border-box;
+  }
+
+  .off-gov-page h1,
+  .off-gov-page h2,
+  .off-gov-page h3,
+  .off-gov-page h4 {
+    color: var(--gov-navy-dark);
+    font-weight: 800;
+    line-height: 1.25;
+    margin-top: 0;
+  }
+
+  /* Cross-Portal Navigation Bar */
+  .off-gov-tier-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    background: var(--gov-cream);
+    border: 1px solid var(--gov-peach-tint);
+    border-radius: 16px;
+    padding: 0.75rem 1.15rem;
+    margin: 1.25rem 0 1.5rem 0;
+  }
+
+  .off-gov-tier-label {
+    font-size: 0.82rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--gov-espresso-mid);
+  }
+
+  .off-gov-tier-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .off-gov-tier-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.42rem 0.95rem;
+    border-radius: var(--gov-radius-pill);
+    font-size: 0.86rem;
+    font-weight: 700;
+    text-decoration: none !important;
+    background: #ffffff;
+    color: var(--gov-navy) !important;
+    border: 1px solid var(--gov-border);
+    transition: all 0.15s ease;
+  }
+
+  .off-gov-tier-link:hover {
+    border-color: var(--gov-navy);
+    background: var(--gov-navy-light);
+  }
+
+  .off-gov-tier-link.active {
+    background: var(--gov-navy);
+    color: #ffffff !important;
+    border-color: var(--gov-navy);
+  }
+
+  /* Hero */
+  .off-gov-hero {
+    background: linear-gradient(155deg, #ffffff 0%, var(--gov-navy-light) 55%, var(--gov-cream) 100%);
+    border: 1px solid var(--gov-border);
+    border-radius: 28px;
+    padding: clamp(2.25rem, 4.5vw, 3.75rem);
+    margin-bottom: 2.75rem;
+    box-shadow: var(--gov-shadow-md);
+    text-align: center;
+  }
+
+  .off-gov-badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+  }
+
+  .off-gov-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.4rem 1rem;
+    border-radius: var(--gov-radius-pill);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .off-gov-badge-navy {
+    background: var(--gov-navy);
+    color: #ffffff;
+  }
+
+  .off-gov-badge-green {
+    background: var(--gov-green-light);
+    color: var(--gov-green-dark);
+    border: 1px solid #bbf7d0;
+  }
+
+  .off-gov-badge-gold {
+    background: var(--gov-gold-light);
+    color: var(--gov-gold);
+    border: 1px solid #fde68a;
+  }
+
+  .off-gov-hero h1 {
+    font-size: clamp(2rem, 4.2vw, 3.25rem);
+    font-weight: 900;
+    letter-spacing: -0.025em;
+    margin-bottom: 0.85rem;
+    color: var(--gov-navy-dark);
+  }
+
+  .off-gov-subtitle {
+    font-size: clamp(1.1rem, 2vw, 1.38rem);
+    font-weight: 700;
+    color: var(--gov-orange);
+    max-width: 880px;
+    margin: 0 auto 1.15rem auto;
+  }
+
+  .off-gov-lead {
+    font-size: 1.05rem;
+    color: var(--gov-espresso-mid);
+    max-width: 900px;
+    margin: 0 auto 1.85rem auto;
+  }
+
+  .off-gov-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    justify-content: center;
+  }
+
+  .off-gov-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.5rem;
+    border-radius: var(--gov-radius-pill);
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none !important;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    cursor: pointer;
+  }
+
+  .off-gov-btn-primary {
+    background: var(--gov-navy);
+    color: #ffffff !important;
+    border: 2px solid var(--gov-navy);
+  }
+
+  .off-gov-btn-primary:hover {
+    background: var(--gov-navy-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(15, 41, 66, 0.22);
+  }
+
+  .off-gov-btn-secondary {
+    background: #ffffff;
+    color: var(--gov-navy-dark) !important;
+    border: 2px solid var(--gov-border);
+  }
+
+  .off-gov-btn-secondary:hover {
+    border-color: var(--gov-navy);
+    background: var(--gov-navy-light);
+  }
+
+  /* Stats */
+  .off-gov-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 1rem;
+    margin-top: 2.25rem;
+  }
+
+  .off-gov-stat {
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid var(--gov-border);
+    border-radius: 16px;
+    padding: 1.1rem 0.9rem;
+    text-align: center;
+    box-shadow: var(--gov-shadow-sm);
+  }
+
+  .off-gov-stat-val {
+    display: block;
+    font-size: 1.7rem;
+    font-weight: 900;
+    color: var(--gov-navy);
+    line-height: 1.15;
+    margin-bottom: 0.25rem;
+  }
+
+  .off-gov-stat-lbl {
+    font-size: 0.84rem;
+    color: var(--gov-text-muted);
+    font-weight: 600;
+  }
+
+  /* Sections */
+  .off-gov-section {
+    margin: 3.5rem 0;
+  }
+
+  .off-gov-sec-head {
+    text-align: center;
+    max-width: 840px;
+    margin: 0 auto 2.15rem auto;
+  }
+
+  .off-gov-kicker {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--gov-navy);
+    background: var(--gov-navy-light);
+    padding: 0.3rem 0.9rem;
+    border-radius: var(--gov-radius-pill);
+    margin-bottom: 0.75rem;
+  }
+
+  .off-gov-sec-head h2 {
+    font-size: clamp(1.65rem, 3vw, 2.3rem);
+    margin-bottom: 0.65rem;
+  }
+
+  .off-gov-sec-head p {
+    color: var(--gov-text-muted);
+    font-size: 1.02rem;
+    margin: 0;
+  }
+
+  /* Callout Quote / Bermuda Box */
+  .off-gov-callout {
+    background: linear-gradient(135deg, var(--gov-navy-dark) 0%, var(--gov-navy) 100%);
+    color: #ffffff;
+    border-radius: 22px;
+    padding: clamp(1.5rem, 3.5vw, 2.5rem);
+    margin: 2rem 0;
+    box-shadow: var(--gov-shadow-md);
+  }
+
+  .off-gov-callout h3 {
+    color: #ffffff;
+    font-size: 1.3rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .off-gov-callout p {
+    color: rgba(255, 255, 255, 0.92);
+    margin: 0;
+    font-size: 0.98rem;
+  }
+
+  /* Grids & Cards */
+  .off-gov-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.35rem;
+  }
+
+  .off-gov-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .off-gov-card {
+    background: var(--gov-surface);
+    border: 1px solid var(--gov-border);
+    border-radius: var(--gov-radius-card);
+    padding: 1.6rem;
+    box-shadow: var(--gov-shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .off-gov-card-navy { border-top: 4px solid var(--gov-navy); }
+  .off-gov-card-green { border-top: 4px solid var(--gov-green); }
+  .off-gov-card-orange { border-top: 4px solid var(--gov-orange); }
+  .off-gov-card-teal { border-top: 4px solid var(--gov-teal); }
+
+  .off-gov-card-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    background: var(--gov-cream);
+    border: 1px solid var(--gov-peach-tint);
+  }
+
+  .off-gov-card h3 {
+    font-size: 1.18rem;
+    margin: 0.2rem 0 0 0;
+  }
+
+  .off-gov-card p {
+    margin: 0;
+    color: var(--gov-espresso-mid);
+    font-size: 0.95rem;
+  }
+
+  .off-gov-card ul {
+    margin: 0.35rem 0 0 0;
+    padding-left: 1.2rem;
+    color: var(--gov-espresso-mid);
+    font-size: 0.93rem;
+  }
+
+  .off-gov-card li {
+    margin-bottom: 0.35rem;
+  }
+
+  /* Policy Table */
+  .off-gov-table-wrap {
+    overflow-x: auto;
+    margin-top: 1.75rem;
+    border: 1px solid var(--gov-border);
+    border-radius: 16px;
+    box-shadow: var(--gov-shadow-sm);
+    background: #ffffff;
+  }
+
+  .off-gov-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.94rem;
+  }
+
+  .off-gov-table th {
+    background: var(--gov-navy);
+    color: #ffffff;
+    font-weight: 800;
+    padding: 1rem 1.15rem;
+    border-bottom: 1px solid var(--gov-border);
+  }
+
+  .off-gov-table td {
+    padding: 1rem 1.15rem;
+    border-bottom: 1px solid var(--gov-border);
+    color: var(--gov-espresso-mid);
+    vertical-align: top;
+  }
+
+  .off-gov-table tr:last-child td {
+    border-bottom: none;
+  }
+
+  /* Timeline strip */
+  .off-gov-timeline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.9rem;
+    margin-top: 1.5rem;
+  }
+
+  .off-gov-mile {
+    background: var(--gov-cream);
+    border: 1px solid var(--gov-peach-tint);
+    border-radius: 14px;
+    padding: 1rem;
+  }
+
+  .off-gov-mile-year {
+    display: inline-block;
+    font-size: 0.82rem;
+    font-weight: 900;
+    color: #ffffff;
+    background: var(--gov-orange);
+    padding: 0.15rem 0.6rem;
+    border-radius: var(--gov-radius-pill);
+    margin-bottom: 0.45rem;
+  }
+
+  .off-gov-mile h4 {
+    font-size: 0.98rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .off-gov-mile p {
+    font-size: 0.85rem;
+    color: var(--gov-text-muted);
+    margin: 0;
+  }
+
+  /* Testimonials */
+  .off-gov-quote-card {
+    background: var(--gov-cream);
+    border: 1px solid var(--gov-peach-tint);
+    border-left: 5px solid var(--gov-green);
+    border-radius: 16px;
+    padding: 1.5rem;
+  }
+
+  .off-gov-quote-card blockquote {
+    margin: 0 0 0.85rem 0;
+    font-style: italic;
+    color: var(--gov-espresso);
+    font-size: 0.98rem;
+  }
+
+  .off-gov-quote-author {
+    font-weight: 800;
+    font-size: 0.9rem;
+    color: var(--gov-navy-dark);
+  }
+
+  /* Multi-level Governance Portal Cards */
+  .off-gov-portal-banner {
+    background: linear-gradient(135deg, var(--gov-blue-light) 0%, var(--gov-green-light) 100%);
+    border: 1px solid var(--gov-border);
+    border-radius: 24px;
+    padding: clamp(1.75rem, 3.5vw, 2.75rem);
+  }
+</style>
+
+<div class="off-gov-page">
+  <!-- MULTI-LEVEL PUBLIC SECTOR NAVIGATION -->
+  <nav class="off-gov-tier-nav" aria-label="Portails secteur public">
+    <span class="off-gov-tier-label">🏛️ Portails Secteur Public &amp; Politiques Publiques&nbsp;:</span>
+    <div class="off-gov-tier-links">
+      <a class="off-gov-tier-link active" href="/governments">
+        <span aria-hidden="true">🌐</span> Gouvernements &amp; Ministères
+      </a>
+      <a class="off-gov-tier-link" href="/europe">
+        <span aria-hidden="true">🇪🇺</span> Portail Union européenne (27 États membres)
+      </a>
+      <a class="off-gov-tier-link" href="/local-governments">
+        <span aria-hidden="true">🏙️</span> Collectivités territoriales &amp; Villes
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="off-gov-hero" aria-labelledby="gov-hero-title">
+    <div class="off-gov-badge-row">
+      <span class="off-gov-badge off-gov-badge-navy">🏛️ Note d’orientation &amp; Guide exécutif</span>
+      <span class="off-gov-badge off-gov-badge-green">✔ Bien Public Numérique reconnu par l’ONU</span>
+      <span class="off-gov-badge off-gov-badge-gold">⚡ Infrastructure Numérique Critique (CDI)</span>
+    </div>
+    <h1 id="gov-hero-title">Open Food Facts pour les Gouvernements &amp; Agences de Santé Publique</h1>
+    <p class="off-gov-subtitle">
+      Agir à grande échelle sur les impacts sanitaires, environnementaux et socio-économiques du système alimentaire — et reconnaître Open Food Facts comme Infrastructure Numérique Critique
+    </p>
+    <p class="off-gov-lead">
+      Construit par une communauté mondiale de plus de 25 000 contributeurs et documentant près de <strong>5 millions de produits alimentaires dans plus de 180 pays</strong>, Open Food Facts constitue le socle de données ouvertes qui alimente la veille sanitaire, l’épidémiologie nutritionnelle, l’étiquetage nutritionnel (Nutri-Score, Nutri-Mark), la transition écologique (Green-Score / Eco-Score), le suivi de l’ultra-transformation (NOVA) et la transparence des prix (Open Prices).
+    </p>
+    <div class="off-gov-cta-row">
+      <a class="off-gov-btn off-gov-btn-primary" href="#collaboration-programs">
+        <span aria-hidden="true">🤝</span> Programmes nationaux de collaboration
+      </a>
+      <a class="off-gov-btn off-gov-btn-secondary" href="#policy-brief-cdi">
+        <span aria-hidden="true">📜</span> Note politique&nbsp;: Infrastructure Numérique Critique
+      </a>
+      <a class="off-gov-btn off-gov-btn-secondary" href="#policy-roadmap">
+        <span aria-hidden="true">🧭</span> Feuille de route en 3 étapes
+      </a>
+    </div>
+
+    <div class="off-gov-stats">
+      <div class="off-gov-stat">
+        <span class="off-gov-stat-val">~5M</span>
+        <span class="off-gov-stat-lbl">Produits alimentaires dans 180+ pays</span>
+      </div>
+      <div class="off-gov-stat">
+        <span class="off-gov-stat-val">4M+/mois</span>
+        <span class="off-gov-stat-lbl">Scans de produits par mois</span>
+      </div>
+      <div class="off-gov-stat">
+        <span class="off-gov-stat-val">600–900+</span>
+        <span class="off-gov-stat-lbl">Publications scientifiques citant ou utilisant nos données</span>
+      </div>
+      <div class="off-gov-stat">
+        <span class="off-gov-stat-val">2 700+</span>
+        <span class="off-gov-stat-lbl">Marques partageant leurs données sur la Plateforme Pro</span>
+      </div>
+      <div class="off-gov-stat">
+        <span class="off-gov-stat-val">300+</span>
+        <span class="off-gov-stat-lbl">Applications, portails et projets réutilisateurs</span>
+      </div>
+      <div class="off-gov-stat">
+        <span class="off-gov-stat-val">ODD 3, 12, 13</span>
+        <span class="off-gov-stat-lbl">Santé, Consommation responsable &amp; Climat</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRACK RECORD & MILESTONES -->
+  <section class="off-gov-section" aria-labelledby="gov-story-title">
+    <div class="off-gov-sec-head">
+      <span class="off-gov-kicker">Impact démontré en santé publique</span>
+      <h2 id="gov-story-title">De la publication scientifique au déploiement de politiques nationales</h2>
+      <p>
+        Les pathologies liées à l’alimentation représentent un coût budgétaire massif pour les États (50 Mds €/an en France pour l’Assurance Maladie, 54 Mds £/an au Royaume-Uni dont 6,1 Mds £ pour le NHS). Depuis 2012, Open Food Facts traduit la recherche scientifique en outils numériques opérationnels pour les citoyens, les producteurs et les ministères.
+      </p>
+    </div>
+
+    <div class="off-gov-timeline">
+      <div class="off-gov-mile">
+        <span class="off-gov-mile-year">2012</span>
+        <h4>Création de l’association</h4>
+        <p>Lancement de l’association loi 1901 indépendante Open Food Facts.</p>
+      </div>
+      <div class="off-gov-mile">
+        <span class="off-gov-mile-year">2015</span>
+        <h4>Pionnier du Nutri-Score</h4>
+        <p>Premier calcul et affichage à grande échelle du score nutritionnel à 5 couleurs.</p>
+      </div>
+      <div class="off-gov-mile">
+        <span class="off-gov-mile-year">2018</span>
+        <h4>Classification NOVA</h4>
+        <p>Identification systématique des aliments ultra-transformés.</p>
+      </div>
+      <div class="off-gov-mile">
+        <span class="off-gov-mile-year">2021</span>
+        <h4>Green-Score / Eco-Score</h4>
+        <p>Score environnemental fondé sur les 2 500+ modèles ACV ouverts Agribalyse (ADEME/INRAE).</p>
+      </div>
+      <div class="off-gov-mile">
+        <span class="off-gov-mile-year">2023</span>
+        <h4>Emballages &amp; Traçabilité</h4>
+        <p>Collecte granulaire des emballages, codes d’usines et alertes sanitaires.</p>
+      </div>
+      <div class="off-gov-mile">
+        <span class="off-gov-mile-year">2024–2026</span>
+        <h4>Open Prices &amp; Programmes États</h4>
+        <p>Base mondiale ouverte des prix alimentaires et déploiements gouvernementaux sur mesure.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NATIONAL COLLABORATION OPPORTUNITIES -->
+  <section id="collaboration-programs" class="off-gov-section" aria-labelledby="gov-collab-title">
+    <div class="off-gov-sec-head">
+      <span class="off-gov-kicker">Capacités souveraines clés en main</span>
+      <h2 id="gov-collab-title">Opportunités de collaboration pour les ministères et agences nationales</h2>
+      <p>
+        Plutôt que de financer des silos propriétaires coûteux, les gouvernements s’appuient sur l’infrastructure mutualisée d’Open Food Facts pour déployer rapidement des dispositifs adaptés à leur réglementation, leurs langues et leurs priorités sanitaires.
+      </p>
+    </div>
+
+    <div class="off-gov-grid-2">
+      <article class="off-gov-card off-gov-card-orange">
+        <div class="off-gov-card-icon" aria-hidden="true">🏷️</div>
+        <h3>1. Déploiement &amp; simulation de scores nutritionnels (Nutri-Score, Nutri-Mark)</h3>
+        <p>
+          Depuis plus de 10 ans, Open Food Facts calcule le Nutri-Score sur des millions de produits — contribuant à 97 % de notoriété et 56 % d’impact sur l’acte d’achat (Kantar 2024) — et a modélisé l’impact du nouvel algorithme Nutri-Score v2 pour <strong>Santé publique France</strong> (87,5 % des produits ultra-transformés désormais classés C, D ou E).
+        </p>
+        <ul>
+          <li><strong>Adaptation aux référentiels nationaux (ex. projet Nutri-Mark à Abu Dhabi / Émirats arabes unis)&nbsp;:</strong> adaptation des analyseurs d’ingrédients (arabe/RTL), modèles d’IA et calcul immédiat sur les produits locaux et importés.</li>
+          <li><strong>Messages de santé publique contextualisés&nbsp;:</strong> intégration des recommandations officielles du ministère ou du QCC directement dans l’application mobile (ou via une application nationale co-marquée).</li>
+        </ul>
+      </article>
+
+      <article class="off-gov-card off-gov-card-green">
+        <div class="off-gov-card-icon" aria-hidden="true">🏭</div>
+        <h3>2. Plateforme Pro nationale &amp; Observatoire des reformulations</h3>
+        <p>
+          Initialement soutenue par Santé publique France, la <a href="https://world.pro.openfoodfacts.org" target="_blank" rel="noopener">Plateforme Pro Open Food Facts</a> offre un espace gratuit et confidentiel où <strong>plus de 2 700 marques</strong> importent leurs données (Excel, EQUADIS, AGENA3000 ou connecteurs dédiés) et reçoivent des pistes automatiques d’amélioration nutritionnelle.
+        </p>
+        <ul>
+          <li><strong>Transmission simplifiée aux autorités&nbsp;:</strong> partage optionnel direct des données des producteurs (notamment PME) vers les ministères.</li>
+          <li><strong>Observatoire automatique de l’évolution de l’offre&nbsp;:</strong> suivi longitudinal des reformulations (ex. baisse du sucre dans le top 100 des sodas) et comparaison internationale des recettes (ex. teneur en fruits d’un même soda variant de 12 % en Italie et 8 % au Portugal à 3 % en Serbie et 0 % à La Réunion).</li>
+        </ul>
+      </article>
+
+      <article class="off-gov-card off-gov-card-navy">
+        <div class="off-gov-card-icon" aria-hidden="true">🛡️</div>
+        <h3>3. Sécurité sanitaire, traçabilité des usines &amp; signalements citoyens</h3>
+        <p>
+          Reliez chaque code-barres aux registres officiels de sécurité alimentaire pour protéger les consommateurs&nbsp;:
+        </p>
+        <ul>
+          <li><strong>Cartographie des codes d’établissements&nbsp;:</strong> prise en charge des estampilles sanitaires européennes (codes emballeurs CE), des codes USDA et des référentiels nationaux (viandes, volailles, produits laitiers).</li>
+          <li><strong>Rappels produits &amp; signalement direct&nbsp;:</strong> affichage immédiat des rappels sanitaires au scan et signalement d’anomalies par les citoyens (comme l’intégration avec <strong>SignalConso</strong> en France).</li>
+        </ul>
+      </article>
+
+      <article class="off-gov-card off-gov-card-teal">
+        <div class="off-gov-card-icon" aria-hidden="true">🔬</div>
+        <h3>4. Programme Open Science, Scan Parties &amp; Open Prices</h3>
+        <p>
+          Mutualisez les outils de recherche et d’observation à l’échelle internationale&nbsp;:
+        </p>
+        <ul>
+          <li><strong>Constitution accélérée de bases nationales&nbsp;:</strong> mobilisation d’universités, fondations et citoyens équipés de nos outils d’IA (expérience réussie avec l’EREN en France, l’Université de Liège en Belgique, la Fondation Franco-Mexicaine au Mexique, et +26 % de produits aux Émirats arabes unis en quelques mois).</li>
+          <li><strong>Observatoire des prix alimentaires (<a href="https://prices.openfoodfacts.org" target="_blank" rel="noopener">Open Prices</a>)&nbsp;:</strong> suivi ouvert de l’inflation et des écarts de prix via photos de rayons, tickets de caisse anonymisés et exports RGPD.</li>
+        </ul>
+      </article>
+    </div>
+
+    <!-- Testimonials -->
+    <div class="off-gov-grid-2" style="margin-top: 1.5rem;">
+      <div class="off-gov-quote-card">
+        <blockquote>
+          «&nbsp;Open Food Facts est un outil essentiel pour la recherche et l’action en santé publique afin d’aider les consommateurs dans leurs choix alimentaires tout en permettant aux chercheurs de faire progresser les connaissances utiles à la santé publique&nbsp;! Nous avons tous besoin d’Open Food Facts.&nbsp;»
+        </blockquote>
+        <div class="off-gov-quote-author">
+          — Pr Serge Hercberg, créateur du Nutri-Score &amp; ancien président du Programme National Nutrition Santé (PNNS)
+        </div>
+      </div>
+      <div class="off-gov-quote-card">
+        <blockquote>
+          «&nbsp;Le Mexique connaît une très forte prévalence de l’obésité... Open Food Facts nous a permis, avec des ressources limitées et en un temps record, de lancer une base de données nutritionnelle susceptible de faire une différence vitale et d’étudier le Nutri-Score au Mexique.&nbsp;»
+        </blockquote>
+        <div class="off-gov-quote-author">
+          — Pr J. Armando Barriguete, président de la Fundación Franco-Mexicana para la Medicina IAP
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POLICY BRIEF: CRITICAL DIGITAL INFRASTRUCTURE -->
+  <section id="policy-brief-cdi" class="off-gov-section" aria-labelledby="gov-cdi-title">
+    <div class="off-gov-sec-head">
+      <span class="off-gov-kicker">Note d’orientation pour les États et institutions multilatérales</span>
+      <h2 id="gov-cdi-title">Reconnaître Open Food Facts comme Infrastructure Numérique Critique (CDI)</h2>
+      <p>
+        Open Food Facts agit comme une infrastructure d’intérêt général soutenant des fonctions essentielles de santé, d’environnement et de protection économique. Pourtant, malgré sa reconnaissance comme <strong>Bien Public Numérique (DPG) par l’ONU</strong>, ce commun fait face à un sous-financement structurel et à des pressions d’extraction commerciale que les cadres politiques actuels ne corrigent pas.
+      </p>
+    </div>
+
+    <div class="off-gov-callout">
+      <h3>🧬 Prévenir l’enclosure&nbsp;: pourquoi les données alimentaires doivent rester un bien public</h3>
+      <p>
+        À la fin des années 1990, des entreprises privées ont tenté de breveter des fragments du génome humain et d’enfermer les données génomiques derrière des accès payants. Un consortium public international a contré cette enclosure grâce aux <strong>Principes des Bermudes</strong>, imposant la publication quotidienne ouverte des séquences et générant d’immenses retombées scientifiques et économiques. Aujourd’hui, les données sur les produits alimentaires font face au même risque d’accaparement par des courtiers de données propriétaires. Maintenir les données nutritionnelles et environnementales ouvertes en permanence garantit que les politiques de santé publique et de climat reposent sur des faits vérifiables et partagés.
+      </p>
+    </div>
+
+    <!-- 3 Structural Pressures -->
+    <h3 style="font-size: 1.35rem; margin: 2rem 0 1rem 0;">Trois pressions structurelles qui menacent le commun des données alimentaires</h3>
+    <div class="off-gov-grid-3">
+      <article class="off-gov-card off-gov-card-orange">
+        <h3>1. Extractivisme commercial &amp; IA</h3>
+        <p>
+          Des développeurs d’IA commerciale, agrégateurs et applications à but lucratif exploitent massivement notre base ouverte (ODbL) sans contribuer à l’infrastructure ni à la communauté qui la maintient — tandis que les risques d’écoblanchiment (greenwashing) alourdissent les coûts de serveurs et de modération.
+        </p>
+      </article>
+      <article class="off-gov-card off-gov-card-navy">
+        <h3>2. Privatisation &amp; dépendance</h3>
+        <p>
+          La dépendance envers quelques bases propriétaires fermées enferme les ministères, agences sanitaires et chercheurs dans des coûts de licence récurrents, des méthodologies opaques et des restrictions de réutilisation scientifique.
+        </p>
+      </article>
+      <article class="off-gov-card off-gov-card-teal">
+        <h3>3. Érosion de la mémoire alimentaire</h3>
+        <p>
+          Face aux reformulations constantes et à la «&nbsp;shrinkflation&nbsp;», l’absence d’archives historiques publiques provoque une amnésie institutionnelle empêchant d’évaluer l’efficacité réelle des politiques nutritionnelles dans le temps.
+        </p>
+      </article>
+    </div>
+
+    <div class="off-gov-table-wrap">
+      <table class="off-gov-table">
+        <thead>
+          <tr>
+            <th>Pression structurelle</th>
+            <th>Conséquence pour l’intérêt général</th>
+            <th>Angle mort des politiques actuelles</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Extractivisme commercial / IA et manipulation</strong></td>
+            <td>Hausse des coûts serveurs et modération (4M+ scans/mois), passagers clandestins commerciaux/IA, risques de greenwashing et épuisement bénévole.</td>
+            <td>Absence de règles légales ou techniques de réciprocité et de protection du socle d’infrastructure.</td>
+          </tr>
+          <tr>
+            <td><strong>Privatisation et verrouillage fournisseur</strong></td>
+            <td>Dépendance technologique, perte de souveraineté réglementaire, méthodologies opaques et recherche publique entravée.</td>
+            <td>Les marchés publics et financements de recherche privilégient encore par défaut des bases propriétaires fermées.</td>
+          </tr>
+          <tr>
+            <td><strong>Dégradation numérique et perte de mémoire</strong></td>
+            <td>Amnésie institutionnelle sur les reformulations et les prix, fragmentation des données et gaspillage budgétaire en audits ponctuels redondants.</td>
+            <td>Absence de financement pérenne de la maintenance, de l’archivage longitudinal et de standards ouverts obligatoires.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- CRITERIA FOR CDI & SOVEREIGN ROI -->
+  <section class="off-gov-section" aria-labelledby="gov-criteria-title">
+    <div class="off-gov-sec-head">
+      <span class="off-gov-kicker">Critères de qualification &amp; Retour sur investissement</span>
+      <h2 id="gov-criteria-title">Pourquoi Open Food Facts répond aux critères CDI et génère un fort rendement public</h2>
+      <p>
+        Open Food Facts remplit les trois critères rigoureux définissant une Infrastructure Numérique Critique tout en agissant comme un catalyseur économique souverain.
+      </p>
+    </div>
+
+    <div class="off-gov-grid-3">
+      <article class="off-gov-card off-gov-card-green">
+        <div class="off-gov-card-icon" aria-hidden="true">🏛️</div>
+        <h3>1. Contextuellement irremplaçable</h3>
+        <p>
+          Toute interruption d’Open Food Facts affecterait immédiatement la recherche épidémiologique, le déploiement des scores nutritionnels et environnementaux, le journalisme d’investigation et des centaines d’applications dans le monde.
+        </p>
+      </article>
+      <article class="off-gov-card off-gov-card-navy">
+        <div class="off-gov-card-icon" aria-hidden="true">🔓</div>
+        <h3>2. Structurellement non-exclusif</h3>
+        <p>
+          Conçu sur des standards ouverts, des logiciels libres et des licences ouvertes (ODbL pour les données, CC BY-SA pour les photos) empêchant juridiquement et techniquement toute appropriation privée.
+        </p>
+      </article>
+      <article class="off-gov-card off-gov-card-orange">
+        <div class="off-gov-card-icon" aria-hidden="true">🛡️</div>
+        <h3>3. Gouverné dans l’intérêt général</h3>
+        <p>
+          Piloté par une association à but non lucratif <strong>strictement indépendante de l’industrie agroalimentaire</strong> (refusant tout financement d’industriels de l’alimentaire), garantissant l’absence de conflit d’intérêts.
+        </p>
+      </article>
+    </div>
+
+    <div class="off-gov-grid-2" style="margin-top: 1.5rem;">
+      <article class="off-gov-card" style="background: var(--gov-orange-light); border-color: #fed7aa;">
+        <h3>⚠️ Combler le déficit de financement du socle (~170 000 €+/an)</h3>
+        <p>
+          Près de <strong>95 % des subventions existantes</strong> sont fléchées vers de nouvelles fonctionnalités ou des projets ponctuels — et non vers les serveurs, bases de données, sauvegardes, sécurité et ingénierie de cœur indispensables pour maintenir près de 5 millions de produits et 4M+ de scans mensuels (~170 000 €+/an pour la seule infrastructure de base).
+        </p>
+      </article>
+      <article class="off-gov-card" style="background: var(--gov-green-light); border-color: #bbf7d0;">
+        <h3>📈 L’effet multiplicateur d’intérêt général (ROI souverain)</h3>
+        <p>
+          L’investissement public dans les communs ouverts produit un rendement budgétaire démontré&nbsp;: suite à la circulaire Ayrault de 2012 privilégiant le logiciel libre dans l’administration française, les entreprises tech locales ont crû de 9 à 18 %, l’emploi tech de 6,6 à 14 % et les coûts de licences publiques ont baissé de 16 %. De même, le soutien précoce de Santé publique France au Nutri-Score sur Open Food Facts a accéléré son adoption nationale à moindre coût.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3-STAGE POLICY ROADMAP -->
+  <section id="policy-roadmap" class="off-gov-section" aria-labelledby="gov-roadmap-title">
+    <div class="off-gov-sec-head">
+      <span class="off-gov-kicker">Mise en œuvre opérationnelle</span>
+      <h2 id="gov-roadmap-title">Feuille de route en 3 étapes pour les gouvernements</h2>
+      <p>
+        Conçue pour les ministères de la santé, de l’agriculture, de l’environnement, de la consommation et du numérique, ainsi que pour les organisations multilatérales.
+      </p>
+    </div>
+
+    <div class="off-gov-grid-3">
+      <article class="off-gov-card off-gov-card-navy">
+        <span class="off-gov-mile-year" style="align-self: flex-start; background: var(--gov-navy);">ÉTAPE 1</span>
+        <h3>Identifier, évaluer &amp; quantifier</h3>
+        <ul>
+          <li><strong>Cartographier les dépendances&nbsp;:</strong> recenser où les agences sanitaires, environnementales et de recherche s’appuient sur les données produits.</li>
+          <li><strong>Auditer la dépense publique et l’extraction&nbsp;:</strong> comparer les dépenses en bases propriétaires face aux communs ouverts et mesurer l’extraction commerciale/IA.</li>
+          <li><strong>Évaluer les vulnérabilités&nbsp;:</strong> mesurer les risques de verrouillage fournisseur et de perte d’historique des reformulations.</li>
+        </ul>
+      </article>
+
+      <article class="off-gov-card off-gov-card-green">
+        <span class="off-gov-mile-year" style="align-self: flex-start; background: var(--gov-green);">ÉTAPE 2</span>
+        <h3>Reconnaître, protéger &amp; intégrer</h3>
+        <ul>
+          <li><strong>Accorder le statut formel CDI / DPI&nbsp;:</strong> reconnaître statutairement Open Food Facts comme Infrastructure Numérique Critique pour la santé et la transition écologique.</li>
+          <li><strong>Protéger l’indépendance stricte&nbsp;:</strong> sanctuariser la gouvernance associative citoyenne face aux pressions industrielles.</li>
+          <li><strong>Imposer des standards ouverts&nbsp;:</strong> aligner l’étiquetage nutritionnel, environnemental et le partage producteur sur des standards ouverts (GTIN, ODbL, API ouvertes).</li>
+        </ul>
+      </article>
+
+      <article class="off-gov-card off-gov-card-orange">
+        <span class="off-gov-mile-year" style="align-self: flex-start; background: var(--gov-orange);">ÉTAPE 3</span>
+        <h3>Soutenir &amp; pérenniser</h3>
+        <ul>
+          <li><strong>Assurer un financement structurel pluriannuel&nbsp;:</strong> financer de manière prévisible les serveurs, la sécurité, la modération et la maintenance via un cofinancement public et multilatéral.</li>
+          <li><strong>Prioriser les Biens Publics Numériques&nbsp;:</strong> orienter la commande publique et les financements de recherche vers les communs ouverts.</li>
+          <li><strong>Instaurer des mécanismes de réciprocité&nbsp;:</strong> exiger des grands extracteurs commerciaux et d’IA une contribution financière ou technique à la maintenance du commun.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- MULTI-LEVEL GOVERNANCE LINKS (EUROPE & LOCAL GOVERNMENTS) -->
+  <section class="off-gov-section" aria-labelledby="gov-portals-title">
+    <div class="off-gov-portal-banner">
+      <div class="off-gov-sec-head" style="margin-bottom: 1.5rem;">
+        <span class="off-gov-kicker" style="background: #ffffff;">Action publique multi-niveaux</span>
+        <h2 id="gov-portals-title">Découvrez nos portails Union européenne &amp; Collectivités territoriales</h2>
+        <p>
+          La transformation du système alimentaire s’articule du niveau local des cantines municipales jusqu’aux ministères nationaux et aux institutions européennes&nbsp;:
+        </p>
+      </div>
+
+      <div class="off-gov-grid-2">
+        <article class="off-gov-card">
+          <h3>🇪🇺 Open Food Facts pour l’Union européenne</h3>
+          <p>
+            Découvrez comment Open Food Facts accompagne les 27 États membres de l’UE, la DG SANTE, la DG AGRI, la DG ENVI, le JRC et l’EFSA — défragmentation du marché unique, codes emballeurs CE et projets Horizon Europe / NGI (PIC&nbsp;: 908745665).
+          </p>
+          <div style="margin-top: auto; padding-top: 0.75rem;">
+            <a class="off-gov-btn off-gov-btn-primary" href="/europe">
+              Explorer le portail Europe →
+            </a>
+          </div>
+        </article>
+
+        <article class="off-gov-card">
+          <h3>🏙️ Open Food Facts pour les collectivités territoriales</h3>
+          <p>
+            Découvrez comment les villes, métropoles et régions (Mairie de Paris, Cayenne, Nantes, Grenoble, Lyon, Rennes…) organisent des Scan Parties, mènent des collectes Open Prices, déploient Dat’Alim, améliorent la restauration collective et rejoignent le Club des collectivités engagées.
+          </p>
+          <div style="margin-top: auto; padding-top: 0.75rem;">
+            <a class="off-gov-btn off-gov-btn-secondary" href="/local-governments">
+              Explorer le portail Collectivités territoriales →
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & ATTRIBUTION -->
+  <section class="off-gov-card" style="text-align: center; background: var(--gov-cream); border-color: var(--gov-peach-tint); padding: 2.25rem;">
+    <h2 style="font-size: 1.65rem; margin-bottom: 0.5rem;">Collaborer avec Open Food Facts</h2>
+    <p style="max-width: 760px; margin: 0 auto 1.25rem auto;">
+      Pour échanger sur un partenariat institutionnel, le déploiement national d’un score nutritionnel ou de la Plateforme Pro, le financement structurel CDI/DPG ou une présentation technique pour votre ministère ou agence&nbsp;:
+    </p>
+    <div class="off-gov-cta-row">
+      <a class="off-gov-btn off-gov-btn-primary" href="mailto:contact@openfoodfacts.org?subject=Partenariat%20Gouvernement%20%26%20CDI%20-%20Open%20Food%20Facts">
+        <span aria-hidden="true">✉️</span> Contacter l’équipe institutionnelle (contact@openfoodfacts.org)
+      </a>
+      <a class="off-gov-btn off-gov-btn-secondary" href="/partners">
+        <span aria-hidden="true">🏛️</span> Voir nos partenaires institutionnels
+      </a>
+    </div>
+    <p style="font-size: 0.82rem; color: var(--gov-text-muted); margin-top: 1.25rem;">
+      <em>Sections de la note d’orientation sur l’Infrastructure Numérique Critique adaptées du cadre «&nbsp;Recognizing Open Knowledge Systems as Critical Digital Infrastructure&nbsp;» (Wikimedia Foundation &amp; Open Knowledge Foundation).</em>
+    </p>
+  </section>
+</div>

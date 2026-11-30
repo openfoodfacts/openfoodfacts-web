@@ -653,7 +653,7 @@ function readStateFromUrl() {
 
     // 2. Color resolution
     const rawColor = getParam("color");
-    const resolvedColor = (rawColor && COLOR_ALIASES[rawColor.toLowerCase()]) ? COLOR_ALIASES[rawColor.toLowerCase()] : "all";
+    const resolvedColor = (rawColor && COLOR_ALIASES[rawCol.toLowerCase()]) ? COLOR_ALIASES[rawCol.toLowerCase()] : "all";
     document.getElementById("colorSelect").value = resolvedColor;
 
     // 3. Format resolution
@@ -731,8 +731,8 @@ function showToast(message) {
 }
 
 function copyTextToClipboard(text, onSuccess) {
-  if (navigator.clipboard && window.isSecureContext) {
-    navigator.clipboard.writeText(text).then(onSuccess).catch(() => fallbackCopy(text, onSuccess));
+  if (navigat.clipboard && window.isSecureContext) {
+    navigat.clipboard.writeText(text).then(onSuccess).catch(() => fallbackCopy(text, onSuccess));
   } else {
     fallbackCopy(text, onSuccess);
   }

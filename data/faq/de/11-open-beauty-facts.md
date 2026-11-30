@@ -17,7 +17,6 @@ Wenn Sie uns jedoch helfen möchten, mehr Transparenz für die Verbraucher zu sc
 
 mehr Transparenz für die Verbraucher zu schaffen, können Sie unser iPhone, Android und
 
-Windows Phone Produkte hinzufügen:
 
 [https://itunes.apple.com/en/app/open-beauty-facts/id1122926380](https://itunes.apple.com/en/app/open-beauty-facts/id1122926380)
 
