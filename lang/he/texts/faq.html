@@ -1859,7 +1859,7 @@ mark.faq-highlight {
             <div class="faq-answer">
               <div class="faq-answer-inner">
                 <p>The information and data is submited by the Open Food Facts contributors. המתנדבים גם שולחים תמונות של המוצר, התוויות שלו, רשימת הרכיבים והטבלה התזונתית שלו. במקרה של ספק, מבקרים יכולים לבדוק את הדיוק בעצמם ואם יש שגיאה, הם יכולים לתקן אותה במקום.</p>
-<p>כדי לזהות שגיאות אפשריות בקלות, אנו מוסיפים בדיקות אוטומטיות בהדרגה. e.g. if the nutrition facts of a product are very different from products of the same category, it may be an err. אם חומרי ההזנה מצטברים לכמות של למעלה מ־100% אין ספק שמדובר בטעות.</p>
+<p>כדי לזהות שגיאות אפשריות בקלות, אנו מוסיפים בדיקות אוטומטיות בהדרגה. e.g. if the nutrition facts of a product are very different from products of the same category, it may be an error. אם חומרי ההזנה מצטברים לכמות של למעלה מ־100% אין ספק שמדובר בטעות.</p>
 <p>בסיכומו של דבר, יצרנים רבים שולחים לנו תמונות ונתונים על המוצרים שלהם באמצעות הפלטפורמה ליצרנים. יצרנים יכולים  <a href="mailto:producers@openfoodfacts.org">ליצור איתנו קשר</a></p>
               </div>
               <div class="faq-footer-bar">
@@ -5682,8 +5682,8 @@ mark.faq-highlight {
       e.preventDefault();
       const anchor = btn.getAttribute("data-anchor");
       const url = window.location.origin + window.location.pathname + "#" + anchor;
-      if (navigat.clipboard && navigat.clipboard.writeText) {
-        navigat.clipboard.writeText(url).then(() => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
           btn.classList.add("copied");
           setTimeout(() => btn.classList.remove("copied"), 1800);
         }).catch(() => {});

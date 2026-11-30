@@ -5682,8 +5682,8 @@ mark.faq-highlight {
       e.preventDefault();
       const anchor = btn.getAttribute("data-anchor");
       const url = window.location.origin + window.location.pathname + "#" + anchor;
-      if (navigat.clipboard && navigat.clipboard.writeText) {
-        navigat.clipboard.writeText(url).then(() => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
           btn.classList.add("copied");
           setTimeout(() => btn.classList.remove("copied"), 1800);
         }).catch(() => {});

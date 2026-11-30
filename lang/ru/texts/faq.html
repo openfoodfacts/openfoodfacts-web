@@ -1859,7 +1859,7 @@ mark.faq-highlight {
             <div class="faq-answer">
               <div class="faq-answer-inner">
                 <p>The information and data is submited by the Open Food Facts contributors. Участники также отправляют фотографии продукта, его этикетки, списки ингредиентов и таблицу питательной ценности. В случае сомнений, посетители могут самостоятельно проверить точность, а в случае ошибки они могут исправить ее на месте.</p>
-<p>Чтобы упростить обнаружение потенциальных ошибок, мы будем постепенно добавлять автоматические проверки. e.g. if the nutrition facts of a product are very different from products of the same category, it may be an err. Если количество питательных веществ составляет более 100%, то это определенно ошибка.</p>
+<p>Чтобы упростить обнаружение потенциальных ошибок, мы будем постепенно добавлять автоматические проверки. e.g. if the nutrition facts of a product are very different from products of the same category, it may be an error. Если количество питательных веществ составляет более 100%, то это определенно ошибка.</p>
 <p>Наконец, многие производители присылают нам фото и данные об их продуктах, используя нашу Платформу для производителей. If you are a producer, please <a href="mailto:producers@openfoodfacts.org">contact us</a></p>
               </div>
               <div class="faq-footer-bar">
@@ -5682,8 +5682,8 @@ mark.faq-highlight {
       e.preventDefault();
       const anchor = btn.getAttribute("data-anchor");
       const url = window.location.origin + window.location.pathname + "#" + anchor;
-      if (navigat.clipboard && navigat.clipboard.writeText) {
-        navigat.clipboard.writeText(url).then(() => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
           btn.classList.add("copied");
           setTimeout(() => btn.classList.remove("copied"), 1800);
         }).catch(() => {});

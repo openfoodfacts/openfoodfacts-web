@@ -1859,7 +1859,7 @@ mark.faq-highlight {
             <div class="faq-answer">
               <div class="faq-answer-inner">
                 <p>The information and data is submited by the Open Food Facts contributors. Οι συνεισφέροντες στέλνουν επίσης φωτογραφίες του προϊόντος, τις ετικέτες του, τις λίστες συστατικών και τον πίνακα διατροφικών στοιχείων. Όταν υπάρχει αμφιβολία, οι επισκέπτες μπορούν έτσι να ελέγξουν την ακρίβεια από μόνοι τους, και αν υπάρχει κάποιο λάθος, μπορούν να το διορθώσουν επί τόπου.</p>
-<p>Για να εντοπίσουμε πιο εύκολα πιθανά σφάλματα, θα προσθέτουμε σταδιακά αυτοματοποιημένους ελέγχους. e.g. if the nutrition facts of a product are very different from products of the same category, it may be an err. Εάν τα θρεπτικά συστατικά αθροίζονται πάνω από 100%, είναι σίγουρα λάθος.</p>
+<p>Για να εντοπίσουμε πιο εύκολα πιθανά σφάλματα, θα προσθέτουμε σταδιακά αυτοματοποιημένους ελέγχους. e.g. if the nutrition facts of a product are very different from products of the same category, it may be an error. Εάν τα θρεπτικά συστατικά αθροίζονται πάνω από 100%, είναι σίγουρα λάθος.</p>
 <p>Τέλος, πολλοί παραγωγοί μας στέλνουν φωτογραφίες και δεδομένα σχετικά με τα προϊόντα τους χρησιμοποιώντας την Πλατφόρμα μας για Παραγωγούς. If you are a producer, please <a href="mailto:producers@openfoodfacts.org">contact us</a></p>
               </div>
               <div class="faq-footer-bar">
@@ -5682,8 +5682,8 @@ mark.faq-highlight {
       e.preventDefault();
       const anchor = btn.getAttribute("data-anchor");
       const url = window.location.origin + window.location.pathname + "#" + anchor;
-      if (navigat.clipboard && navigat.clipboard.writeText) {
-        navigat.clipboard.writeText(url).then(() => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
           btn.classList.add("copied");
           setTimeout(() => btn.classList.remove("copied"), 1800);
         }).catch(() => {});

@@ -1750,7 +1750,7 @@ mark.faq-highlight {
             </summary>
             <div class="faq-answer">
               <div class="faq-answer-inner">
-                <p>Probablement n. Gairebé tots els altres llocs prohibeixen la reproducció i la reutilització de les seves dades i imatges, i aquesta és en realitat la raó per la qual hem creat Open Food Facts: posar totes aquestes dades a la disposició de tots i per a tots els usos.</p>
+                <p>Probablement no. Gairebé tots els altres llocs prohibeixen la reproducció i la reutilització de les seves dades i imatges, i aquesta és en realitat la raó per la qual hem creat Open Food Facts: posar totes aquestes dades a la disposició de tots i per a tots els usos.</p>
 <p>Per evitar qualsevol problema legal, demanem als col·laboradors que només afegeixin imatges que han fet ells mateixos i només les dades que provenen de l'embalatge i l'etiqueta del producte.</p>
               </div>
               <div class="faq-footer-bar">
@@ -1859,7 +1859,7 @@ mark.faq-highlight {
             <div class="faq-answer">
               <div class="faq-answer-inner">
                 <p>The information and data is submited by the Open Food Facts contributors. Els col·laboradors també envien imatges del producte, les seves etiquetes, llistes d'ingredients i taula de dades nutricionals. En cas de dubte, els visitants poden comprovar per si mateixos la precisió i, si hi ha un error, el poden corregir al moment.</p>
-<p>Per detectar possibles errors més fàcilment, anem afegint comprovacions automatitzades progressivament. e.g. if the nutrition facts of a product are very different from products of the same category, it may be an err. Si els nutrients sumen més del 100%, és definitivament un err.</p>
+<p>Per detectar possibles errors més fàcilment, anem afegint comprovacions automatitzades progressivament. e.g. if the nutrition facts of a product are very different from products of the same category, it may be an error. Si els nutrients sumen més del 100%, és definitivament un error.</p>
 <p>Finalment, molts productors ens envien fotos i dades sobre els seus productes utilitzant la nostra Plataforma per a productors. If you are a producer, please <a href="mailto:producers@openfoodfacts.org">contact us</a></p>
               </div>
               <div class="faq-footer-bar">
@@ -5682,8 +5682,8 @@ mark.faq-highlight {
       e.preventDefault();
       const anchor = btn.getAttribute("data-anchor");
       const url = window.location.origin + window.location.pathname + "#" + anchor;
-      if (navigat.clipboard && navigat.clipboard.writeText) {
-        navigat.clipboard.writeText(url).then(() => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
           btn.classList.add("copied");
           setTimeout(() => btn.classList.remove("copied"), 1800);
         }).catch(() => {});

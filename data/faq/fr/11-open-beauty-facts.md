@@ -15,7 +15,7 @@ Open Beauty Facts ne dispose malheureusement pas d'un laboratoire d'analyse: nou
 
 Ceci dit , si vous souhaitez nous aider à apporter plus de transparence pour les
 
-consommateurs, vous pouvez utiliser nos applications iPhone, Android et  
+consommateurs, vous pouvez utiliser nos applications iPhone et Android pour ajouter des produits :  
 [https://play.google.com/store/apps/details?id=org.openbeautyfacts.scanner](https://play.google.com/store/apps/details?id=org.openbeautyfacts.scanner)  
   
 Et pour échanger et discuter des utilisations possibles du projet, vous  

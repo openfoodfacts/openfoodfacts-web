@@ -894,7 +894,7 @@
       <!-- Search Input -->
       <div class="g3c-search-bar">
         <span class="g3c-search-icon">🔍</span>
-        <input type="text" id="g3c-search" class="g3c-search-input" placeholder="🔍 Search by keyword, food, nutrient, contributor (e.g. sodas, Tacite, salt, bi...)" aria-label="Search curated queries">
+        <input type="text" id="g3c-search" class="g3c-search-input" placeholder="🔍 Search by keyword, food, nutrient, contributor (e.g. sodas, Tacite, salt, bio...)" aria-label="Search curated queries">
       </div>
 
       <!-- Topic Pills -->
@@ -1077,7 +1077,7 @@ graph: 1
             <button type="button" class="g3c-copy-btn" data-url="/cgi/search.pl?action=process&amp;tagtype_0=categories&amp;tag_contains_0=contains&amp;tag_0=viandes&amp;sort_by=unique_scans_n&amp;page_size=20&amp;axis_x=carbohydrates&amp;axis_y=proteins&amp;graph=1" title="Copy link">
               📋
             </button>
-            <a href="https://github.com/openfoodfacts/openfoodfacts-web/edit/main/data/queries/meat-glucid-protein-rati.yaml" target="_blank" rel="noopener noreferrer" class="g3c-copy-btn" title="Edit this query" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;">
+            <a href="https://github.com/openfoodfacts/openfoodfacts-web/edit/main/data/queries/meat-glucid-protein-ratio.yaml" target="_blank" rel="noopener noreferrer" class="g3c-copy-btn" title="Edit this query" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;">
               ✏️
             </a>
           </div>
@@ -2648,8 +2648,8 @@ document.addEventListener('DOMContentLoaded', function() {
     btn.addEventListener('click', function() {
       const url = this.getAttribute('data-url');
       if (!url) return;
-      if (navigat.clipboard && navigat.clipboard.writeText) {
-        navigat.clipboard.writeText(url).then(() => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
           showToast('Search link copied to clipboard!');
         }).catch(() => {
           promptCopy(url);

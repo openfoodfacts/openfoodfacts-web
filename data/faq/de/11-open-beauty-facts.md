@@ -15,8 +15,7 @@ Open Beauty Facts hat leider kein Analyselabor: Wir sind eine Vereinigung von Fr
 
 Wenn Sie uns jedoch helfen möchten, mehr Transparenz für die Verbraucher zu schaffen
 
-mehr Transparenz für die Verbraucher zu schaffen, können Sie unser iPhone, Android und
-
+mehr Transparenz für die Verbraucher zu schaffen, können Sie unsere iPhone- und Android-Apps nutzen:
 
 [https://itunes.apple.com/en/app/open-beauty-facts/id1122926380](https://itunes.apple.com/en/app/open-beauty-facts/id1122926380)
 

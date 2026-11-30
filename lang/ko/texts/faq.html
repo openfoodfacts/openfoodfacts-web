@@ -1859,7 +1859,7 @@ mark.faq-highlight {
             <div class="faq-answer">
               <div class="faq-answer-inner">
                 <p>The information and data is submited by the Open Food Facts contributors. 또한 기여자들은 제품 사진, 라벨, 성분 목록 및 영양 성분 목록을 보냅니다. 의심스러운 경우 방문자가 직접 정확도를 검사 할 수 있으며 오류가 있는 경우 즉시 정정할 수 있습니다.</p>
-<p>잠재적인 오류를 보다 쉽게 감지하기 위해, 우리는 점진적으로 자동 검사를 추가할 것입니다. e.g. if the nutrition facts of a product are very different from products of the same category, it may be an err. 영양분이 100 %를 초과하면 분명히 오류입니다.</p>
+<p>잠재적인 오류를 보다 쉽게 감지하기 위해, 우리는 점진적으로 자동 검사를 추가할 것입니다. e.g. if the nutrition facts of a product are very different from products of the same category, it may be an error. 영양분이 100 %를 초과하면 분명히 오류입니다.</p>
 <p>마지막으로, 많은 생산자들이 생산자를 위한 플랫폼을 사용하여 상품에 대한 사진과 데이터를 우리에게 보냅니다. If you are a producer, please <a href="mailto:producers@openfoodfacts.org">contact us</a></p>
               </div>
               <div class="faq-footer-bar">
@@ -5682,8 +5682,8 @@ mark.faq-highlight {
       e.preventDefault();
       const anchor = btn.getAttribute("data-anchor");
       const url = window.location.origin + window.location.pathname + "#" + anchor;
-      if (navigat.clipboard && navigat.clipboard.writeText) {
-        navigat.clipboard.writeText(url).then(() => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
           btn.classList.add("copied");
           setTimeout(() => btn.classList.remove("copied"), 1800);
         }).catch(() => {});

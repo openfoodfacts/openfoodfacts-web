@@ -769,7 +769,7 @@
   <header class="g3c-hero">
     <div class="g3c-badge">📊 Visualizzazione di Dati Aperti</div>
     <h1 class="g3c-hero-title">Ricerca avanzata e Grafici in 3 clic</h1>
-    <p class="g3c-hero-subtitle">Esplora milioni di prodotti alimentari aperti con grafici a dispersione interattivi, mappe delle origini e tabelle di confront.</p>
+    <p class="g3c-hero-subtitle">Esplora milioni di prodotti alimentari aperti con grafici a dispersione interattivi, mappe delle origini e tabelle di confronto.</p>
     
     <div class="g3c-quote-card">
       &ldquo;Se un'immagine vale più di 1000 parole, vale anche più di 1000 numeri!&rdquo;
@@ -1077,7 +1077,7 @@ graph: 1
             <button type="button" class="g3c-copy-btn" data-url="/cgi/search.pl?action=process&amp;tagtype_0=categories&amp;tag_contains_0=contains&amp;tag_0=viandes&amp;sort_by=unique_scans_n&amp;page_size=20&amp;axis_x=carbohydrates&amp;axis_y=proteins&amp;graph=1" title="Copia link">
               📋
             </button>
-            <a href="https://github.com/openfoodfacts/openfoodfacts-web/edit/main/data/queries/meat-glucid-protein-rati.yaml" target="_blank" rel="noopener noreferrer" class="g3c-copy-btn" title="Modifica questa query" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;">
+            <a href="https://github.com/openfoodfacts/openfoodfacts-web/edit/main/data/queries/meat-glucid-protein-ratio.yaml" target="_blank" rel="noopener noreferrer" class="g3c-copy-btn" title="Modifica questa query" style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center;">
               ✏️
             </a>
           </div>
@@ -2648,8 +2648,8 @@ document.addEventListener('DOMContentLoaded', function() {
     btn.addEventListener('click', function() {
       const url = this.getAttribute('data-url');
       if (!url) return;
-      if (navigat.clipboard && navigat.clipboard.writeText) {
-        navigat.clipboard.writeText(url).then(() => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
           showToast('Link copiato negli appunti!');
         }).catch(() => {
           promptCopy(url);
