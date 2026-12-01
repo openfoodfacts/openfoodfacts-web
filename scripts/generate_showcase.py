@@ -1092,16 +1092,16 @@ def generate_html(lang="en"):
   <h4 class="subheader">{t_subtitle}</h4>
   
   <div class="showcase-actions">
-    <a href="{gh_magic_url}" target="_blank" rel="noopener noreferrer" class="button round primary small showcase-btn">
+    <a href="{gh_magic_url}" target="_blank" rel="nofollow noopener noreferrer" class="button round primary small showcase-btn">
       <span class="material-icons">add_circle</span> {t_submit_gh_btn}
     </a>
-    <a href="{gh_edit_url}" target="_blank" rel="noopener noreferrer" class="button round secondary small showcase-btn">
+    <a href="{gh_edit_url}" target="_blank" rel="nofollow noopener noreferrer" class="button round secondary small showcase-btn">
       <span class="material-icons">edit_note</span> {t_edit_gh_btn}
     </a>
-    <a href="https://donate.openfoodfacts.org/" target="_blank" rel="noopener noreferrer" class="button round small showcase-btn" style="background: #db2777; border-color: #db2777; color: #ffffff;">
+    <a href="https://donate.openfoodfacts.org/" target="_blank" rel="nofollow noopener noreferrer" class="button round small showcase-btn" style="background: #db2777; border-color: #db2777; color: #ffffff;">
       <span class="material-icons">volunteer_activism</span> {t_donate_btn}
     </a>
-    <a href="https://forms.gle/hwaeqBfs8ywwhbTg8" target="_blank" rel="noopener noreferrer" class="button round secondary small showcase-btn">
+    <a href="https://forms.gle/hwaeqBfs8ywwhbTg8" target="_blank" rel="nofollow noopener noreferrer" class="button round secondary small showcase-btn">
       <span class="material-icons">assignment</span> {t_submit_form_btn}
     </a>
     <button type="button" class="button round secondary small showcase-btn" onclick="toggleDrawer('submitDrawer')">
@@ -1110,7 +1110,7 @@ def generate_html(lang="en"):
     <button type="button" class="button round secondary small showcase-btn" onclick="toggleDrawer('sdkDrawer')">
       <span class="material-icons">code</span> {t_sdk_btn}
     </button>
-    <a href="https://wiki.openfoodfacts.org/Reusers_team" target="_blank" rel="noopener noreferrer" class="button round secondary small showcase-btn">
+    <a href="https://wiki.openfoodfacts.org/Reusers_team" target="_blank" rel="nofollow noopener noreferrer" class="button round secondary small showcase-btn">
       <span class="material-icons">group</span> {t_team_btn}
     </a>
   </div>
@@ -1157,13 +1157,13 @@ def generate_html(lang="en"):
   </div>
   <p class="api-banner-text">{t_api_banner_text}</p>
   <div class="api-banner-links">
-    <a href="https://groups.google.com/forum/#!forum/openfoodfacts" target="_blank" rel="noopener noreferrer" class="api-chip-link">{t_link_api_list}</a>
-    <a href="https://slack.openfoodfacts.org/" target="_blank" rel="noopener noreferrer" class="api-chip-link">{t_link_slack}</a>
-    <a href="https://meet.google.com/osk-fmrd-ypf" target="_blank" rel="noopener noreferrer" class="api-chip-link">{t_link_meet}</a>
-    <a href="{gh_magic_url}" target="_blank" rel="noopener noreferrer" class="api-chip-link">{t_link_gh}</a>
-    <a href="{gh_edit_url}" target="_blank" rel="noopener noreferrer" class="api-chip-link">{t_link_edit_gh}</a>
-    <a href="https://donate.openfoodfacts.org/" target="_blank" rel="noopener noreferrer" class="api-chip-link donation-chip">{t_link_donate}</a>
-    <a href="https://forms.gle/hwaeqBfs8ywwhbTg8" target="_blank" rel="noopener noreferrer" class="api-chip-link">{t_link_form}</a>
+    <a href="https://groups.google.com/forum/#!forum/openfoodfacts" target="_blank" rel="nofollow noopener noreferrer" class="api-chip-link">{t_link_api_list}</a>
+    <a href="https://slack.openfoodfacts.org/" target="_blank" rel="nofollow noopener noreferrer" class="api-chip-link">{t_link_slack}</a>
+    <a href="https://meet.google.com/osk-fmrd-ypf" target="_blank" rel="nofollow noopener noreferrer" class="api-chip-link">{t_link_meet}</a>
+    <a href="{gh_magic_url}" target="_blank" rel="nofollow noopener noreferrer" class="api-chip-link">{t_link_gh}</a>
+    <a href="{gh_edit_url}" target="_blank" rel="nofollow noopener noreferrer" class="api-chip-link">{t_link_edit_gh}</a>
+    <a href="https://donate.openfoodfacts.org/" target="_blank" rel="nofollow noopener noreferrer" class="api-chip-link donation-chip">{t_link_donate}</a>
+    <a href="https://forms.gle/hwaeqBfs8ywwhbTg8" target="_blank" rel="nofollow noopener noreferrer" class="api-chip-link">{t_link_form}</a>
   </div>
 </div>
 
@@ -1182,10 +1182,10 @@ def generate_html(lang="en"):
         <p>{t_sub_card1_desc}</p>
       </div>
       <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
-        <a href="{gh_magic_url}" target="_blank" rel="noopener noreferrer" class="button round primary small showcase-btn">
+        <a href="{gh_magic_url}" target="_blank" rel="nofollow noopener noreferrer" class="button round primary small showcase-btn">
           <span class="material-icons">launch</span> {t_btn_gh}
         </a>
-        <a href="https://forms.gle/hwaeqBfs8ywwhbTg8" target="_blank" rel="noopener noreferrer" class="button round secondary small showcase-btn">
+        <a href="https://forms.gle/hwaeqBfs8ywwhbTg8" target="_blank" rel="nofollow noopener noreferrer" class="button round secondary small showcase-btn">
           <span class="material-icons">assignment</span> {t_btn_gform}
         </a>
       </div>
@@ -1197,7 +1197,7 @@ def generate_html(lang="en"):
         <p style="color: #0c4a6e;">{t_sub_card2_desc}</p>
       </div>
       <div>
-        <a href="{gh_edit_url}" target="_blank" rel="noopener noreferrer" class="button round secondary small showcase-btn" style="border-color: #0284c7; color: #0284c7;">
+        <a href="{gh_edit_url}" target="_blank" rel="nofollow noopener noreferrer" class="button round secondary small showcase-btn" style="border-color: #0284c7; color: #0284c7;">
           <span class="material-icons">edit_note</span> {t_btn_edit_gh}
         </a>
       </div>
@@ -1209,7 +1209,7 @@ def generate_html(lang="en"):
         <p style="color: #831843;">{t_sub_card3_desc}</p>
       </div>
       <div>
-        <a href="https://donate.openfoodfacts.org/" target="_blank" rel="noopener noreferrer" class="button round small showcase-btn" style="background: #db2777; color: white; border: none;">
+        <a href="https://donate.openfoodfacts.org/" target="_blank" rel="nofollow noopener noreferrer" class="button round small showcase-btn" style="background: #db2777; color: white; border: none;">
           <span class="material-icons">volunteer_activism</span> {t_btn_donate}
         </a>
       </div>
@@ -1223,21 +1223,21 @@ def generate_html(lang="en"):
     <h3 style="margin: 0; font-size: 1.2rem; color: #0f172a;">{t_sdk_title}</h3>
     <button type="button" style="background: none; border: none; font-size: 1.5rem; cursor: pointer; color: #64748b;" onclick="toggleDrawer('sdkDrawer')">&times;</button>
   </div>
-  <p style="font-size: 0.92rem; color: #475569; margin: 0.5rem 0 1rem;">{t_sdk_p1} <a href="https://openfoodfacts.github.io/openfoodfacts-server/api/" target="_blank" rel="noopener noreferrer" style="font-weight: 700; color: #e65100;">Consulter la documentation OpenAPI 3.1 &rarr;</a></p>
+  <p style="font-size: 0.92rem; color: #475569; margin: 0.5rem 0 1rem;">{t_sdk_p1} <a href="https://openfoodfacts.github.io/openfoodfacts-server/api/" target="_blank" rel="nofollow noopener noreferrer" style="font-weight: 700; color: #e65100;">Consulter la documentation OpenAPI 3.1 &rarr;</a></p>
   
   <div class="sdk-grid">
-    <a class="sdk-pill" href="https://pub.dev/packages/openfoodfacts" target="_blank" rel="noopener noreferrer">🎯 Flutter / Dart (Official)</a>
-    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-python" target="_blank" rel="noopener noreferrer">🐍 Python (Official)</a>
-    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-js" target="_blank" rel="noopener noreferrer">⚡ JavaScript / TS (Official)</a>
-    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-kotlin" target="_blank" rel="noopener noreferrer">☕ Kotlin</a>
-    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-java" target="_blank" rel="noopener noreferrer">☕ Java</a>
-    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-go" target="_blank" rel="noopener noreferrer">🐹 Go</a>
-    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-swift" target="_blank" rel="noopener noreferrer">🍎 Swift / iOS</a>
-    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-php" target="_blank" rel="noopener noreferrer">🐘 PHP &amp; Laravel</a>
-    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-rust" target="_blank" rel="noopener noreferrer">🦀 Rust</a>
-    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-ruby" target="_blank" rel="noopener noreferrer">💎 Ruby</a>
-    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-elixir" target="_blank" rel="noopener noreferrer">🟣 Elixir</a>
-    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-csharp" target="_blank" rel="noopener noreferrer">🔷 .NET / C#</a>
+    <a class="sdk-pill" href="https://pub.dev/packages/openfoodfacts" target="_blank" rel="nofollow noopener noreferrer">🎯 Flutter / Dart (Official)</a>
+    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-python" target="_blank" rel="nofollow noopener noreferrer">🐍 Python (Official)</a>
+    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-js" target="_blank" rel="nofollow noopener noreferrer">⚡ JavaScript / TS (Official)</a>
+    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-kotlin" target="_blank" rel="nofollow noopener noreferrer">☕ Kotlin</a>
+    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-java" target="_blank" rel="nofollow noopener noreferrer">☕ Java</a>
+    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-go" target="_blank" rel="nofollow noopener noreferrer">🐹 Go</a>
+    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-swift" target="_blank" rel="nofollow noopener noreferrer">🍎 Swift / iOS</a>
+    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-php" target="_blank" rel="nofollow noopener noreferrer">🐘 PHP &amp; Laravel</a>
+    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-rust" target="_blank" rel="nofollow noopener noreferrer">🦀 Rust</a>
+    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-ruby" target="_blank" rel="nofollow noopener noreferrer">💎 Ruby</a>
+    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-elixir" target="_blank" rel="nofollow noopener noreferrer">🟣 Elixir</a>
+    <a class="sdk-pill" href="https://github.com/openfoodfacts/openfoodfacts-csharp" target="_blank" rel="nofollow noopener noreferrer">🔷 .NET / C#</a>
   </div>
 
   <div class="rules-grid">
@@ -1457,7 +1457,7 @@ def generate_html(lang="en"):
         <span class="material-icons" style="font-size: 18px; color: #0284c7;">edit_note</span>
         <span>{t_modal_edit_notice}</span>
       </div>
-      <a id="modalGhEditLink" href="{gh_edit_url}" target="_blank" rel="noopener noreferrer" class="button small secondary showcase-btn" style="align-self: flex-start;">
+      <a id="modalGhEditLink" href="{gh_edit_url}" target="_blank" rel="nofollow noopener noreferrer" class="button small secondary showcase-btn" style="align-self: flex-start;">
         <span class="material-icons" style="font-size: 14px;">open_in_new</span> {t_modal_edit_btn}
       </a>
     </div>
@@ -1468,7 +1468,7 @@ def generate_html(lang="en"):
         <span class="material-icons" style="font-size: 18px; color: #db2777;">favorite</span>
         <span>{t_modal_support_text}</span>
       </div>
-      <a href="https://donate.openfoodfacts.org/" target="_blank" rel="noopener noreferrer" class="button small showcase-btn" style="background: #db2777; color: white; border: none; align-self: flex-start;">
+      <a href="https://donate.openfoodfacts.org/" target="_blank" rel="nofollow noopener noreferrer" class="button small showcase-btn" style="background: #db2777; color: white; border: none; align-self: flex-start;">
         <span class="material-icons" style="font-size: 14px;">volunteer_activism</span> {t_modal_donate_btn}
       </a>
     </div>
@@ -1559,7 +1559,6 @@ const THEME_LABELS = {{
 
 function getAppIconUrl(item) {{
   if (item.cached_icon) return item.cached_icon;
-  if (item.icon_url) return item.icon_url;
   const domain = item.domain || (item.website ? item.website.replace(/^https?:\\/\\/(www\\.)?/, "").split("/")[0] : "");
   if (domain && domain.indexOf(".") !== -1) {{
     return "https://icons.duckduckgo.com/ip3/" + encodeURIComponent(domain) + ".ico";
@@ -1600,7 +1599,7 @@ function renderCard(item) {{
     const formattedCount = formatContribCount(item.data_contributions_count);
     const dataTitle = (IS_FR ? ("A contribué " + Number(item.data_contributions_count).toLocaleString('fr-FR') + " produits à Open Food Facts") : ("Contributed " + Number(item.data_contributions_count).toLocaleString('en-US') + " products to Open Food Facts"));
     if (item.data_source_url) {{
-      badges.push('<a href="' + item.data_source_url + '" target="_blank" rel="noopener noreferrer" class="reuse-badge badge-data" title="' + String(dataTitle).replace(/"/g, '&quot;') + '" onclick="event.stopPropagation();" style="text-decoration: none;">🤝 ' + formattedCount + ' ' + (IS_FR ? "données" : "data") + ' ↗</a>');
+      badges.push('<a href="' + item.data_source_url + '" target="_blank" rel="nofollow noopener noreferrer" class="reuse-badge badge-data" title="' + String(dataTitle).replace(/"/g, '&quot;') + '" onclick="event.stopPropagation();" style="text-decoration: none;">🤝 ' + formattedCount + ' ' + (IS_FR ? "données" : "data") + ' ↗</a>');
     }} else {{
       badges.push('<span class="reuse-badge badge-data" title="' + String(dataTitle).replace(/"/g, '&quot;') + '">🤝 ' + formattedCount + ' ' + (IS_FR ? "données" : "data") + '</span>');
     }}
@@ -1614,19 +1613,19 @@ function renderCard(item) {{
   // Store badges
   const storeBadges = [];
   if (item.play_store) {{
-    storeBadges.push('<a class="store-badge-link" href="' + item.play_store + '" target="_blank" rel="noopener noreferrer" title="Google Play Store"><img src="' + PLAYSTORE_BADGE_SRC + '" alt="Google Play"></a>');
+    storeBadges.push('<a class="store-badge-link" href="' + item.play_store + '" target="_blank" rel="nofollow noopener noreferrer" title="Google Play Store"><img src="' + PLAYSTORE_BADGE_SRC + '" alt="Google Play"></a>');
   }}
   if (item.app_store) {{
-    storeBadges.push('<a class="store-badge-link" href="' + item.app_store + '" target="_blank" rel="noopener noreferrer" title="Apple App Store"><img src="' + APPSTORE_BADGE_SRC + '" alt="App Store"></a>');
+    storeBadges.push('<a class="store-badge-link" href="' + item.app_store + '" target="_blank" rel="nofollow noopener noreferrer" title="Apple App Store"><img src="' + APPSTORE_BADGE_SRC + '" alt="App Store"></a>');
   }}
   if (item.fdroid) {{
-    storeBadges.push('<a class="store-badge-link" href="' + item.fdroid + '" target="_blank" rel="noopener noreferrer" title="F-Droid"><img src="/images/misc/fdroid-badge.svg" alt="F-Droid"></a>');
+    storeBadges.push('<a class="store-badge-link" href="' + item.fdroid + '" target="_blank" rel="nofollow noopener noreferrer" title="F-Droid"><img src="/images/misc/fdroid-badge.svg" alt="F-Droid"></a>');
   }}
   if (item.github) {{
-    storeBadges.push('<a class="store-mini-btn" href="' + item.github + '" target="_blank" rel="noopener noreferrer" title="GitHub Code"><span class="material-icons" style="font-size: 15px;">code</span> Code</a>');
+    storeBadges.push('<a class="store-mini-btn" href="' + item.github + '" target="_blank" rel="nofollow noopener noreferrer" title="GitHub Code"><span class="material-icons" style="font-size: 15px;">code</span> Code</a>');
   }}
   if (item.website && !item.play_store && !item.app_store) {{
-    storeBadges.push('<a class="store-mini-btn" href="' + item.website + '" target="_blank" rel="noopener noreferrer"><span class="material-icons" style="font-size: 15px;">language</span> ' + (IS_FR ? "Visiter" : "Website") + '</a>');
+    storeBadges.push('<a class="store-mini-btn" href="' + item.website + '" target="_blank" rel="nofollow noopener noreferrer"><span class="material-icons" style="font-size: 15px;">language</span> ' + (IS_FR ? "Visiter" : "Website") + '</a>');
   }}
 
   const nonNutrThemes = (item.themes && item.themes.length > 0)
@@ -1657,7 +1656,7 @@ function renderCard(item) {{
     '<div class="reuse-card-footer">' +
       '<div class="store-badges-wrap">' + storeBadges.join(" ") + '</div>' +
       '<div class="card-actions-right">' +
-        '<a class="card-edit-btn" href="https://github.com/openfoodfacts/openfoodfacts-web/edit/main/data/reuses/' + item.id + '.yaml" target="_blank" rel="noopener noreferrer" title="' + (IS_FR ? "Proposer une modification sur GitHub" : "Propose an edit on GitHub") + '"><span class="material-icons" style="font-size: 13px;">edit</span> ' + (IS_FR ? "Modifier" : "Edit") + '</a>' +
+        '<a class="card-edit-btn" href="https://github.com/openfoodfacts/openfoodfacts-web/edit/main/data/reuses/' + item.id + '.yaml" target="_blank" rel="nofollow noopener noreferrer" title="' + (IS_FR ? "Proposer une modification sur GitHub" : "Propose an edit on GitHub") + '"><span class="material-icons" style="font-size: 13px;">edit</span> ' + (IS_FR ? "Modifier" : "Edit") + '</a>' +
         '<button type="button" class="card-details-btn" onclick="openAppModal(\\'' + item.id + '\\', event)">' + (IS_FR ? "Détails" : "Details") + ' &rarr;</button>' +
       '</div>' +
     '</div>' +
@@ -2008,7 +2007,7 @@ function openAppModal(appId, event) {{
         : ('This application actively contributes back to the global commons with <strong>' + Number(item.data_contributions_count).toLocaleString('en-US') + ' products</strong> added or enriched in Open Food Facts.')
       ) + '</p>';
     if (item.data_source_url) {{
-      dcHtml += '<a href="' + item.data_source_url + '" target="_blank" rel="noopener noreferrer" class="store-mini-btn" style="display: inline-flex; align-items: center; gap: 4px; background: #059669; color: #ffffff; text-decoration: none; padding: 4px 10px; border-radius: 6px; font-weight: 600; font-size: 0.8rem;">' +
+      dcHtml += '<a href="' + item.data_source_url + '" target="_blank" rel="nofollow noopener noreferrer" class="store-mini-btn" style="display: inline-flex; align-items: center; gap: 4px; background: #059669; color: #ffffff; text-decoration: none; padding: 4px 10px; border-radius: 6px; font-weight: 600; font-size: 0.8rem;">' +
         '<span class="material-icons" style="font-size: 14px;">open_in_new</span> ' +
         (IS_FR ? "Explorer la source de données sur Open Food Facts" : "Explore data source on Open Food Facts") + '</a>';
     }}
@@ -2061,7 +2060,7 @@ function openAppModal(appId, event) {{
   if (item.data_contributions_count && item.data_contributions_count > 0) {{
     const formattedCount = formatContribCount(item.data_contributions_count);
     if (item.data_source_url) {{
-      badges.push('<a href="' + item.data_source_url + '" target="_blank" rel="noopener noreferrer" class="reuse-badge badge-data" style="text-decoration:none;">🤝 ' + formattedCount + ' ' + (IS_FR ? "produits" : "products") + ' ↗</a>');
+      badges.push('<a href="' + item.data_source_url + '" target="_blank" rel="nofollow noopener noreferrer" class="reuse-badge badge-data" style="text-decoration:none;">🤝 ' + formattedCount + ' ' + (IS_FR ? "produits" : "products") + ' ↗</a>');
     }} else {{
       badges.push('<span class="reuse-badge badge-data">🤝 ' + formattedCount + ' ' + (IS_FR ? "produits" : "products") + '</span>');
     }}
@@ -2076,19 +2075,19 @@ function openAppModal(appId, event) {{
   // Platform Links
   const links = [];
   if (item.play_store) {{
-    links.push('<a class="store-badge-link" href="' + item.play_store + '" target="_blank" rel="noopener noreferrer"><img src="' + PLAYSTORE_BADGE_SRC + '" alt="Google Play"></a>');
+    links.push('<a class="store-badge-link" href="' + item.play_store + '" target="_blank" rel="nofollow noopener noreferrer"><img src="' + PLAYSTORE_BADGE_SRC + '" alt="Google Play"></a>');
   }}
   if (item.app_store) {{
-    links.push('<a class="store-badge-link" href="' + item.app_store + '" target="_blank" rel="noopener noreferrer"><img src="' + APPSTORE_BADGE_SRC + '" alt="App Store"></a>');
+    links.push('<a class="store-badge-link" href="' + item.app_store + '" target="_blank" rel="nofollow noopener noreferrer"><img src="' + APPSTORE_BADGE_SRC + '" alt="App Store"></a>');
   }}
   if (item.fdroid) {{
-    links.push('<a class="store-badge-link" href="' + item.fdroid + '" target="_blank" rel="noopener noreferrer"><img src="/images/misc/fdroid-badge.svg" alt="F-Droid"></a>');
+    links.push('<a class="store-badge-link" href="' + item.fdroid + '" target="_blank" rel="nofollow noopener noreferrer"><img src="/images/misc/fdroid-badge.svg" alt="F-Droid"></a>');
   }}
   if (item.github) {{
-    links.push('<a class="button small secondary showcase-btn" href="' + item.github + '" target="_blank" rel="noopener noreferrer"><span class="material-icons" style="font-size: 16px;">code</span> Code Repository</a>');
+    links.push('<a class="button small secondary showcase-btn" href="' + item.github + '" target="_blank" rel="nofollow noopener noreferrer"><span class="material-icons" style="font-size: 16px;">code</span> Code Repository</a>');
   }}
   if (item.website) {{
-    links.push('<a class="button small primary showcase-btn" href="' + item.website + '" target="_blank" rel="noopener noreferrer"><span class="material-icons" style="font-size: 16px;">language</span> ' + (IS_FR ? "Site officiel" : "Official Website") + ' &rarr;</a>');
+    links.push('<a class="button small primary showcase-btn" href="' + item.website + '" target="_blank" rel="nofollow noopener noreferrer"><span class="material-icons" style="font-size: 16px;">language</span> ' + (IS_FR ? "Site officiel" : "Official Website") + ' &rarr;</a>');
   }}
   linksEl.innerHTML = links.join(" ");
 
