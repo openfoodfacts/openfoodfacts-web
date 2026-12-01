@@ -39,7 +39,7 @@ COUNTRIES = {
                 "title": "Envoyé Spécial : Aliments ultra-transformés avec Élise Lucet",
                 "desc_fr": "Grande enquête télévisée en prime-time sur France 2 consacrée aux aliments ultra-transformés et à la classification NOVA. Interview de Stéphane Gigandet par la journaliste d'investigation Élise Lucet.",
                 "desc_en": "Prime-time national television investigation on France 2 dedicated to ultra-processed foods and the NOVA classification. In-depth interview of co-founder Stéphane Gigandet by renowned investigative journalist Élise Lucet.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/france/media-france2-envoyespecial.jpeg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/france/media-france2-envoyespecial.jpeg",
                 "link": "https://www.youtube.com/watch?v=Tu9RA82-AwQ",
                 "link_label_fr": "Voir l'extrait vidéo",
                 "link_label_en": "Watch Video Segment"
@@ -50,7 +50,7 @@ COUNTRIES = {
                 "title": "Les Décodeurs : Que contiennent vraiment nos assiettes ?",
                 "desc_fr": "Enquête majeure de journalisme de données par Les Décodeurs du Monde, exploitant la base collaborative Open Food Facts pour analyser la composition et l'étiquetage de l'industrie agroalimentaire.",
                 "desc_en": "Landmark data journalism investigation by Le Monde's 'Les Décodeurs', leveraging the Open Food Facts open database to scrutinize industrial recipes, nutritional labeling, and food additives.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/france/lemonde_decodeurs.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/france/lemonde_decodeurs.png",
                 "link": "https://www.lemonde.fr/les-decodeurs/article/2016/09/29/bataille-de-l-etiquetage-nutritionnel-que-contiennent-vraiment-nos-assiettes_5005336_4355770.html",
                 "link_label_fr": "Lire l'enquête",
                 "link_label_en": "Read Investigation"
@@ -61,7 +61,7 @@ COUNTRIES = {
                 "title": "Complément d'Enquête : Scanner pour mieux manger",
                 "desc_fr": "Immersion au cœur de l'équipe citoyenne d'Open Food Facts, réunie bénévolement pour concevoir de nouveaux algorithmes de calcul d'impact environnemental et de décryptage des étiquettes.",
                 "desc_en": "Behind-the-scenes broadcast with the civic volunteer team behind Open Food Facts, gathered to engineer new open algorithms and transparency tools for conscious consumption.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/france/team-anca-design.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/france/team-anca-design.png",
                 "link": "https://www.francetvinfo.fr/economie/industrie/video-scanner-pour-mieux-manger-et-reduire-son-impact-carbone_3220785.html",
                 "link_label_fr": "Voir le reportage",
                 "link_label_en": "Watch Report"
@@ -72,7 +72,7 @@ COUNTRIES = {
                 "title": "JT de 13h : L'expérimentation nationale du Nutri-Score",
                 "desc_fr": "Reportage au journal télévisé national sur les tests en conditions réelles du Nutri-Score dans les supermarchés et le rôle pionnier d'Open Food Facts pour calculer et diffuser le score dès le premier jour.",
                 "desc_en": "National television news coverage on supermarket trials of the Nutri-Score and Open Food Facts' pioneering work calculating and displaying independent scores from day one.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/france/france2-13h-experimentation-nutriscore.jpg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/france/france2-13h-experimentation-nutriscore.jpg",
                 "link": "https://www.francetvinfo.fr/sante/alimentation/etiquetage-nutritionnel-les-tests-au-ralenti_1859085.html",
                 "link_label_fr": "Voir le reportage JT",
                 "link_label_en": "Watch News Segment"
@@ -83,7 +83,7 @@ COUNTRIES = {
                 "title": "Alimentation : face aux doutes, les internautes s'organisent",
                 "desc_fr": "L'un des tout premiers grands articles nationaux consacrés à Open Food Facts, soulignant l'émergence des données ouvertes citoyennes pour faire la lumière sur l'alimentation industrielle.",
                 "desc_en": "One of the very first national broadsheet features on Open Food Facts, highlighting the rise of collaborative civic open data to bring radical transparency to industrial food.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/france/lemonde.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/france/lemonde.png",
                 "link": "https://www.lemonde.fr/sante/article/2013/04/15/alimentation-face-aux-doutes-les-internautes-s-organisent_3159792_1651302.html",
                 "link_label_fr": "Lire l'article du Monde",
                 "link_label_en": "Read Le Monde Article"
@@ -94,7 +94,7 @@ COUNTRIES = {
                 "title": "C dans l'air : Le sucre sous pression",
                 "desc_fr": "Participation au plateau de référence de France 5 pour analyser la présence masquée de sucres ajoutés dans les produits du quotidien grâce aux données ouvertes d'Open Food Facts.",
                 "desc_en": "Featured on France 5's flagship debate show 'C dans l'air', analyzing hidden added sugars across supermarket aisles using Open Food Facts crowdsourced data.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/france/france-5-cdanslair-sucre.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/france/france-5-cdanslair-sucre.png",
                 "link": "https://youtu.be/szPdBV0eelg?t=1871",
                 "link_label_fr": "Voir l'émission",
                 "link_label_en": "Watch Debate"
@@ -116,7 +116,7 @@ COUNTRIES = {
                 "title": "L'interview éco : Donner toutes les informations aux consommateurs",
                 "desc_fr": "Interview de Stéphane Gigandet au micro de France Info : présentation du modèle non lucratif, de l'indépendance financière du projet et de la mission de santé publique.",
                 "desc_en": "Business & economic interview on France Info radio: Stéphane Gigandet explains the non-profit model, institutional independence, and public health mission.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/france/stephane-openfoodfacts-interview-eco.jpg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/france/stephane-openfoodfacts-interview-eco.jpg",
                 "link": "https://www.francetvinfo.fr/replay-radio/l-interview-eco/open-food-facts-veut-donner-toutes-les-informations-sur-les-produits-explique-son-fondateur-stephane-gigandet_3134163.html",
                 "link_label_fr": "Écouter l'interview",
                 "link_label_en": "Listen to Interview"
@@ -159,7 +159,7 @@ COUNTRIES = {
                 "title": "Metro UK: Open Food Facts Documents Food Recalls Across British Supermarkets",
                 "desc_en": "Metro featured Open Food Facts' crowdsourced database tracking allergens, labeling errors, and product recall alerts across UK retail chains.",
                 "desc_fr": "Metro a mis en avant la base ouverte d'Open Food Facts pour suivre les allergènes, les erreurs d'étiquetage et les alertes de rappel de produits dans les supermarchés britanniques.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/unitedkingdom/metro-productrecalls.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/unitedkingdom/metro-productrecalls.png",
                 "link": "https://metro.co.uk/",
                 "link_label_en": "View Coverage",
                 "link_label_fr": "Consulter l'article"
@@ -191,7 +191,7 @@ COUNTRIES = {
                 "title": "ZDF Heute: Wie transparente Lebensmittel-Apps den Einkauf verändern",
                 "desc_en": "Feature on ZDF German public television exploring barcode scanning, food transparency, and independent data for German shoppers.",
                 "desc_fr": "Reportage diffusé sur la chaîne publique allemande ZDF explorant le scan mobile, la transparence alimentaire et l'accès à des données indépendantes.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/germany/zdf.jpeg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/germany/zdf.jpeg",
                 "link": "https://www.zdf.de",
                 "link_label_en": "View ZDF Coverage",
                 "link_label_fr": "Voir la mention ZDF"
@@ -299,7 +299,7 @@ COUNTRIES = {
                 "title": "La Repubblica: Il database aperto di riferimento per il Nutri-Score",
                 "desc_en": "Major feature in Italy's La Repubblica highlighting Open Food Facts as the authoritative open database for analyzing nutritional scores and food ingredients.",
                 "desc_fr": "Grand article dans le quotidien italien La Repubblica désignant Open Food Facts comme la base de données ouverte de référence pour le Nutri-Score.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/italy/larepubblica.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/italy/larepubblica.png",
                 "link": "https://www.repubblica.it",
                 "link_label_en": "Read La Repubblica",
                 "link_label_fr": "Consulter La Repubblica"
@@ -310,7 +310,7 @@ COUNTRIES = {
                 "title": "Il Fatto Alimentare: Trasparenza nutrizionale e additivi controversi",
                 "desc_en": "Regular coverage by Italy's leading specialized food safety publication, using Open Food Facts data to investigate palm oil, additives, and front-of-pack labels.",
                 "desc_fr": "Couverture régulière par la revue de référence Il Fatto Alimentare, s'appuyant sur les données Open Food Facts pour enquêter sur les additifs et l'étiquetage.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/italy/ilfattoalimentare.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/italy/ilfattoalimentare.png",
                 "link": "https://ilfattoalimentare.it",
                 "link_label_en": "Read Il Fatto Alimentare",
                 "link_label_fr": "Lire Il Fatto Alimentare"
@@ -331,7 +331,7 @@ COUNTRIES = {
                 "title": "RTBF : On n'est pas des pigeons teste Open Food Facts",
                 "desc_fr": "L'émission de consommation culte de la RTBF met en avant l'application Open Food Facts pour repérer les sucres cachés et vérifier la qualité des aliments.",
                 "desc_en": "Belgium's hit consumer watchdog show 'On n'est pas des pigeons' tests Open Food Facts to uncover hidden sugars and assess supermarket products.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/belgium/belgium-oepdp.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/belgium/belgium-oepdp.png",
                 "link": "https://www.rtbf.be",
                 "link_label_fr": "Voir la mention RTBF",
                 "link_label_en": "View RTBF Coverage"
@@ -342,7 +342,7 @@ COUNTRIES = {
                 "title": "Le Soir : Les pièges des applications qui aident à manger sain",
                 "desc_fr": "Enquête complète dans Le Soir et SoSoir analysant la fiabilité des applications alimentaires et soulignant le rôle pionnier d'Open Food Facts.",
                 "desc_en": "In-depth investigation in Le Soir analyzing the credibility of food scanning apps and highlighting Open Food Facts as the underlying open reference.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/belgium/lesoir.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/belgium/lesoir.png",
                 "link": "https://www.lesoir.be",
                 "link_label_fr": "Lire l'article du Soir",
                 "link_label_en": "Read Le Soir Article"
@@ -353,7 +353,7 @@ COUNTRIES = {
                 "title": "Partenariat scientifique avec l'Université de Liège",
                 "desc_fr": "Collaboration de recherche avec les chercheurs de l'Université de Liège pour étudier la composition de l'offre alimentaire sur le marché belge.",
                 "desc_en": "Academic and scientific research partnership with the University of Liège analyzing nutritional compositions across the Belgian retail market.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/belgium/belgique-universite-liege.jpeg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/belgium/belgique-universite-liege.jpeg",
                 "link": "https://www.uliege.be",
                 "link_label_fr": "Voir le partenariat",
                 "link_label_en": "View Partnership"
@@ -364,7 +364,7 @@ COUNTRIES = {
                 "title": "MolenGeek : Présentation de la communauté tech citoyenne",
                 "desc_fr": "Rencontre et atelier collaboratif avec les jeunes développeurs du hackerspace MolenGeek à Bruxelles pour créer des outils citoyens.",
                 "desc_en": "Civic tech workshop and presentation at the MolenGeek hackerspace in Brussels, fostering open community innovation around food data.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/global/belgium/molengeek.jpg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/global/belgium/molengeek.jpg",
                 "link": "https://molengeek.com",
                 "link_label_fr": "Découvrir MolenGeek",
                 "link_label_en": "Visit MolenGeek"
@@ -375,7 +375,7 @@ COUNTRIES = {
                 "title": "Mini-jeu éducatif RTBF sur le sucre",
                 "desc_fr": "La RTBF a conçu un jeu interactif en ligne basé sur les données d'Open Food Facts pour apprendre aux téléspectateurs à évaluer la teneur en sucre des produits.",
                 "desc_en": "Interactive educational mini-game engineered by RTBF, powered entirely by Open Food Facts data to test consumer awareness of sugar content.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/belgium/rtbf-sugar.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/belgium/rtbf-sugar.png",
                 "link": "https://www.rtbf.be",
                 "link_label_fr": "Voir le mini-jeu RTBF",
                 "link_label_en": "View Educational Game"
@@ -396,7 +396,7 @@ COUNTRIES = {
                 "title": "Nutri-Score en voedseltransparantie in België",
                 "desc_en": "Coverage across Belgian television on how Open Food Facts enables transparent nutritional comparison for Dutch-speaking and French-speaking consumers alike.",
                 "desc_fr": "Couverture sur la télévision belge de la transparence nutritionnelle et du calcul indépendant du Nutri-Score pour tous les consommateurs.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/belgium/rtbf.jpeg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/belgium/rtbf.jpeg",
                 "link": "https://www.rtbf.be",
                 "link_label_en": "View Broadcast",
                 "link_label_fr": "Voir l'émission"
@@ -407,7 +407,7 @@ COUNTRIES = {
                 "title": "Open data hackathon in Molenbeek",
                 "desc_en": "Community tech presentation in Brussels bringing together civic developers to leverage open food databases for healthy eating.",
                 "desc_fr": "Présentation communautaire à Bruxelles réunissant des développeurs pour concevoir des outils citoyens d'aide à la nutrition.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/global/belgium/molengeek.jpg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/global/belgium/molengeek.jpg",
                 "link": "https://molengeek.com",
                 "link_label_en": "Discover MolenGeek",
                 "link_label_fr": "Découvrir MolenGeek"
@@ -428,7 +428,7 @@ COUNTRIES = {
                 "title": "RTS : On en parle décrypte Open Food Facts et Open Beauty Facts",
                 "desc_fr": "Deux passages dans l'émission de référence 'On en parle' sur la RTS pour présenter le scan d'ingrédients alimentaires et cosmétiques en Suisse.",
                 "desc_en": "Two dedicated segments on RTS's leading consumer show 'On en parle', exploring independent barcode scanning for foods and cosmetics across Switzerland.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/switzerland/rts.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/switzerland/rts.png",
                 "link": "https://www.rts.ch/emissions/on-en-parle/",
                 "link_label_fr": "Écouter l'émission RTS",
                 "link_label_en": "Listen on RTS"
@@ -439,7 +439,7 @@ COUNTRIES = {
                 "title": "EPFL : Interconnexion avec la base FoodRepo",
                 "desc_fr": "Hackathon à l'EPFL de Lausanne et annonce de la première synchronisation de données entre la base académique FoodRepo et Open Food Facts.",
                 "desc_en": "Hackathon at EPFL in Lausanne announcing the open data bridge between EPFL's FoodRepo project and Open Food Facts.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/global/switzerland/hackathon-epfl.jpg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/global/switzerland/hackathon-epfl.jpg",
                 "link": "https://www.epfl.ch",
                 "link_label_fr": "En savoir plus sur l'EPFL",
                 "link_label_en": "Read EPFL Story"
@@ -460,7 +460,7 @@ COUNTRIES = {
                 "title": "Transparenz beim Lebensmitteleinkauf in der Schweiz",
                 "desc_en": "Swiss national broadcasts examining independent food scoring apps, Nutri-Score adoption, and EPFL's FoodRepo open dataset.",
                 "desc_fr": "Reportages suisses analysant les applications de notation, le Nutri-Score et le jeu de données ouvert FoodRepo de l'EPFL.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/switzerland/rts.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/switzerland/rts.png",
                 "link": "https://www.rts.ch",
                 "link_label_en": "View Swiss Media Coverage",
                 "link_label_fr": "Consulter les médias suisses"
@@ -471,7 +471,7 @@ COUNTRIES = {
                 "title": "FoodRepo Hackathon an der EPFL Lausanne",
                 "desc_en": "Collaboration between Swiss scientific researchers and the international Open Food Facts community for food transparency.",
                 "desc_fr": "Collaboration entre chercheurs suisses et la communauté internationale d'Open Food Facts pour la transparence.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/global/switzerland/hackathon-epfl.jpg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/global/switzerland/hackathon-epfl.jpg",
                 "link": "https://www.epfl.ch",
                 "link_label_en": "View EPFL Hackathon",
                 "link_label_fr": "Voir le hackathon EPFL"
@@ -492,7 +492,7 @@ COUNTRIES = {
                 "title": "Trasparenza alimentare e Nutri-Score in Svizzera",
                 "desc_en": "Coverage across Swiss public broadcasters on consumer barcode scanning and public health transparency.",
                 "desc_fr": "Couverture par les diffuseurs publics suisses de la transparence alimentaire et du scan consommateur.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/switzerland/rts.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/switzerland/rts.png",
                 "link": "https://www.rts.ch",
                 "link_label_en": "View Coverage",
                 "link_label_fr": "Consulter la couverture"
@@ -503,7 +503,7 @@ COUNTRIES = {
                 "title": "Hackathon EPFL e progetto FoodRepo",
                 "desc_en": "Connecting open academic food datasets with Open Food Facts global citizen database.",
                 "desc_fr": "Connexion entre bases de données universitaires et la communauté citoyenne d'Open Food Facts.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/global/switzerland/hackathon-epfl.jpg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/global/switzerland/hackathon-epfl.jpg",
                 "link": "https://www.epfl.ch",
                 "link_label_en": "View EPFL Story",
                 "link_label_fr": "Découvrir l'EPFL"
@@ -524,7 +524,7 @@ COUNTRIES = {
                 "title": "ABC News Australia: Decoding Ultra-Processed Food with NOVA",
                 "desc_en": "Extensive investigation by ABC News Australia exploring the health risks of ultra-processed food (UPF) diets and highlighting Open Food Facts as a crucial tool for Australian shoppers seeking to identify NOVA group 4 products.",
                 "desc_fr": "Enquête approfondie par ABC News Australia sur les risques pour la santé des régimes riches en produits ultra-transformés, mettant en avant Open Food Facts pour identifier les produits NOVA 4.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/australia/abcnews-australia.png",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/australia/abcnews-australia.png",
                 "link": "https://www.abc.net.au/news",
                 "link_label_en": "Read ABC News Feature",
                 "link_label_fr": "Consulter l'article ABC News"
@@ -545,7 +545,7 @@ COUNTRIES = {
                 "title": "Encontro com o Prof. Carlos Monteiro, criador da classificação NOVA",
                 "desc_en": "Historic meeting in São Paulo with Professor Carlos Monteiro and the scientific team behind Brazil's official dietary guidelines, creators of the world-renowned NOVA classification for food processing.",
                 "desc_fr": "Rencontre historique à São Paulo avec le professeur Carlos Monteiro et l'équipe de chercheurs de l'Université de São Paulo à l'origine de la classification NOVA des aliments ultra-transformés.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/science/science-nova.jpg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/science/science-nova.jpg",
                 "link": "https://www.fsp.usp.br/nupens/",
                 "link_label_en": "Learn About NOVA Research",
                 "link_label_fr": "En savoir plus sur NOVA"
@@ -556,8 +556,8 @@ COUNTRIES = {
                 "title": "Keynote no FoodForum diante de mais de 1.000 líderes",
                 "desc_en": "Open Food Facts delivered a keynote address at FoodForum São Paulo to an audience of over 1,000 food scientists, policy makers, and industry leaders on transparency and health.",
                 "desc_fr": "Discours d'Open Food Facts au FoodForum de São Paulo devant plus de 1 000 dirigeants, scientifiques et acteurs agroalimentaires pour plaider la transparence.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/global/brazil/FoodForum-1481.jpeg",
-                "link": "https://world.openfoodfacts.org/files/presskit/PressKit/global/brazil/FoodForum-1481.jpeg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/global/brazil/FoodForum-1481.jpeg",
+                "link": "https://static.openfoodfacts.org/files/presskit/PressKit/global/brazil/FoodForum-1481.jpeg",
                 "link_label_en": "View Event Photograph",
                 "link_label_fr": "Voir la photo de l'événement"
             },
@@ -567,7 +567,7 @@ COUNTRIES = {
                 "title": "Folha de S.Paulo: O projeto que quer abrir a caixa preta dos alimentos",
                 "desc_en": "Brazil's leading broadsheet Folha de S.Paulo covered Open Food Facts' arrival in South America and the volunteer-driven database for consumer protection.",
                 "desc_fr": "Grand article dans le quotidien national brésilien Folha de S.Paulo décrivant la base de données ouverte et la mobilisation bénévole pour décrypter les étiquettes.",
-                "img": "https://world.openfoodfacts.org/files/presskit/PressKit/media/brazil/brazil-folha.jpeg",
+                "img": "https://static.openfoodfacts.org/files/presskit/PressKit/media/brazil/brazil-folha.jpeg",
                 "link": "https://www1.folha.uol.com.br",
                 "link_label_en": "Read on Folha",
                 "link_label_fr": "Consulter sur Folha"
