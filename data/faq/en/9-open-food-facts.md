@@ -39,7 +39,7 @@ To avoid any legal problem, we therefore ask contributors to only add pictures t
 
 ## How can I contact the Open Food Facts team, ask questions or make suggestions?
 
-You can ask questions or make suggestions on theforumor contact us by e-mail:contact@openfoodfacts.org  
+You can ask questions or make suggestions on the [forum](https://forum.openfoodfacts.org/) or contact us by e-mail: [contact@openfoodfacts.org](mailto:contact@openfoodfacts.org)
 
   
 

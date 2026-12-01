@@ -51,7 +51,7 @@ Por lo tanto, para evitar cualquier problema legal, pedimos a los contribuyentes
 
 ## ¿Cómo puedo ponerme en contacto con el equipo de Open Food Facts, hacer preguntas o sugerencias?
 
-Puede hacernos preguntas, sugerencias o ponerse [forum](https://forum.openfoodfacts.org/) en contacto con nosotros por correo electrónico: **contact@openfoodfacts.org**
+Puede hacernos preguntas o sugerencias en el [foro](https://forum.openfoodfacts.org/) o ponerse en contacto con nosotros por correo electrónico: [contact@openfoodfacts.org](mailto:contact@openfoodfacts.org)
 
 Si eres un productor, por favor envíanos un correo electrónico a [producers@openfoodfacts.org](mailto:producers@openfoodfacts.org).
 

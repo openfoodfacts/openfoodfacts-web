@@ -51,7 +51,7 @@ Um rechtliche Probleme zu vermeiden, bitten wir die Mitwirkenden daher, nur Bild
 
 ## Wie kann ich das Team von Open Food Facts kontaktieren, Fragen stellen oder Vorschläge unterbreiten?
 
-Sie können Fragen stellen oder Vorschläge imforumunterbreiten oder uns per E-Mail kontaktieren:contact@openfoodfacts.org  
+Sie können im [Forum](https://forum.openfoodfacts.org/) Fragen stellen oder Vorschläge unterbreiten oder uns per E-Mail kontaktieren: [contact@openfoodfacts.org](mailto:contact@openfoodfacts.org)
 
   
 
