@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.14.0](https://github.com/openfoodfacts/openfoodfacts-web/compare/v1.13.0...v1.14.0) (2026-12-07)
+
+
+### Features
+
+* Knowledge panels translations ([#951](https://github.com/openfoodfacts/openfoodfacts-web/issues/951)) ([a08831c](https://github.com/openfoodfacts/openfoodfacts-web/commit/a08831ce1fe39a2865fa1048bb3c83b2d9a0d10e))
+* **reuses:** retro-download reuse icons and add on-demand PR rebase workflow ([#1123](https://github.com/openfoodfacts/openfoodfacts-web/issues/1123)) ([ad42f21](https://github.com/openfoodfacts/openfoodfacts-web/commit/ad42f2107a4645f0ccf33469d142e14b3e823cb2))
+
+
+### Bug Fixes
+
+* **ci:** comment out stray ku/kmr keys in crowdin-html.yml ([#1124](https://github.com/openfoodfacts/openfoodfacts-web/issues/1124)) ([7349585](https://github.com/openfoodfacts/openfoodfacts-web/commit/73495852bc1c071124404cb7b9c95cf77ffc3989))
+* **ci:** output head_sha and base_sha in reuse-pr-rebase workflow ([#1128](https://github.com/openfoodfacts/openfoodfacts-web/issues/1128)) ([977560e](https://github.com/openfoodfacts/openfoodfacts-web/commit/977560ea4d557726573619aca4a5e86df377bf04))
+* **ci:** pin Python 3.11 in build-knowledge-panels workflow ([#1122](https://github.com/openfoodfacts/openfoodfacts-web/issues/1122)) ([6b08444](https://github.com/openfoodfacts/openfoodfacts-web/commit/6b0844429058c58fad44978f4ca8d4710cd831f0))
+* **faq:** restore the forum and contact links in en, de and es ([#1142](https://github.com/openfoodfacts/openfoodfacts-web/issues/1142)) ([9acc941](https://github.com/openfoodfacts/openfoodfacts-web/commit/9acc941d02f05dd02c0b4edb08e462ae78711fda))
+* **i18n:** update translations for pro index (fr, de, es, it) and fix Crowdin source ([#1148](https://github.com/openfoodfacts/openfoodfacts-web/issues/1148)) ([2a957e0](https://github.com/openfoodfacts/openfoodfacts-web/commit/2a957e08d320166937e77670cddce4cb7cd2a69b))
+* make the traffic-lights table scroll on mobile ([#1146](https://github.com/openfoodfacts/openfoodfacts-web/issues/1146)) ([9962e44](https://github.com/openfoodfacts/openfoodfacts-web/commit/9962e44eb02bb42d9b3568e42dd0a7463fe2e04b))
+* preserve reuse link and icon policy during regeneration ([#1147](https://github.com/openfoodfacts/openfoodfacts-web/issues/1147)) ([2f1679a](https://github.com/openfoodfacts/openfoodfacts-web/commit/2f1679a20dc6cc450bc2792ef4cdc86e5b2b8d03))
+* report invalid field types in query YAML ([#1106](https://github.com/openfoodfacts/openfoodfacts-web/issues/1106)) ([a4a1c58](https://github.com/openfoodfacts/openfoodfacts-web/commit/a4a1c58655856dae9d7f3b0d8cc58d57b0b63f23))
+* restore Dutch and Polish Discover page aliases ([#1151](https://github.com/openfoodfacts/openfoodfacts-web/issues/1151)) ([78cac5b](https://github.com/openfoodfacts/openfoodfacts-web/commit/78cac5bd418a285cfd1db11019595599f7448c94))
+* **scan-parties:** remove confetti and simulator, use official Fondation de France logo ([#1173](https://github.com/openfoodfacts/openfoodfacts-web/issues/1173)) ([1a5a6a3](https://github.com/openfoodfacts/openfoodfacts-web/commit/1a5a6a3852750b1cf0f2a5d1b9f99d55a9e6c09d))
+
 ## [1.13.0](https://github.com/openfoodfacts/openfoodfacts-web/compare/v1.12.0...v1.13.0) (2026-11-25)
 
 
