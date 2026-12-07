@@ -556,151 +556,6 @@
   line-height: 1.4;
 }
 
-.sp-sim-box {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 18px;
-  padding: 1.75rem;
-  margin: 2rem 0;
-  box-shadow: 0 4px 14px rgba(0,0,0,0.03);
-}
-.sp-sim-layout {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 1.5rem;
-  margin-top: 1.25rem;
-}
-.sp-shelf-items {
-  display: flex;
-  flex-direction: column;
-  gap: 0.65rem;
-}
-.sp-prod-card {
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
-  border-radius: 10px;
-  padding: 0.85rem 1rem;
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
-  cursor: pointer;
-  transition: all 0.15s ease;
-  text-align: left;
-}
-.sp-prod-card:hover, .sp-prod-card.active {
-  background: #fff7ed;
-  border-color: #ea580c;
-  transform: translateX(4px);
-}
-.sp-prod-emoji {
-  font-size: 1.8rem;
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
-  padding: 0.35rem 0.55rem;
-}
-.sp-prod-info h5 {
-  margin: 0 0 0.15rem;
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: #0f172a;
-}
-.sp-prod-info p {
-  margin: 0 0 0.25rem;
-  font-size: 0.8rem;
-  color: #64748b;
-}
-.sp-prod-ean {
-  font-family: monospace;
-  font-size: 0.72rem;
-  background: #e2e8f0;
-  padding: 1px 6px;
-  border-radius: 4px;
-  color: #334155;
-}
-
-.sp-inspector {
-  background: #0f172a;
-  color: #ffffff;
-  border-radius: 14px;
-  padding: 1.5rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-.sp-inspector-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid #334155;
-  padding-bottom: 0.75rem;
-  margin-bottom: 1rem;
-}
-.sp-inspector-title {
-  font-size: 0.95rem;
-  font-weight: 800;
-  color: #ffffff;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-.sp-inspector-prod-title {
-  font-size: 1.2rem;
-  font-weight: 800;
-  margin: 0 0 0.25rem;
-  color: #ffffff;
-}
-.sp-inspector-scores {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.65rem;
-  margin: 1rem 0;
-}
-.sp-score-box {
-  background: #1e293b;
-  border: 1px solid #334155;
-  border-radius: 8px;
-  padding: 0.65rem 0.35rem;
-  text-align: center;
-}
-.sp-score-label {
-  font-size: 0.68rem;
-  font-weight: 700;
-  color: #94a3b8;
-  text-transform: uppercase;
-  display: block;
-  margin-bottom: 0.25rem;
-}
-.sp-score-val {
-  font-size: 1.15rem;
-  font-weight: 900;
-}
-.sp-progress-box {
-  margin-top: 1rem;
-  border-top: 1px solid #334155;
-  padding-top: 0.85rem;
-}
-.sp-progress-labels {
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.82rem;
-  margin-bottom: 0.45rem;
-  color: #cbd5e1;
-}
-.sp-progress-bar-bg {
-  width: 100%;
-  height: 8px;
-  background: #334155;
-  border-radius: 9999px;
-  overflow: hidden;
-}
-.sp-progress-bar-fill {
-  height: 100%;
-  background: #ea580c;
-  width: 0%;
-  transition: width 0.3s ease;
-}
-
 .sp-kit-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -930,30 +785,17 @@
 .sp-partner-badge-col {
   flex: 0 0 auto;
 }
-.sp-partner-logo-box {
-  width: 140px;
-  height: 80px;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
+.sp-partner-logo-link {
+  display: inline-block;
   border-radius: 12px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 0.5rem;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  line-height: 0;
 }
-.sp-partner-logo-text {
-  font-weight: 900;
-  font-size: 1rem;
-  color: #b91c1c;
-  letter-spacing: -0.02em;
-  line-height: 1.1;
-}
-.sp-partner-logo-sub {
-  font-size: 0.65rem;
-  color: #475569;
-  font-weight: 600;
+.sp-partner-logo-img {
+  width: 112px;
+  height: 112px;
+  display: block;
 }
 .sp-partner-text-col {
   flex: 1 1 300px;
@@ -1019,8 +861,6 @@
 </style>
 
 <div class="sp-page">
-  
-  <canvas id="sp-confetti-canvas" style="position: fixed; inset: 0; pointer-events: none; z-index: 99999; width: 100%; height: 100%;"></canvas>
 
   <!-- Top Hero Header -->
   <div class="sp-header">
@@ -1048,9 +888,6 @@
       </a>
       <a href="#workflows" class="sp-btn sp-btn-secondary">
         📱 2 façons de scanner
-      </a>
-      <a href="#simulator" class="sp-btn sp-btn-secondary">
-        🎮 Simulateur de scan
       </a>
       <a href="#events" class="sp-btn sp-btn-secondary">
         📅 Annuaire des ateliers
@@ -1357,87 +1194,6 @@
     </div>
   </div>
 
-  <!-- Interactive Playground Simulator -->
-  <div class="sp-section" id="simulator">
-    <div class="sp-section-center">
-      <div class="sp-badge">Simulateur Interactif</div>
-      <h2 class="sp-section-title">Simulateur de Scan Party</h2>
-      <p class="sp-section-subtitle">Cliquez sur les produits du rayon pour observer comment l'analyse s'effectue en temps réel !</p>
-    </div>
-
-    <div class="sp-sim-box">
-      <div class="sp-sim-layout">
-        <!-- Store Shelf -->
-        <div>
-          <h4 style="font-size: 0.95rem; font-weight: 700; color: #64748b; margin: 0 0 0.75rem; text-transform: uppercase;">
-            Rayon du magasin :
-          </h4>
-
-          <div class="sp-shelf-items" id="sp-shelf-container">
-            <!-- Rendered by JS -->
-          </div>
-        </div>
-
-        <!-- Live Database Inspector -->
-        <div class="sp-inspector">
-          <div>
-            <div class="sp-inspector-header">
-              <span class="sp-inspector-title">
-                <span>🚀</span> Fiche Open Food Facts en direct
-              </span>
-              <span id="sp-sim-time" style="font-size: 0.75rem; color: #94a3b8; font-family: monospace;">Ready</span>
-            </div>
-
-            <div style="display: flex; align-items: center; gap: 0.85rem; margin-bottom: 1rem;">
-              <span id="sp-sim-icon" style="font-size: 2.2rem; background: #1e293b; padding: 0.35rem 0.65rem; border-radius: 8px;">🛒</span>
-              <div>
-                <h3 class="sp-inspector-prod-title" id="sp-sim-title">Sélectionnez un produit</h3>
-                <p id="sp-sim-brand" style="margin: 0; font-size: 0.84rem; color: #94a3b8;">Cliquez sur un article à gauche pour tester le scan</p>
-              </div>
-            </div>
-
-            <div class="sp-inspector-scores">
-              <div class="sp-score-box">
-                <span class="sp-score-label">Nutri-Score</span>
-                <span class="sp-score-val" id="sp-sim-nutri" style="color: #22c55e;">--</span>
-              </div>
-              <div class="sp-score-box">
-                <span class="sp-score-label">Groupe NOVA</span>
-                <span class="sp-score-val" id="sp-sim-nova" style="color: #fb923c;">--</span>
-              </div>
-              <div class="sp-score-box">
-                <span class="sp-score-label">Éco-Score</span>
-                <span class="sp-score-val" id="sp-sim-eco" style="color: #4ade80;">--</span>
-              </div>
-            </div>
-
-            <div style="background: #1e293b; border-radius: 8px; padding: 0.75rem; font-size: 0.78rem; space-y: 0.35rem; color: #cbd5e1;">
-              <div style="display: flex; justify-content: space-between; margin-bottom: 0.25rem;">
-                <span style="color: #94a3b8;">Code-barres (EAN) :</span>
-                <span id="sp-sim-code" style="font-family: monospace; color: #ffffff;">--</span>
-              </div>
-              <div style="display: flex; justify-content: space-between;">
-                <span style="color: #94a3b8;">Emballage :</span>
-                <span id="sp-sim-pkg" style="color: #ffffff;">--</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Progress goal -->
-          <div class="sp-progress-box">
-            <div class="sp-progress-labels">
-              <span>Progression de l'atelier :</span>
-              <strong id="sp-sim-counter" style="color: #ea580c;">0 / 50 scans</strong>
-            </div>
-            <div class="sp-progress-bar-bg">
-              <div id="sp-sim-progress" class="sp-progress-bar-fill"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- Host Toolkit & Marketing Resources -->
   <div class="sp-section" id="marketing">
     <div class="sp-section-center">
@@ -1600,11 +1356,8 @@
   <!-- Dedicated Supporting Partner Section: Fondation de France -->
   <div class="sp-partner-section">
     <div class="sp-partner-badge-col">
-      <a href="https://www.fondationdefrance.org/" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-        <div class="sp-partner-logo-box">
-          <span class="sp-partner-logo-text">Fondation<br/>de France</span>
-          <span class="sp-partner-logo-sub">Toutes les envies d'agir</span>
-        </div>
+      <a href="https://www.fondationdefrance.org/" target="_blank" rel="noopener noreferrer" class="sp-partner-logo-link">
+        <img src="/images/texts/fondation-de-france.svg" alt="Fondation de France" class="sp-partner-logo-img" width="112" height="112" loading="lazy" />
       </a>
     </div>
 
@@ -1626,11 +1379,9 @@
 <script>
 const SP_EVENTS = [{"id": "la-melting-coop-lyon-2024", "title": "La Melting Coop Scan Party", "type": "upcoming", "status": "upcoming", "date": "November 2024", "start_date": "2024-11-16", "location": "Lyon, France", "city": "Lyon", "country": "fra", "venue": "La Melting Coop Store", "organizer": "La Melting Coop & Open Food Facts Lyon Chapter", "description": "Join fellow cooperators to scan incoming seasonal groceries, enrich packaging specifications, and learn how open food data empowers consumers.", "image": "https://world.openfoodfacts.org/images/misc/scanparty-lyon-20150601.jpg", "image_caption": "Community scan party in Lyon", "products_scanned": null, "participants_count": null, "link": null, "tags": ["coop", "lyon", "upcoming", "citizen-science"]}, {"id": "biomonde-rennes-2024", "title": "Biomonde Rennes Organic Scan Party", "type": "upcoming", "status": "upcoming", "date": "November 2024", "start_date": "2024-11-23", "location": "Rennes, France", "city": "Rennes", "country": "fra", "venue": "Biomonde Organic Grocery", "organizer": "Breton Food Data Enthusiasts", "description": "A collaborative Saturday workshop scanning organic and regional Brittany products, checking labels for additives and certifying recyclable packagings.", "image": null, "image_caption": null, "products_scanned": null, "participants_count": null, "link": null, "tags": ["organic", "rennes", "upcoming", "bio"]}, {"id": "cayenne-guyana-2024", "title": "Cayenne French Guiana Scan Party", "type": "past", "status": "completed", "date": "June 2024", "start_date": "2024-06-12", "location": "French Guiana", "city": "Cayenne", "country": "guf", "venue": "Cayenne City Center & Local Grocers", "organizer": "Local Guyanese Community & Open Food Facts", "description": "A milestone scan party in French Guiana to document local Caribbean and Amazonian food products, tropical preserves, and regional dietary specifics.", "image": null, "image_caption": null, "products_scanned": 280, "participants_count": 20, "link": "https://blog.openfoodfacts.org/fr/news/une-scan-party-a-cayenne", "tags": ["french-guiana", "overseas", "tropical-food", "diversity"]}, {"id": "lelefan-grenoble-2024", "title": "L'Eléfàn Grenoble Scan Party", "type": "past", "status": "completed", "date": "March 2024", "start_date": "2024-03-23", "location": "Grenoble, France", "city": "Grenoble", "country": "fra", "venue": "L'Eléfàn Cooperative Supermarket", "organizer": "L'Eléfàn Members & Open Food Facts", "description": "Cooperative supermarket scan day focused on bulk and local products, adding regional producers and nutritional tables to Open Food Facts.", "image": null, "image_caption": null, "products_scanned": 190, "participants_count": 14, "link": null, "tags": ["coop", "grenoble", "local-food"]}, {"id": "climate-academy-paris-2023", "title": "Atelier Emballages et Eco-Score à l'Académie du Climat", "type": "past", "status": "completed", "date": "November 2023", "start_date": "2023-11-20", "location": "Paris, France", "city": "Paris", "country": "fra", "venue": "Académie du Climat (Paris 4e)", "organizer": "Open Food Facts & Climate Academy", "description": "Atelier participatif de collecte des emballages, logos de recyclage et poids des matériaux pour calculer des Eco-Scores précis pour des milliers de produits.", "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80", "image_caption": "Participatory workshop collecting complete packaging materials and weight specifications", "products_scanned": 240, "participants_count": 22, "link": "https://blog.openfoodfacts.org/fr/news/organisez-une-scan-party-emballages", "tags": ["climate", "packaging", "eco-score", "workshop"]}, {"id": "les-400-coop-2023", "title": "Les 400 Coop Scan Party", "type": "past", "status": "completed", "date": "October 2023", "start_date": "2023-10-14", "location": "France", "city": "Paris Region", "country": "fra", "venue": "Les 400 Coop Cooperative Supermarket", "organizer": "Gala (Community Manager) & Les 400 Coop", "description": "A lively participatory workshop in a cooperative supermarket, training member-shoppers on Nutri-Score, Eco-Score, and barcode photographing.", "image": "https://images.unsplash.com/photo-1534723452862-4c874018d66d?auto=format&fit=crop&w=800&q=80", "image_caption": "Shoppers collaboratively mapping nutritional values and environmental metrics in-store", "products_scanned": 320, "participants_count": 18, "link": "https://blog.openfoodfacts.org/fr/news/scan-party-dans-un-supermarche-cooperatif-les-400-coop", "tags": ["coop", "cooperative", "eco-score", "packaging"]}, {"id": "operation-phonebox", "title": "Operation Phonebox (UK Community Pantries)", "type": "past", "status": "completed", "date": "June 2021", "start_date": "2021-06-15", "location": "United Kingdom", "city": "London & Rural UK", "country": "gbr", "venue": "Repurposed Red Telephone Kiosks", "organizer": "Open Food Facts UK & Community Food Larders", "description": "Iconic UK red telephone boxes converted into community food exchange pantries, cataloging shelf-stable canned goods and staples into Open Food Facts.", "image": null, "image_caption": null, "products_scanned": 210, "participants_count": 30, "link": "https://world.openfoodfacts.org/country/united-kingdom", "tags": ["uk", "phonebox", "food-sharing", "solidarity", "local-community"]}, {"id": "operation-nesquik", "title": "Opération Nesquik & Poudres Cacaotées", "type": "past", "status": "completed", "date": "November 2018", "start_date": "2018-11-01", "location": "France & Online", "city": "Online Collaborative Sprint", "country": "fra", "venue": "Open Food Facts Slack & Database", "organizer": "Open Food Facts Community", "description": "Targeted data curation mission to properly categorize cocoa powders vs chocolate drink mixes, ensuring Nutri-Score calculation accurately reflects reconstituted milk portions.", "image": null, "image_caption": null, "products_scanned": 380, "participants_count": 45, "link": "https://fr.openfoodfacts.org/categorie/chocolats-en-poudre", "tags": ["nutri-score", "cocoa", "data-cleaning", "methodology", "curation"]}, {"id": "operation-toothpaste", "title": "Operation Toothpaste — Quick Wins", "type": "past", "status": "completed", "date": "October 2016", "start_date": "2016-10-01", "location": "Worldwide & Online", "city": "Global", "country": "fra", "venue": "Bathroom Cabinets & Supermarkets", "organizer": "Open Beauty Facts Volunteers", "description": "Cosmetic data sprint focused on toothpaste tubes: mapping fluoride concentrations, abrasive agents, whitening compounds, titanium dioxide (E171 / CI 77891), and packaging recyclability.", "image": null, "image_caption": null, "products_scanned": 450, "participants_count": 55, "link": "https://world.openbeautyfacts.org", "tags": ["toothpaste", "open-beauty-facts", "cosmetics", "fluoride", "quick-wins"]}, {"id": "franprix-paris-2016", "title": "Franprix Supermarket Scan Party", "type": "past", "status": "completed", "date": "May 2016", "start_date": "2016-05-18", "location": "Paris, France", "city": "Paris", "country": "fra", "venue": "Franprix Supermarket", "organizer": "Paris Open Food Facts Chapter", "description": "Collaborative grocery store scan session organized in central Paris with a collaborative Framapad pad for real-time tracking of scanned aisles.", "image": null, "image_caption": null, "products_scanned": 210, "participants_count": 12, "link": "https://annuel.framapad.org/p/OFF_Scanparty_Franprix_Mai_2016", "tags": ["supermarket", "paris", "grocery"]}, {"id": "whats-in-my-shampoo", "title": "What's in my shampoo? (Open Beauty Facts)", "type": "past", "status": "completed", "date": "March 5, 2016", "start_date": "2016-03-05", "location": "Worldwide & Online", "city": "Global", "country": "fra", "venue": "Open Data Day 2016 & Bathrooms Worldwide", "organizer": "Open Beauty Facts & Open Food Facts", "description": "Landmark Open Data Day 2016 mission launching Open Beauty Facts into bathroom cabinets worldwide. Opening data for shampoos to decode complex Latin INCI ingredients, allergens, silicones, and preservatives (parabens, phenoxyethanol).", "image": "https://world.openfoodfacts.org/images/misc/open-beauty-facts-logo.png", "image_caption": "What's in my shampoo? — Opening cosmetic ingredients for Open Data Day 2016", "products_scanned": 1200, "participants_count": 150, "link": "https://world.openbeautyfacts.org/whats-in-my-shampoo", "tags": ["shampoo", "open-beauty-facts", "cosmetics", "open-data-day", "inci", "allergens", "preservatives"]}, {"id": "organic-winery-scan-party-2015", "title": "Organic Winery Scan Party", "type": "past", "status": "completed", "date": "Autumn 2015", "start_date": "2015-10-15", "location": "France", "city": "Bordeaux Region", "country": "fra", "venue": "Local Organic Vineyard & Cellar", "organizer": "Open Food Facts Contributors", "description": "Following the Journées OFF event, contributors organized a themed scan party dedicated to organic wines, regional grape varieties, and sulfites declarations.", "image": null, "image_caption": null, "products_scanned": 65, "participants_count": 8, "link": null, "tags": ["organic", "wine", "regional"]}, {"id": "marie-claire-spain-2015", "title": "Supermarket Barcode Hunt with Marie-Claire", "type": "past", "status": "completed", "date": "Summer 2015", "start_date": "2015-07-01", "location": "Spain", "city": "Costa Brava", "country": "esp", "venue": "Local Spanish Supermarket", "organizer": "Marie-Claire Saint Maux", "description": "Marie-Claire, one of the earliest and most dedicated OFF contributors who scanned over 200 products before launch, hunting for new barcodes in Spain.", "image": "https://world.openfoodfacts.org/images/misc/marie-claire-scan-spain.jpg", "image_caption": "Marie-Claire, one of the very first OFF contributors, hunts for barcodes in a Spanish supermarket", "products_scanned": 150, "participants_count": 2, "link": "https://world.openfoodfacts.org/who-we-are", "tags": ["pioneers", "international", "spain", "historical"]}, {"id": "1st-off-general-assembly-paris-2015", "title": "1ère Assemblée Générale d'Open Food Facts & Scan Party Paris", "type": "past", "status": "completed", "date": "June 20, 2015", "start_date": "2015-06-20", "location": "Paris, France", "city": "Paris", "country": "fra", "venue": "Open Food Facts General Assembly (XWiki Offices)", "organizer": "Open Food Facts Community", "description": "Les contributeurs pionniers d'Open Food Facts réunis lors de la toute première assemblée générale pour scanner des produits et cartographier les ingrédients ensemble à Paris.", "image": "https://world.openfoodfacts.org/images/misc/scanparty-off-general-meeting-20150620.jpg", "image_caption": "Scanning products at the 1st Open Food Facts association general assembly in Paris — June 20th 2015", "products_scanned": 120, "participants_count": 25, "link": "https://world.openfoodfacts.org/who-we-are", "tags": ["general-assembly", "historical", "community"]}, {"id": "impromptu-chinese-market-lyon-2015", "title": "Impromptu Asian Grocery Scan Party", "type": "past", "status": "completed", "date": "June 1, 2015", "start_date": "2015-06-01", "location": "Lyon, France", "city": "Lyon", "country": "fra", "venue": "Asian Specialty Grocery Store", "organizer": "Open Food Facts Volunteers", "description": "Spontaneous scan party in an Asian supermarket in Lyon, deciphering multilingual packaging, ingredient lists, and international barcodes for Open Food Facts.", "image": "https://world.openfoodfacts.org/images/misc/scanparty-lyon-20150601.jpg", "image_caption": "Impromptu scan party in a Chinese food store in Lyon, France in June 2015", "products_scanned": 85, "participants_count": 6, "link": null, "tags": ["international", "specialty-food", "lyon", "historical"]}, {"id": "open-food-hunt-2015", "title": "Open Food Hunt — Open Data Day 2015", "type": "past", "status": "completed", "date": "February 21 - March 1, 2015", "start_date": "2015-02-21", "location": "Worldwide (150+ Countries)", "city": "Worldwide", "country": "fra", "venue": "Global Open Data Day Meetups & Homes", "organizer": "Open Food Facts Global Community", "description": "Ambitious week-long international scavenger hunt on Open Data Day 2015 rewarding Open Food Explorers and Ambassadors to bring food product data to 150+ underrepresented countries.", "image": "https://world.openfoodfacts.org/images/misc/open-food-hunt-2015.652x446.png", "image_caption": "Open Food Hunt 2015 illustration by François Lecomte", "products_scanned": 3500, "participants_count": 320, "link": "https://world.openfoodfacts.org/open-food-hunt-2015", "tags": ["open-data-day", "international", "explorers", "gamification", "historical"]}, {"id": "paris-scan-party-night-2014", "title": "Paris Scan Party Night", "type": "past", "status": "completed", "date": "May 22, 2014", "start_date": "2014-05-22", "location": "Paris, France", "city": "Paris", "country": "fra", "venue": "Paris City Center", "organizer": "Open Food Facts Community", "description": "An evening scan party gathering open data enthusiasts in Paris to scan supermarket shelves and discuss food label transparency.", "image": "https://world.openfoodfacts.org/images/misc/scanparty.640x480.png", "image_caption": "Yes they scan! Paris Scan Party Night banner", "products_scanned": 110, "participants_count": 15, "link": "https://blog.openfoodfacts.org/fr/news/vous-etes-libres-ce-soir-scan-party-le-22-mai-a-paris", "tags": ["meetup", "paris", "historical"]}, {"id": "whats-in-my-yogurt", "title": "What's in my yogurt? (Opération Yaourts)", "type": "past", "status": "completed", "date": "February 22, 2014", "start_date": "2014-02-22", "location": "Worldwide & Online", "city": "Global", "country": "fra", "venue": "Open Data Day 2014 & whatsinmyyogurt.com", "organizer": "Open Food Facts Global Community", "description": "Global Open Data Day 2014 sprint inviting citizens worldwide to photograph and analyze yogurts. Comparing sugars, fat, fruit percentages, and portion sizes (125g in France vs 180g in Switzerland), establishing multilingual yogurt classification.", "image": "https://fr.openfoodfacts.org/images/misc/yogurt-400x300.png", "image_caption": "What's in my yogurt? — Open Data Day 2014 global crowdsourcing campaign", "products_scanned": 1000, "participants_count": 120, "link": "https://world.openfoodfacts.org/whats-in-my-yogurt", "tags": ["yogurt", "dairy", "open-data-day", "global", "trojan-horse", "sugar", "portion-size"]}, {"id": "operation-sodas", "title": "Opération Sodas", "type": "past", "status": "completed", "date": "June 18-24, 2012", "start_date": "2012-06-18", "location": "France & Online", "city": "Paris & Nantes", "country": "fra", "venue": "Nationwide Supermarkets & liberTIC Nantes", "organizer": "Open Food Facts Community & liberTIC", "description": "The very first collective data sprint in Open Food Facts history! Launched just weeks after OFF's creation, mobilizing 60+ pioneer contributors, OWNI data journalists, and Terra Eco to map sugars, additives, and brand differences across 150 sodas, sparking the creation of the 3-click chart feature.", "image": "https://fr.openfoodfacts.org/images/misc/operation-soda.png", "image_caption": "Opération Sodas — The landmark first collective data sprint of Open Food Facts in June 2012", "products_scanned": 150, "participants_count": 60, "link": "https://world.openfoodfacts.org/operation-sodas", "tags": ["sodas", "historical", "first-operation", "data-journalism", "libertic", "sugar", "additives"]}];
 const SP_HERO_PHOTOS = [{"url": "https://world.openfoodfacts.org/images/misc/scanparty-off-general-meeting-20150620.jpg", "title": "1ère Assemblée Générale d'Open Food Facts à Paris", "loc": "Paris, France (2015)", "tag": "Photo historique", "desc": "Les contributeurs pionniers photographient et scannent des centaines de produits dès 2015."}, {"url": "https://world.openfoodfacts.org/images/misc/scanparty-lyon-20150601.jpg", "title": "Scan Party à Lyon", "loc": "Lyon (2015)", "tag": "Scan Party", "desc": "Juin 2015 : Expédition spontanée dans une épicerie asiatique pour décoder et indexer des dizaines de spécialités."}, {"url": "https://world.openfoodfacts.org/images/misc/marie-claire-scan-spain.jpg", "title": "Marie-Claire, pionnière de la 1ère heure", "loc": "Spain (2015)", "tag": "Pioneer", "desc": "Chassant les codes-barres en Espagne après avoir ajouté plus de 200 produits avant même le lancement public !"}, {"url": "https://world.openfoodfacts.org/images/misc/scanparty.640x480.png", "title": "Yes They Scan!", "loc": "World", "tag": "Scan Party", "desc": "Une <strong>Scan Party</strong> est un atelier collaboratif et chaleureux où citoyens, bénévoles et consommateurs se réunissent dans un supermarché, une épicerie coopérative ou un tiers-lieu pour photographier les codes-barres, ingrédients, tableaux nutritionnels et emballages des aliments afin de les ajouter à <strong>Open Food Facts</strong>."}];
-const SP_SAMPLE_PRODUCTS = [{"id": 1, "name": "Pâte à tartiner noisettes bio", "brand": "Bio Terroir", "barcode": "3017620422003", "icon": "🌰", "nutri": "E", "nutriColor": "#ef4444", "nova": "4", "eco": "C", "packaging": "Pot en verre & couvercle alu"}, {"id": 2, "name": "Lait d'avoine sans sucre 1L", "brand": "Green Harvest", "barcode": "7350041864009", "icon": "🥛", "nutri": "A", "nutriColor": "#22c55e", "nova": "1", "eco": "A", "packaging": "Tetra Pak"}, {"id": 3, "name": "Chocolat noir 85% équitable", "brand": "Cacao Libre", "barcode": "7613035821102", "icon": "🍫", "nutri": "B", "nutriColor": "#84cc16", "nova": "2", "eco": "B", "packaging": "Papier recyclable & alu"}, {"id": 4, "name": "Kombucha citron pétillant", "brand": "Pure Bubbles", "barcode": "3270190201104", "icon": "🍹", "nutri": "B", "nutriColor": "#84cc16", "nova": "3", "eco": "A", "packaging": "Bouteille en verre consignée"}];
 const SP_CHECKLIST = [{"id": 1, "text": "Contacter le magasin ou lieu d'accueil pour convenir de la date"}, {"id": 2, "text": "Télécharger les affiches Canva et imprimer la signalétique"}, {"id": 3, "text": "Choisir votre méthode : App Mobile (Wi-Fi) ou Photos Hors-Ligne"}, {"id": 4, "text": "Annoncer l'atelier sur Slack (#scanparty / #scanparty_fr) et vos réseaux"}, {"id": 5, "text": "Former les binômes : un manipulateur de produit, un photographe"}, {"id": 6, "text": "Après l'atelier : téléversement des photos sur pro.openfoodfacts.org et célébration !"}];
 
 let spCurrentFilter = "all";
-let spSimScans = 0;
 let spCheckedTasks = new Set();
 
 function switchSpHeroPhoto(index) {
@@ -1656,67 +1407,6 @@ function switchSpHeroPhoto(index) {
       else thumb.classList.remove("active");
     }
   });
-}
-
-function renderSpSimulator() {
-  const container = document.getElementById("sp-shelf-container");
-  if (!container) return;
-
-  container.innerHTML = SP_SAMPLE_PRODUCTS.map(p => `
-    <div class="sp-prod-card" onclick="scanSpProduct(${p.id})" id="sp-prod-${p.id}">
-      <span class="sp-prod-emoji">${p.icon}</span>
-      <div class="sp-prod-info">
-        <h5>${p.name}</h5>
-        <p>${p.brand}</p>
-        <span class="sp-prod-ean">${p.barcode}</span>
-      </div>
-      <span style="margin-left: auto; font-size: 0.78rem; font-weight: 700; color: #ea580c;">
-        Scanner ce produit &rarr;
-      </span>
-    </div>
-  `).join("");
-
-  scanSpProduct(1);
-}
-
-function scanSpProduct(id) {
-  const item = SP_SAMPLE_PRODUCTS.find(p => p.id === id);
-  if (!item) return;
-
-  spSimScans++;
-
-  SP_SAMPLE_PRODUCTS.forEach(p => {
-    const el = document.getElementById("sp-prod-" + p.id);
-    if (el) {
-      if (p.id === id) el.classList.add("active");
-      else el.classList.remove("active");
-    }
-  });
-
-  document.getElementById("sp-sim-icon").innerText = item.icon;
-  document.getElementById("sp-sim-title").innerText = item.name;
-  document.getElementById("sp-sim-brand").innerText = item.brand;
-  document.getElementById("sp-sim-code").innerText = item.barcode;
-  document.getElementById("sp-sim-pkg").innerText = item.packaging;
-  
-  const nutriEl = document.getElementById("sp-sim-nutri");
-  nutriEl.innerText = item.nutri;
-  nutriEl.style.color = item.nutriColor;
-
-  document.getElementById("sp-sim-nova").innerText = "Groupe " + item.nova;
-  document.getElementById("sp-sim-eco").innerText = "Classe " + item.eco;
-
-  const now = new Date();
-  document.getElementById("sp-sim-time").innerText = now.toLocaleTimeString();
-
-  const target = 50;
-  const current = Math.min(spSimScans * 10, target);
-  const pct = Math.min((current / target) * 100, 100);
-
-  document.getElementById("sp-sim-counter").innerText = current + " / " + target + " scans";
-  document.getElementById("sp-sim-progress").style.width = pct + "%";
-
-  triggerSpConfetti();
 }
 
 function renderSpChecklist() {
@@ -1746,9 +1436,6 @@ function updateSpChecklistProgress() {
   const el = document.getElementById("sp-checklist-status");
   if (el) {
     el.innerText = spCheckedTasks.size + " / " + SP_CHECKLIST.length + " complétées";
-  }
-  if (spCheckedTasks.size === SP_CHECKLIST.length && SP_CHECKLIST.length > 0) {
-    triggerSpConfetti();
   }
 }
 
@@ -1830,72 +1517,13 @@ function searchSpEvents() {
   renderSpEvents(spCurrentFilter, search ? search.value : "");
 }
 
-
-function triggerSpConfetti() {
-  const canvas = document.getElementById('sp-confetti-canvas');
-  if (!canvas) return;
-  const ctx = canvas.getContext('2d');
-  if (!ctx) return;
-
-  const dpr = window.devicePixelRatio || 1;
-  const width = window.innerWidth;
-  const height = window.innerHeight;
-
-  canvas.width = width * dpr;
-  canvas.height = height * dpr;
-  ctx.scale(dpr, dpr);
-
-  const particles = [];
-  const colors = ['#ea580c', '#16a34a', '#0284c7', '#7c3aed', '#f59e0b'];
-
-  for (let i = 0; i < 25; i++) {
-    particles.push({
-      x: width * 0.7 + (Math.random() - 0.5) * 80,
-      y: height * 0.6 + (Math.random() - 0.5) * 40,
-      vx: (Math.random() - 0.5) * 8,
-      vy: Math.random() * -6 - 3,
-      size: Math.random() * 7 + 4,
-      color: colors[Math.floor(Math.random() * colors.length)],
-      alpha: 1
-    });
-  }
-
-  function animate() {
-    ctx.clearRect(0, 0, width, height);
-    let active = false;
-
-    particles.forEach(p => {
-      p.x += p.vx;
-      p.y += p.vy;
-      p.vy += 0.25;
-      p.alpha -= 0.02;
-
-      if (p.alpha > 0) {
-        active = true;
-        ctx.save();
-        ctx.globalAlpha = Math.max(0, p.alpha);
-        ctx.fillStyle = p.color;
-        ctx.fillRect(p.x, p.y, p.size, p.size);
-        ctx.restore();
-      }
-    });
-
-    if (active) requestAnimationFrame(animate);
-    else ctx.clearRect(0, 0, width, height);
-  }
-
-  animate();
-}
-
 // Initialize
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', () => {
-    renderSpSimulator();
     renderSpChecklist();
     renderSpEvents('all');
   });
 } else {
-  renderSpSimulator();
   renderSpChecklist();
   renderSpEvents('all');
 }
