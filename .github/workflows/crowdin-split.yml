@@ -14,24 +14,28 @@ permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   synchronize-with-crowdin:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@v7.0.1
 
       - name: Set up Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        uses: actions/setup-python@v7.1.0
         with:
           python-version: '3.x'
 
       - name: Sync knowledge panels
-        uses: crowdin/github-action@d651c77756acbe11a31d77a6fb79d8a239e1e05a # v3.6.0
+        uses: crowdin/github-action@v3.6.1
         with:
           upload_sources: true
-          upload_translations: true
+          upload_translations: false
           download_translations: true
           config: 'crowdin-kp.yml'
           pull_request_title: 'feat: Knowledge panels translations'
@@ -48,7 +52,7 @@ jobs:
 
       - name: Upload cleaned translations to Crowdin (manual re-upload only)
         if: github.event_name == 'workflow_dispatch' && inputs.reupload_clean_translations == true
-        uses: crowdin/github-action@d651c77756acbe11a31d77a6fb79d8a239e1e05a # v3.6.0
+        uses: crowdin/github-action@v3.6.1
         with:
           upload_sources: true
           upload_translations: true
@@ -68,7 +72,7 @@ jobs:
           git clean -fd lang/
 
       - name: Sync static pages
-        uses: crowdin/github-action@d651c77756acbe11a31d77a6fb79d8a239e1e05a # v3.6.0
+        uses: crowdin/github-action@v3.6.1
         with:
           upload_sources: true
           upload_translations: false
