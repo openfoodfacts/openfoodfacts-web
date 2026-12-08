@@ -34,8 +34,8 @@ DATA_DIR = os.path.join(REPO_ROOT, "data")
 SCAN_PARTIES_DIR = os.path.join(DATA_DIR, "scan_parties")
 COMPILED_JSON = os.path.join(DATA_DIR, "scan_parties.json")
 
-VALID_TYPES = {"upcoming", "past"}
-VALID_STATUSES = {"upcoming", "completed", "cancelled"}
+VALID_TYPES = {"upcoming", "ongoing", "past"}
+VALID_STATUSES = {"upcoming", "ongoing", "completed", "cancelled"}
 
 def validate_scan_party(item, filepath):
     errors = []
@@ -115,12 +115,14 @@ def load_scan_parties(directory=SCAN_PARTIES_DIR, validate=True):
 
         items.append(data)
 
+    ongoing_items = [i for i in items if i.get("type") == "ongoing"]
     upcoming_items = [i for i in items if i.get("type") == "upcoming"]
-    past_items = [i for i in items if i.get("type") != "upcoming"]
-    upcoming_items.sort(key=lambda x: (x.get("start_date") or "9999", x.get("title", "")))
-    past_items.sort(key=lambda x: (x.get("start_date") or "0000", x.get("title", "")), reverse=True)
+    past_items = [i for i in items if i.get("type") not in ("upcoming", "ongoing")]
+    ongoing_items.sort(key=lambda x: (x.get("start_date") or "9999", str(x.get("title", ""))))
+    upcoming_items.sort(key=lambda x: (x.get("start_date") or "9999", str(x.get("title", ""))))
+    past_items.sort(key=lambda x: (x.get("start_date") or "0000", str(x.get("title", ""))), reverse=True)
 
-    sorted_items = upcoming_items + past_items
+    sorted_items = ongoing_items + upcoming_items + past_items
     return sorted_items, all_errors, all_warnings
 
 
@@ -236,6 +238,7 @@ SP_STRINGS = {
         "dir_title": "Annuaire des Scan Parties",
         "dir_lead": "Découvrez les ateliers à venir et revivez les moments forts des scan parties passées :",
         "filter_all": "Tous les ateliers",
+        "filter_ongoing": "En cours",
         "filter_upcoming": "À venir",
         "filter_past": "Éditions passées",
         "search_placeholder": "🔍 Filtrer par ville, lieu, pays...",
@@ -255,6 +258,7 @@ SP_STRINGS = {
         "partner_title": "Avec le soutien de la Fondation de France",
         "partner_desc": "Open Food Facts remercie chaleureusement la <strong>Fondation de France</strong> pour son soutien déterminant aux projets de science citoyenne, d'engagement participatif et d'ouverture des données pour une alimentation saine, transparente et durable accessible à tous.",
         "partner_link_text": "En savoir plus sur la Fondation de France &rarr;",
+        "js_ongoing": "En cours",
         "js_upcoming": "À venir",
         "js_past": "Édition passée",
         "js_read_more": "Lire le dossier &rarr;",
@@ -372,6 +376,7 @@ SP_STRINGS = {
         "dir_title": "Scan-Party-Verzeichnis",
         "dir_lead": "Entdecken Sie bevorstehende Workshops und blicken Sie auf vergangene Veranstaltungen zurück:",
         "filter_all": "Alle Workshops",
+        "filter_ongoing": "Laufend",
         "filter_upcoming": "Bevorstehend",
         "filter_past": "Vergangene Events",
         "search_placeholder": "🔍 Nach Stadt, Ort, Land filtern...",
@@ -391,6 +396,7 @@ SP_STRINGS = {
         "partner_title": "Mit Unterstützung der Fondation de France",
         "partner_desc": "Open Food Facts dankt der <strong>Fondation de France</strong> herzlich für ihre entscheidende Unterstützung von Bürgerwissenschaft und offener Lebensmitteltransparenz.",
         "partner_link_text": "Mehr über die Fondation de France erfahren &rarr;",
+        "js_ongoing": "Laufend",
         "js_upcoming": "Bevorstehend",
         "js_past": "Vergangenes Event",
         "js_read_more": "Dossier lesen &rarr;",
@@ -508,6 +514,7 @@ SP_STRINGS = {
         "dir_title": "Elenco delle Scan Party",
         "dir_lead": "Scopri i prossimi laboratori ed esplora gli eventi passati in tutto il mondo:",
         "filter_all": "Tutti gli eventi",
+        "filter_ongoing": "In corso",
         "filter_upcoming": "In programma",
         "filter_past": "Eventi passati",
         "search_placeholder": "🔍 Filtra per città, luogo, paese...",
@@ -527,6 +534,7 @@ SP_STRINGS = {
         "partner_title": "Con il sostegno della Fondation de France",
         "partner_desc": "Open Food Facts ringrazia calorosamente la <strong>Fondation de France</strong> per il suo prezioso supporto alla scienza civica partecipativa e all'apertura dei dati alimentari.",
         "partner_link_text": "Scopri di più sulla Fondation de France &rarr;",
+        "js_ongoing": "In corso",
         "js_upcoming": "In programma",
         "js_past": "Evento passato",
         "js_read_more": "Leggi la scheda &rarr;",
@@ -644,6 +652,7 @@ SP_STRINGS = {
         "dir_title": "Directorio de Scan Parties",
         "dir_lead": "Descubre los próximos talleres y revive las ediciones pasadas en todo el mundo:",
         "filter_all": "Todos los talleres",
+        "filter_ongoing": "En curso",
         "filter_upcoming": "Próximos",
         "filter_past": "Ediciones pasadas",
         "search_placeholder": "🔍 Filtrar por ciudad, lugar, país...",
@@ -663,6 +672,7 @@ SP_STRINGS = {
         "partner_title": "Con el apoyo de la Fondation de France",
         "partner_desc": "Open Food Facts agradece sinceramente a la <strong>Fondation de France</strong> su apoyo continuado a la ciencia ciudadana participativa y a la apertura de datos alimentarios.",
         "partner_link_text": "Más información sobre la Fondation de France &rarr;",
+        "js_ongoing": "En curso",
         "js_upcoming": "Próximo",
         "js_past": "Edición pasada",
         "js_read_more": "Ver ficha completa &rarr;",
@@ -780,6 +790,7 @@ SP_STRINGS = {
         "dir_title": "Overzicht van Scan Parties",
         "dir_lead": "Ontdek aankomende workshops en bekijk eerdere evenementen wereldwijd:",
         "filter_all": "Alle workshops",
+        "filter_ongoing": "Lopend",
         "filter_upcoming": "Binnenkort",
         "filter_past": "Eerdere edities",
         "search_placeholder": "🔍 Filter op stad, locatie, land...",
@@ -799,6 +810,7 @@ SP_STRINGS = {
         "partner_title": "Met steun van de Fondation de France",
         "partner_desc": "Open Food Facts bedankt de <strong>Fondation de France</strong> hartelijk voor de steun aan participatieve burgerwetenschap en open voedseltransparantie voor iedereen.",
         "partner_link_text": "Meer informatie over de Fondation de France &rarr;",
+        "js_ongoing": "Lopend",
         "js_upcoming": "Binnenkort",
         "js_past": "Eerdere editie",
         "js_read_more": "Bekijk verslag &rarr;",
@@ -916,6 +928,7 @@ SP_STRINGS = {
         "dir_title": "Scan Parties Directory",
         "dir_lead": "Explore upcoming gatherings and historical scan parties from around the world:",
         "filter_all": "All Events",
+        "filter_ongoing": "Ongoing",
         "filter_upcoming": "Upcoming",
         "filter_past": "Past Events",
         "search_placeholder": "🔍 Filter by city, venue, country...",
@@ -935,6 +948,7 @@ SP_STRINGS = {
         "partner_title": "Supported by Fondation de France",
         "partner_desc": "Open Food Facts warmly thanks the <strong>Fondation de France</strong> for its generous support of citizen participatory science, civic engagement, and open food data democratization for healthier and more sustainable food systems.",
         "partner_link_text": "Learn more about Fondation de France &rarr;",
+        "js_ongoing": "Ongoing",
         "js_upcoming": "Upcoming",
         "js_past": "Past Event",
         "js_read_more": "Read full dossier &rarr;",
@@ -1703,6 +1717,7 @@ def generate_html(events, lang="en"):
   padding: 0.2rem 0.55rem;
   border-radius: 4px;
 }}
+.sp-badge-ongoing {{ background: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; }}
 .sp-badge-upcoming {{ background: #fff7ed; color: #ea580c; border: 1px solid #fed7aa; }}
 .sp-badge-past {{ background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; }}
 .sp-event-date {{
@@ -2297,6 +2312,7 @@ def generate_html(events, lang="en"):
     <div class="sp-dir-controls">
       <div class="sp-filter-tabs">
         <button type="button" class="sp-filter-tab active" id="tab-all" onclick="filterSpEvents('all')">{t["filter_all"]}</button>
+        <button type="button" class="sp-filter-tab" id="tab-ongoing" onclick="filterSpEvents('ongoing')">{t["filter_ongoing"]}</button>
         <button type="button" class="sp-filter-tab" id="tab-upcoming" onclick="filterSpEvents('upcoming')">{t["filter_upcoming"]}</button>
         <button type="button" class="sp-filter-tab" id="tab-past" onclick="filterSpEvents('past')">{t["filter_past"]}</button>
       </div>
@@ -2446,6 +2462,7 @@ function renderSpEvents(filter = "all", searchQuery = "") {{
   const q = (searchQuery || "").toLowerCase().trim();
 
   const filtered = SP_EVENTS.filter(e => {{
+    if (filter === "ongoing" && e.type !== "ongoing") return false;
     if (filter === "upcoming" && e.type !== "upcoming") return false;
     if (filter === "past" && e.type !== "past") return false;
     if (q) {{
@@ -2468,8 +2485,8 @@ function renderSpEvents(filter = "all", searchQuery = "") {{
     <div class="sp-event-card">
       <div>
         <div class="sp-event-top">
-          <span class="sp-event-badge ${{e.type === 'upcoming' ? 'sp-badge-upcoming' : 'sp-badge-past'}}">
-            ${{e.type === 'upcoming' ? '{t["js_upcoming"]}' : '{t["js_past"]}'}}
+          <span class="sp-event-badge ${{e.type === 'ongoing' ? 'sp-badge-ongoing' : (e.type === 'upcoming' ? 'sp-badge-upcoming' : 'sp-badge-past')}}">
+            ${{e.type === 'ongoing' ? '{t["js_ongoing"]}' : (e.type === 'upcoming' ? '{t["js_upcoming"]}' : '{t["js_past"]}')}}
           </span>
           <span class="sp-event-date">📅 ${{e.date}}</span>
         </div>
@@ -2501,7 +2518,7 @@ function renderSpEvents(filter = "all", searchQuery = "") {{
 
 function filterSpEvents(tab) {{
   spCurrentFilter = tab;
-  ['all', 'upcoming', 'past'].forEach(t => {{
+  ['all', 'ongoing', 'upcoming', 'past'].forEach(t => {{
     const el = document.getElementById("tab-" + t);
     if (el) {{
       if (t === tab) el.classList.add('active');
@@ -2546,11 +2563,12 @@ def compile_scan_parties(check_only=False, verbose=True):
             print(f"  - {e}")
         return False
 
+    ongoing_count = sum(1 for e in items if e.get("type") == "ongoing")
     upcoming_count = sum(1 for e in items if e.get("type") == "upcoming")
     past_count = sum(1 for e in items if e.get("type") == "past")
 
     if verbose:
-        print(f"✅ Validated {len(items)} scan parties (Upcoming: {upcoming_count}, Past: {past_count})")
+        print(f"✅ Validated {len(items)} scan parties (Ongoing: {ongoing_count}, Upcoming: {upcoming_count}, Past: {past_count})")
 
     if check_only:
         return True
