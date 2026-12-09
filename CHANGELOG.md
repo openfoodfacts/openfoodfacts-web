@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.15.0](https://github.com/openfoodfacts/openfoodfacts-web/compare/v1.14.0...v1.15.0) (2026-12-08)
+
+
+### Features
+
+* **scan-parties:** add ongoing badge and update 2026 scan parties ([#1174](https://github.com/openfoodfacts/openfoodfacts-web/issues/1174)) ([4dbf470](https://github.com/openfoodfacts/openfoodfacts-web/commit/4dbf4705c4cd419226fe0c69101eea30fa1e36df))
+
 ## [1.14.0](https://github.com/openfoodfacts/openfoodfacts-web/compare/v1.13.0...v1.14.0) (2026-12-07)
 
 
