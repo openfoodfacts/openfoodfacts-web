@@ -36,3 +36,50 @@ Barcode clash can however happen on shorter codes (EAN-8) that are typically reu
 In the long term, we encourage producers to move to EAN-13 to avoid those barcode clashes.
 
 ---
+
+## How can I see edit history for some product?
+
+These instructions were written 2026.11.06. If the interface was changed, please, request to update this answer. 
+
+**Website**
+
+When you're on product page, click "Edit the page" and go down almost to the page end. You should see something like that:
+
+![The edit history at the bottom of the product edit page](https://github.com/user-attachments/assets/e362a751-9a51-4d27-9068-2a15a8bf9158)
+
+Its structure is:
+- when this change was made
+- username and user-id, who made this change
+- what was changed
+
+**Mobile app**
+
+Unfortunately, it is not possible at the moment.
+
+---
+
+## How can I contact to some other editor?
+
+Unfortunately, you can't do it directly through the OFF. Depending on the reason you want to connect with this editor, you can try to do next things: 
+
+- If you just need an advice, ask it on [Forum](https://forum.openfoodfacts.org/) or [Slack](https://slack.openfoodfacts.org/). 
+- If this editor contributes destructive edits, you can report this behavior to moderators. Don't forget to add an explanation, why you think edits of this user look you destructive for you. 
+- If you really want to contact with specific user. You can try your luck and try to ask on Forum or Slack something like 'Is there editor with this nickname here?', but with a great chance it will not work. Most of contributors are not their members or are not active on Slack or Forum. 
+
+Relevant Forum discussion: https://forum.openfoodfacts.org/t/how-can-i-contact-with-some-editor/2414/
+
+
+*Sources:* https://forum.openfoodfacts.org/t/how-can-i-contact-with-some-editor/2414/
+
+---
+
+## Can I follow some product to get notifications every time it is changed?
+
+No, that's not possible at the moment.
+
+Relevant forum discussion: https://forum.openfoodfacts.org/t/is-there-any-notification-mechanism-when-someone-edits-products-i-already-edited-earlier/2252
+
+
+*Sources:* https://forum.openfoodfacts.org/t/is-there-any-notification-mechanism-when-someone-edits-products-i-already-edited-earlier/2252
+
+---
