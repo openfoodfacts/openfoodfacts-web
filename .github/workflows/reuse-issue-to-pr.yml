@@ -15,10 +15,10 @@ concurrency:
 
 jobs:
   process-reuse-issue:
-    # Run only if the issue has the 'reuse' or 'showcase' label
+    # Run only if the issue has the 'reuse' or 'showcase' label, or '[Reuse]:' title prefix
     if: >
       (github.event.action == 'labeled' && (github.event.label.name == 'reuse' || github.event.label.name == 'showcase')) ||
-      (github.event.action == 'opened' && (contains(github.event.issue.labels.*.name, 'reuse') || contains(github.event.issue.labels.*.name, 'showcase')))
+      (github.event.action == 'opened' && (contains(github.event.issue.labels.*.name, 'reuse') || contains(github.event.issue.labels.*.name, 'showcase') || startsWith(github.event.issue.title, '[Reuse]:')))
     runs-on: ubuntu-latest
 
     steps:
