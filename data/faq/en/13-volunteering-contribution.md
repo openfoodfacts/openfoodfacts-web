@@ -63,7 +63,7 @@ Unfortunately, it is not possible at the moment.
 Unfortunately, you can't do it directly through the OFF. Depending on the reason you want to connect with this editor, you can try to do next things: 
 
 - If you just need an advice, ask it on [Forum](https://forum.openfoodfacts.org/) or [Slack](https://slack.openfoodfacts.org/). 
-- If this editor contributes destructive edits, you can report this behavior to moderators. Don't forget to add an explanation, why you think edits of this user look you destructive for you. 
+- If this editor makes destructive edits, report them to the moderators through NutriPatrol: on the product page, open **Report a problem** and choose **Report this product to our moderators**. Add a short explanation of why the edits look destructive to you.
 - If you really want to contact with specific user. You can try your luck and try to ask on Forum or Slack something like 'Is there editor with this nickname here?', but with a great chance it will not work. Most of contributors are not their members or are not active on Slack or Forum. 
 
 Relevant Forum discussion: https://forum.openfoodfacts.org/t/how-can-i-contact-with-some-editor/2414/
