@@ -365,9 +365,9 @@ def build_scan_party_dict(
     if status:
         status = clean_dropdown(status)
         if status not in VALID_STATUSES:
-            status = "completed" if event_type == "past" else "upcoming"
+            status = "completed" if event_type == "past" else event_type
     else:
-        status = "completed" if event_type == "past" else "upcoming"
+        status = "completed" if event_type == "past" else event_type
 
     # Dates
     date = clean_field_value(date)
@@ -629,8 +629,8 @@ def main():
     parser = argparse.ArgumentParser(description="Add or update a scan party in Open Food Facts.")
     parser.add_argument("--id", help="Explicit event ID (slug)")
     parser.add_argument("--title", help="Event title")
-    parser.add_argument("--type", choices=["upcoming", "past"], default=None, help="Event timing type")
-    parser.add_argument("--status", choices=["upcoming", "completed", "cancelled"], help="Event status")
+    parser.add_argument("--type", choices=["upcoming", "ongoing", "past"], default=None, help="Event timing type")
+    parser.add_argument("--status", choices=["upcoming", "ongoing", "completed", "cancelled"], help="Event status")
     parser.add_argument("--date", help="Display date string")
     parser.add_argument("--start-date", help="Start date YYYY-MM-DD")
     parser.add_argument("--location", help="Location (e.g. 'Paris, France')")

@@ -34,8 +34,8 @@ DATA_DIR = os.path.join(REPO_ROOT, "data")
 SCAN_PARTIES_DIR = os.path.join(DATA_DIR, "scan_parties")
 COMPILED_JSON = os.path.join(DATA_DIR, "scan_parties.json")
 
-VALID_TYPES = {"upcoming", "past"}
-VALID_STATUSES = {"upcoming", "completed", "cancelled"}
+VALID_TYPES = {"upcoming", "ongoing", "past"}
+VALID_STATUSES = {"upcoming", "ongoing", "completed", "cancelled"}
 
 def validate_scan_party(item, filepath):
     errors = []
@@ -115,12 +115,14 @@ def load_scan_parties(directory=SCAN_PARTIES_DIR, validate=True):
 
         items.append(data)
 
+    ongoing_items = [i for i in items if i.get("type") == "ongoing"]
     upcoming_items = [i for i in items if i.get("type") == "upcoming"]
-    past_items = [i for i in items if i.get("type") != "upcoming"]
-    upcoming_items.sort(key=lambda x: (x.get("start_date") or "9999", x.get("title", "")))
-    past_items.sort(key=lambda x: (x.get("start_date") or "0000", x.get("title", "")), reverse=True)
+    past_items = [i for i in items if i.get("type") not in ("upcoming", "ongoing")]
+    ongoing_items.sort(key=lambda x: (x.get("start_date") or "9999", str(x.get("title", ""))))
+    upcoming_items.sort(key=lambda x: (x.get("start_date") or "9999", str(x.get("title", ""))))
+    past_items.sort(key=lambda x: (x.get("start_date") or "0000", str(x.get("title", ""))), reverse=True)
 
-    sorted_items = upcoming_items + past_items
+    sorted_items = ongoing_items + upcoming_items + past_items
     return sorted_items, all_errors, all_warnings
 
 
@@ -133,7 +135,6 @@ SP_STRINGS = {
         "btn_organize": "🚀 Déclarer / Organiser un atelier",
         "btn_kit": "📦 Guide de l'hôte & Affiches Canva",
         "btn_workflows": "📱 2 façons de scanner",
-        "btn_simulator": "🎮 Simulateur de scan",
         "btn_directory": "📅 Annuaire des ateliers",
         "stat_products_num": "3,8M+",
         "stat_products_label": "Produits ouverts",
@@ -215,13 +216,6 @@ SP_STRINGS = {
         "seq_s4_desc": "Valeurs pour 100g / 100ml (calories, sucres, sel, graisses).",
         "seq_s5_title": "5. Emballage & Tri",
         "seq_s5_desc": "Consignes de tri (Triman), matières plastiques (PET, PEHD, etc.).",
-        "sim_badge": "Simulateur Interactif",
-        "sim_title": "Simulateur de Scan Party",
-        "sim_lead": "Cliquez sur les produits du rayon pour observer comment l'analyse s'effectue en temps réel !",
-        "sim_shelf_title": "Rayon du magasin :",
-        "sim_card_title": "Fiche Open Food Facts en direct",
-        "sim_scan_btn": "Scanner ce produit &rarr;",
-        "sim_goal_label": "Progression de l'atelier :",
         "kit_badge": "Ressources & Guides",
         "kit_title": "La boîte à outils de l'organisateur",
         "kit_lead": "Tout ce dont vous avez besoin pour préparer, animer et communiquer sur votre Scan Party :",
@@ -244,6 +238,7 @@ SP_STRINGS = {
         "dir_title": "Annuaire des Scan Parties",
         "dir_lead": "Découvrez les ateliers à venir et revivez les moments forts des scan parties passées :",
         "filter_all": "Tous les ateliers",
+        "filter_ongoing": "En cours",
         "filter_upcoming": "À venir",
         "filter_past": "Éditions passées",
         "search_placeholder": "🔍 Filtrer par ville, lieu, pays...",
@@ -263,6 +258,7 @@ SP_STRINGS = {
         "partner_title": "Avec le soutien de la Fondation de France",
         "partner_desc": "Open Food Facts remercie chaleureusement la <strong>Fondation de France</strong> pour son soutien déterminant aux projets de science citoyenne, d'engagement participatif et d'ouverture des données pour une alimentation saine, transparente et durable accessible à tous.",
         "partner_link_text": "En savoir plus sur la Fondation de France &rarr;",
+        "js_ongoing": "En cours",
         "js_upcoming": "À venir",
         "js_past": "Édition passée",
         "js_read_more": "Lire le dossier &rarr;",
@@ -277,7 +273,6 @@ SP_STRINGS = {
         "btn_organize": "🚀 Workshop melden / veranstalten",
         "btn_kit": "📦 Gastgeber-Leitfaden & Canva-Flyer",
         "btn_workflows": "📱 2 Methoden zum Scannen",
-        "btn_simulator": "🎮 Scan-Simulator",
         "btn_directory": "📅 Workshop-Verzeichnis",
         "stat_products_num": "3,8M+",
         "stat_products_label": "Offene Produkte",
@@ -359,13 +354,6 @@ SP_STRINGS = {
         "seq_s4_desc": "Werte pro 100g / 100ml (Energie, Zucker, Fett, Salz).",
         "seq_s5_title": "5. Verpackung & Recycling",
         "seq_s5_desc": "Recyclingsymbole, Trennhinweise und Kunststoffarten (PET, HDPE usw.).",
-        "sim_badge": "Interaktiver Simulator",
-        "sim_title": "Scan-Party-Simulator",
-        "sim_lead": "Klicken Sie auf Produkte im Regal, um Barcode-Scan und Score-Berechnung live zu erleben!",
-        "sim_shelf_title": "Supermarktregal:",
-        "sim_card_title": "Live Open Food Facts Produktinspektor",
-        "sim_scan_btn": "Dieses Produkt scannen &rarr;",
-        "sim_goal_label": "Workshop-Fortschritt:",
         "kit_badge": "Ressourcen & Leitfäden",
         "kit_title": "Die Werkzeugkiste für Gastgeber",
         "kit_lead": "Alles, was Sie zur Vorbereitung, Durchführung und Bewerbung Ihrer Scan-Party benötigen:",
@@ -388,6 +376,7 @@ SP_STRINGS = {
         "dir_title": "Scan-Party-Verzeichnis",
         "dir_lead": "Entdecken Sie bevorstehende Workshops und blicken Sie auf vergangene Veranstaltungen zurück:",
         "filter_all": "Alle Workshops",
+        "filter_ongoing": "Laufend",
         "filter_upcoming": "Bevorstehend",
         "filter_past": "Vergangene Events",
         "search_placeholder": "🔍 Nach Stadt, Ort, Land filtern...",
@@ -407,6 +396,7 @@ SP_STRINGS = {
         "partner_title": "Mit Unterstützung der Fondation de France",
         "partner_desc": "Open Food Facts dankt der <strong>Fondation de France</strong> herzlich für ihre entscheidende Unterstützung von Bürgerwissenschaft und offener Lebensmitteltransparenz.",
         "partner_link_text": "Mehr über die Fondation de France erfahren &rarr;",
+        "js_ongoing": "Laufend",
         "js_upcoming": "Bevorstehend",
         "js_past": "Vergangenes Event",
         "js_read_more": "Dossier lesen &rarr;",
@@ -421,7 +411,6 @@ SP_STRINGS = {
         "btn_organize": "🚀 Segnala / Organizza un evento",
         "btn_kit": "📦 Kit per l'organizzatore & Volantini Canva",
         "btn_workflows": "📱 2 modi di scansionare",
-        "btn_simulator": "🎮 Simulatore di scansione",
         "btn_directory": "📅 Elenco degli eventi",
         "stat_products_num": "3,8M+",
         "stat_products_label": "Prodotti aperti",
@@ -503,13 +492,6 @@ SP_STRINGS = {
         "seq_s4_desc": "Valori per 100g / 100ml (calorie, zuccheri, sale, grassi).",
         "seq_s5_title": "5. Imballaggio & Riciclo",
         "seq_s5_desc": "Simboli di smaltimento e tipo di materiale (PET, HDPE, ecc.).",
-        "sim_badge": "Simulatore Interattivo",
-        "sim_title": "Simulatore di Scan Party",
-        "sim_lead": "Clicca sui prodotti sullo scaffale per vedere la scansione e il calcolo dei punteggi in tempo reale!",
-        "sim_shelf_title": "Scaffale del negozio:",
-        "sim_card_title": "Scheda Open Food Facts in tempo reale",
-        "sim_scan_btn": "Scansiona questo prodotto &rarr;",
-        "sim_goal_label": "Progresso del laboratorio:",
         "kit_badge": "Risorse & Guide",
         "kit_title": "La cassetta degli attrezzi dell'organizzatore",
         "kit_lead": "Tutto ciò di cui hai bisogno per preparare, animare e promuovere la tua Scan Party:",
@@ -532,6 +514,7 @@ SP_STRINGS = {
         "dir_title": "Elenco delle Scan Party",
         "dir_lead": "Scopri i prossimi laboratori ed esplora gli eventi passati in tutto il mondo:",
         "filter_all": "Tutti gli eventi",
+        "filter_ongoing": "In corso",
         "filter_upcoming": "In programma",
         "filter_past": "Eventi passati",
         "search_placeholder": "🔍 Filtra per città, luogo, paese...",
@@ -551,6 +534,7 @@ SP_STRINGS = {
         "partner_title": "Con il sostegno della Fondation de France",
         "partner_desc": "Open Food Facts ringrazia calorosamente la <strong>Fondation de France</strong> per il suo prezioso supporto alla scienza civica partecipativa e all'apertura dei dati alimentari.",
         "partner_link_text": "Scopri di più sulla Fondation de France &rarr;",
+        "js_ongoing": "In corso",
         "js_upcoming": "In programma",
         "js_past": "Evento passato",
         "js_read_more": "Leggi la scheda &rarr;",
@@ -565,7 +549,6 @@ SP_STRINGS = {
         "btn_organize": "🚀 Proponer / Organizar un taller",
         "btn_kit": "📦 Guía del anfitrión & Carteles Canva",
         "btn_workflows": "📱 2 formas de escanear",
-        "btn_simulator": "🎮 Simulador de escaneo",
         "btn_directory": "📅 Directorio de talleres",
         "stat_products_num": "3,8M+",
         "stat_products_label": "Productos abiertos",
@@ -647,13 +630,6 @@ SP_STRINGS = {
         "seq_s4_desc": "Valores por 100g / 100ml (calorías, azúcares, grasas, sal).",
         "seq_s5_title": "5. Envase & Reciclaje",
         "seq_s5_desc": "Símbolos de reciclaje e identificación de materiales plásticos (PET, PEAD, etc.).",
-        "sim_badge": "Simulador Interactivo",
-        "sim_title": "Simulador de Scan Party",
-        "sim_lead": "Haz clic en los productos del estante para ver el escaneo y el cálculo de puntuaciones en tiempo real.",
-        "sim_shelf_title": "Estantería de tienda:",
-        "sim_card_title": "Ficha en vivo de Open Food Facts",
-        "sim_scan_btn": "Escanear este producto &rarr;",
-        "sim_goal_label": "Progreso del taller:",
         "kit_badge": "Recursos & Guías",
         "kit_title": "Caja de herramientas del anfitrión",
         "kit_lead": "Todo lo que necesitas para preparar, dinamizar y difundir tu Scan Party:",
@@ -676,6 +652,7 @@ SP_STRINGS = {
         "dir_title": "Directorio de Scan Parties",
         "dir_lead": "Descubre los próximos talleres y revive las ediciones pasadas en todo el mundo:",
         "filter_all": "Todos los talleres",
+        "filter_ongoing": "En curso",
         "filter_upcoming": "Próximos",
         "filter_past": "Ediciones pasadas",
         "search_placeholder": "🔍 Filtrar por ciudad, lugar, país...",
@@ -695,6 +672,7 @@ SP_STRINGS = {
         "partner_title": "Con el apoyo de la Fondation de France",
         "partner_desc": "Open Food Facts agradece sinceramente a la <strong>Fondation de France</strong> su apoyo continuado a la ciencia ciudadana participativa y a la apertura de datos alimentarios.",
         "partner_link_text": "Más información sobre la Fondation de France &rarr;",
+        "js_ongoing": "En curso",
         "js_upcoming": "Próximo",
         "js_past": "Edición pasada",
         "js_read_more": "Ver ficha completa &rarr;",
@@ -709,7 +687,6 @@ SP_STRINGS = {
         "btn_organize": "🚀 Workshop aanmelden / organiseren",
         "btn_kit": "📦 Handleiding & Canva-posters",
         "btn_workflows": "📱 2 manieren om te scannen",
-        "btn_simulator": "🎮 Scan-simulator",
         "btn_directory": "📅 Overzicht van workshops",
         "stat_products_num": "3,8M+",
         "stat_products_label": "Open producten",
@@ -791,13 +768,6 @@ SP_STRINGS = {
         "seq_s4_desc": "Waarden per 100g / 100ml (energie, suikers, vetten, zout).",
         "seq_s5_title": "5. Verpakking & Recycling",
         "seq_s5_desc": "Recyclesymbolen, sorteerinstructies en type kunststof (PET, HDPE, enz.).",
-        "sim_badge": "Interactieve Simulator",
-        "sim_title": "Scan Party simulator",
-        "sim_lead": "Klik op producten in het schap om streepjescode-scans en scoreberekeningen live te zien gebeuren!",
-        "sim_shelf_title": "Winkelschap:",
-        "sim_card_title": "Live Open Food Facts productweergave",
-        "sim_scan_btn": "Scan dit product &rarr;",
-        "sim_goal_label": "Voortgang workshop:",
         "kit_badge": "Materialen & Handleidingen",
         "kit_title": "De gereedschapskist voor organisatoren",
         "kit_lead": "Alles wat je nodig hebt om je Scan Party voor te bereiden, te begeleiden en bekend te maken:",
@@ -820,6 +790,7 @@ SP_STRINGS = {
         "dir_title": "Overzicht van Scan Parties",
         "dir_lead": "Ontdek aankomende workshops en bekijk eerdere evenementen wereldwijd:",
         "filter_all": "Alle workshops",
+        "filter_ongoing": "Lopend",
         "filter_upcoming": "Binnenkort",
         "filter_past": "Eerdere edities",
         "search_placeholder": "🔍 Filter op stad, locatie, land...",
@@ -839,6 +810,7 @@ SP_STRINGS = {
         "partner_title": "Met steun van de Fondation de France",
         "partner_desc": "Open Food Facts bedankt de <strong>Fondation de France</strong> hartelijk voor de steun aan participatieve burgerwetenschap en open voedseltransparantie voor iedereen.",
         "partner_link_text": "Meer informatie over de Fondation de France &rarr;",
+        "js_ongoing": "Lopend",
         "js_upcoming": "Binnenkort",
         "js_past": "Eerdere editie",
         "js_read_more": "Bekijk verslag &rarr;",
@@ -853,7 +825,6 @@ SP_STRINGS = {
         "btn_organize": "🚀 Submit / Host a Party",
         "btn_kit": "📦 Host Toolkit & Canva Flyers",
         "btn_workflows": "📱 2 Ways to Scan",
-        "btn_simulator": "🎮 Scan Playground",
         "btn_directory": "📅 Events Directory",
         "stat_products_num": "3.8M+",
         "stat_products_label": "Open Products",
@@ -935,13 +906,6 @@ SP_STRINGS = {
         "seq_s4_desc": "Values per 100g / 100ml (calories, sugars, fats, salt).",
         "seq_s5_title": "5. Packaging & Eco",
         "seq_s5_desc": "Recycling symbols (Triman), material types (PET, HDPE, PP).",
-        "sim_badge": "Interactive Playground",
-        "sim_title": "Scan Party Simulator",
-        "sim_lead": "Click items on the shelf to see barcode scanning and score calculation in real time!",
-        "sim_shelf_title": "Store Shelf Products:",
-        "sim_card_title": "Live Open Food Facts Inspector",
-        "sim_scan_btn": "Scan this product &rarr;",
-        "sim_goal_label": "Scan Party Goal Progress:",
         "kit_badge": "Host Resources & Kit",
         "kit_title": "Host Toolkit & Marketing Materials",
         "kit_lead": "Everything you need to prepare, promote, and host your local Scan Party with ease:",
@@ -964,6 +928,7 @@ SP_STRINGS = {
         "dir_title": "Scan Parties Directory",
         "dir_lead": "Explore upcoming gatherings and historical scan parties from around the world:",
         "filter_all": "All Events",
+        "filter_ongoing": "Ongoing",
         "filter_upcoming": "Upcoming",
         "filter_past": "Past Events",
         "search_placeholder": "🔍 Filter by city, venue, country...",
@@ -983,6 +948,7 @@ SP_STRINGS = {
         "partner_title": "Supported by Fondation de France",
         "partner_desc": "Open Food Facts warmly thanks the <strong>Fondation de France</strong> for its generous support of citizen participatory science, civic engagement, and open food data democratization for healthier and more sustainable food systems.",
         "partner_link_text": "Learn more about Fondation de France &rarr;",
+        "js_ongoing": "Ongoing",
         "js_upcoming": "Upcoming",
         "js_past": "Past Event",
         "js_read_more": "Read full dossier &rarr;",
@@ -1025,57 +991,6 @@ def generate_html(events, lang="en"):
         }
     ]
 
-    sample_products = [
-        {
-            "id": 1,
-            "name": {"fr": "Pâte à tartiner noisettes bio", "de": "Bio-Haselnusscreme", "it": "Crema di nocciole bio", "es": "Crema de avellanas bio", "nl": "Bio hazelnootpasta"}.get(lang, "Organic Hazelnut Chocolate Spread"),
-            "brand": "Bio Terroir",
-            "barcode": "3017620422003",
-            "icon": "🌰",
-            "nutri": "E",
-            "nutriColor": "#ef4444",
-            "nova": "4",
-            "eco": "C",
-            "packaging": {"fr": "Pot en verre & couvercle alu", "de": "Glas & Aludeckel", "it": "Vasetto in vetro & coperchio alluminio", "es": "Tarro de vidrio y tapa aluminio", "nl": "Glazen pot & aluminium deksel"}.get(lang, "Glass Jar & Aluminum Lid")
-        },
-        {
-            "id": 2,
-            "name": {"fr": "Lait d'avoine sans sucre 1L", "de": "Hafermilch ungesüßt 1L", "it": "Latte d'avena senza zucchero 1L", "es": "Bebida de avena sin azúcar 1L", "nl": "Havermelk ongezoet 1L"}.get(lang, "Oat Milk Unsweetened 1L"),
-            "brand": "Green Harvest",
-            "barcode": "7350041864009",
-            "icon": "🥛",
-            "nutri": "A",
-            "nutriColor": "#22c55e",
-            "nova": "1",
-            "eco": "A",
-            "packaging": "Tetra Pak"
-        },
-        {
-            "id": 3,
-            "name": {"fr": "Chocolat noir 85% équitable", "de": "Zartbitterschokolade 85%", "it": "Cioccolato fondente 85%", "es": "Chocolate negro 85%", "nl": "Puur chocolade 85%"}.get(lang, "Artisan Dark Chocolate 85%"),
-            "brand": "Cacao Libre",
-            "barcode": "7613035821102",
-            "icon": "🍫",
-            "nutri": "B",
-            "nutriColor": "#84cc16",
-            "nova": "2",
-            "eco": "B",
-            "packaging": {"fr": "Papier recyclable & alu", "de": "Recyclingpapier & Folie", "it": "Carta riciclabile & foglio alluminio", "es": "Papel reciclable y aluminio", "nl": "Recyclebaar papier & folie"}.get(lang, "Recycled Paper & Foil")
-        },
-        {
-            "id": 4,
-            "name": {"fr": "Kombucha citron pétillant", "de": "Zitronen-Kombucha spritzig", "it": "Kombucha limone frizzante", "es": "Kombucha de limón con gas", "nl": "Kombucha citroen sprankelend"}.get(lang, "Sparkling Lemon Kombucha"),
-            "brand": "Pure Bubbles",
-            "barcode": "3270190201104",
-            "icon": "🍹",
-            "nutri": "B",
-            "nutriColor": "#84cc16",
-            "nova": "3",
-            "eco": "A",
-            "packaging": {"fr": "Bouteille en verre consignée", "de": "Mehrweg-Glasflasche", "it": "Bottiglia di vetro a rendere", "es": "Botella de vidrio retornable", "nl": "Statiegeld glazen fles"}.get(lang, "Returnable Glass Bottle")
-        }
-    ]
-
     checklist_items = [
         {"id": 1, "text": {"fr": "Contacter le magasin ou lieu d'accueil pour convenir de la date", "de": "Geschäft oder Veranstaltungsort für Termin anfragen", "it": "Contattare il negozio o luogo per concordare la data", "es": "Contactar con la tienda o espacio para fijar la fecha", "nl": "Winkel of locatie contacteren voor de datum"}.get(lang, "Contact the store or venue to agree on date and time")},
         {"id": 2, "text": {"fr": "Télécharger les affiches Canva et imprimer la signalétique", "de": "Canva-Plakate herunterladen und Beschilderung drucken", "it": "Scaricare le locandine Canva e stampare i cartelli", "es": "Descargar los carteles de Canva e imprimir señalética", "nl": "Canva-posters downloaden en bewegwijzering printen"}.get(lang, "Download Canva flyers and print welcoming signage")},
@@ -1095,7 +1010,6 @@ def generate_html(events, lang="en"):
         localized_events.append(ec)
     events_json = json.dumps(localized_events, ensure_ascii=False)
     hero_photos_json = json.dumps(hero_photos, ensure_ascii=False)
-    sample_products_json = json.dumps(sample_products, ensure_ascii=False)
     checklist_json = json.dumps(checklist_items, ensure_ascii=False)
 
     return f"""<style>
@@ -1656,151 +1570,6 @@ def generate_html(events, lang="en"):
   line-height: 1.4;
 }}
 
-.sp-sim-box {{
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 18px;
-  padding: 1.75rem;
-  margin: 2rem 0;
-  box-shadow: 0 4px 14px rgba(0,0,0,0.03);
-}}
-.sp-sim-layout {{
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 1.5rem;
-  margin-top: 1.25rem;
-}}
-.sp-shelf-items {{
-  display: flex;
-  flex-direction: column;
-  gap: 0.65rem;
-}}
-.sp-prod-card {{
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
-  border-radius: 10px;
-  padding: 0.85rem 1rem;
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
-  cursor: pointer;
-  transition: all 0.15s ease;
-  text-align: left;
-}}
-.sp-prod-card:hover, .sp-prod-card.active {{
-  background: #fff7ed;
-  border-color: #ea580c;
-  transform: translateX(4px);
-}}
-.sp-prod-emoji {{
-  font-size: 1.8rem;
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
-  padding: 0.35rem 0.55rem;
-}}
-.sp-prod-info h5 {{
-  margin: 0 0 0.15rem;
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: #0f172a;
-}}
-.sp-prod-info p {{
-  margin: 0 0 0.25rem;
-  font-size: 0.8rem;
-  color: #64748b;
-}}
-.sp-prod-ean {{
-  font-family: monospace;
-  font-size: 0.72rem;
-  background: #e2e8f0;
-  padding: 1px 6px;
-  border-radius: 4px;
-  color: #334155;
-}}
-
-.sp-inspector {{
-  background: #0f172a;
-  color: #ffffff;
-  border-radius: 14px;
-  padding: 1.5rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}}
-.sp-inspector-header {{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid #334155;
-  padding-bottom: 0.75rem;
-  margin-bottom: 1rem;
-}}
-.sp-inspector-title {{
-  font-size: 0.95rem;
-  font-weight: 800;
-  color: #ffffff;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}}
-.sp-inspector-prod-title {{
-  font-size: 1.2rem;
-  font-weight: 800;
-  margin: 0 0 0.25rem;
-  color: #ffffff;
-}}
-.sp-inspector-scores {{
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.65rem;
-  margin: 1rem 0;
-}}
-.sp-score-box {{
-  background: #1e293b;
-  border: 1px solid #334155;
-  border-radius: 8px;
-  padding: 0.65rem 0.35rem;
-  text-align: center;
-}}
-.sp-score-label {{
-  font-size: 0.68rem;
-  font-weight: 700;
-  color: #94a3b8;
-  text-transform: uppercase;
-  display: block;
-  margin-bottom: 0.25rem;
-}}
-.sp-score-val {{
-  font-size: 1.15rem;
-  font-weight: 900;
-}}
-.sp-progress-box {{
-  margin-top: 1rem;
-  border-top: 1px solid #334155;
-  padding-top: 0.85rem;
-}}
-.sp-progress-labels {{
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.82rem;
-  margin-bottom: 0.45rem;
-  color: #cbd5e1;
-}}
-.sp-progress-bar-bg {{
-  width: 100%;
-  height: 8px;
-  background: #334155;
-  border-radius: 9999px;
-  overflow: hidden;
-}}
-.sp-progress-bar-fill {{
-  height: 100%;
-  background: #ea580c;
-  width: 0%;
-  transition: width 0.3s ease;
-}}
-
 .sp-kit-grid {{
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -1948,6 +1717,7 @@ def generate_html(events, lang="en"):
   padding: 0.2rem 0.55rem;
   border-radius: 4px;
 }}
+.sp-badge-ongoing {{ background: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; }}
 .sp-badge-upcoming {{ background: #fff7ed; color: #ea580c; border: 1px solid #fed7aa; }}
 .sp-badge-past {{ background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; }}
 .sp-event-date {{
@@ -2030,30 +1800,17 @@ def generate_html(events, lang="en"):
 .sp-partner-badge-col {{
   flex: 0 0 auto;
 }}
-.sp-partner-logo-box {{
-  width: 140px;
-  height: 80px;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
+.sp-partner-logo-link {{
+  display: inline-block;
   border-radius: 12px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 0.5rem;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  line-height: 0;
 }}
-.sp-partner-logo-text {{
-  font-weight: 900;
-  font-size: 1rem;
-  color: #b91c1c;
-  letter-spacing: -0.02em;
-  line-height: 1.1;
-}}
-.sp-partner-logo-sub {{
-  font-size: 0.65rem;
-  color: #475569;
-  font-weight: 600;
+.sp-partner-logo-img {{
+  width: 112px;
+  height: 112px;
+  display: block;
 }}
 .sp-partner-text-col {{
   flex: 1 1 300px;
@@ -2119,8 +1876,6 @@ def generate_html(events, lang="en"):
 </style>
 
 <div class="sp-page">
-  
-  <canvas id="sp-confetti-canvas" style="position: fixed; inset: 0; pointer-events: none; z-index: 99999; width: 100%; height: 100%;"></canvas>
 
   <!-- Top Hero Header -->
   <div class="sp-header">
@@ -2148,9 +1903,6 @@ def generate_html(events, lang="en"):
       </a>
       <a href="#workflows" class="sp-btn sp-btn-secondary">
         {t["btn_workflows"]}
-      </a>
-      <a href="#simulator" class="sp-btn sp-btn-secondary">
-        {t["btn_simulator"]}
       </a>
       <a href="#events" class="sp-btn sp-btn-secondary">
         {t["btn_directory"]}
@@ -2457,87 +2209,6 @@ def generate_html(events, lang="en"):
     </div>
   </div>
 
-  <!-- Interactive Playground Simulator -->
-  <div class="sp-section" id="simulator">
-    <div class="sp-section-center">
-      <div class="sp-badge">{t["sim_badge"]}</div>
-      <h2 class="sp-section-title">{t["sim_title"]}</h2>
-      <p class="sp-section-subtitle">{t["sim_lead"]}</p>
-    </div>
-
-    <div class="sp-sim-box">
-      <div class="sp-sim-layout">
-        <!-- Store Shelf -->
-        <div>
-          <h4 style="font-size: 0.95rem; font-weight: 700; color: #64748b; margin: 0 0 0.75rem; text-transform: uppercase;">
-            {t["sim_shelf_title"]}
-          </h4>
-
-          <div class="sp-shelf-items" id="sp-shelf-container">
-            <!-- Rendered by JS -->
-          </div>
-        </div>
-
-        <!-- Live Database Inspector -->
-        <div class="sp-inspector">
-          <div>
-            <div class="sp-inspector-header">
-              <span class="sp-inspector-title">
-                <span>🚀</span> {t["sim_card_title"]}
-              </span>
-              <span id="sp-sim-time" style="font-size: 0.75rem; color: #94a3b8; font-family: monospace;">Ready</span>
-            </div>
-
-            <div style="display: flex; align-items: center; gap: 0.85rem; margin-bottom: 1rem;">
-              <span id="sp-sim-icon" style="font-size: 2.2rem; background: #1e293b; padding: 0.35rem 0.65rem; border-radius: 8px;">🛒</span>
-              <div>
-                <h3 class="sp-inspector-prod-title" id="sp-sim-title">Sélectionnez un produit</h3>
-                <p id="sp-sim-brand" style="margin: 0; font-size: 0.84rem; color: #94a3b8;">Cliquez sur un article à gauche pour tester le scan</p>
-              </div>
-            </div>
-
-            <div class="sp-inspector-scores">
-              <div class="sp-score-box">
-                <span class="sp-score-label">Nutri-Score</span>
-                <span class="sp-score-val" id="sp-sim-nutri" style="color: #22c55e;">--</span>
-              </div>
-              <div class="sp-score-box">
-                <span class="sp-score-label">Groupe NOVA</span>
-                <span class="sp-score-val" id="sp-sim-nova" style="color: #fb923c;">--</span>
-              </div>
-              <div class="sp-score-box">
-                <span class="sp-score-label">Éco-Score</span>
-                <span class="sp-score-val" id="sp-sim-eco" style="color: #4ade80;">--</span>
-              </div>
-            </div>
-
-            <div style="background: #1e293b; border-radius: 8px; padding: 0.75rem; font-size: 0.78rem; space-y: 0.35rem; color: #cbd5e1;">
-              <div style="display: flex; justify-content: space-between; margin-bottom: 0.25rem;">
-                <span style="color: #94a3b8;">Code-barres (EAN) :</span>
-                <span id="sp-sim-code" style="font-family: monospace; color: #ffffff;">--</span>
-              </div>
-              <div style="display: flex; justify-content: space-between;">
-                <span style="color: #94a3b8;">Emballage :</span>
-                <span id="sp-sim-pkg" style="color: #ffffff;">--</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Progress goal -->
-          <div class="sp-progress-box">
-            <div class="sp-progress-labels">
-              <span>{t["sim_goal_label"]}</span>
-              <strong id="sp-sim-counter" style="color: #ea580c;">0 / 50 scans</strong>
-            </div>
-            <div class="sp-progress-bar-bg">
-              <div id="sp-sim-progress" class="sp-progress-bar-fill"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- Host Toolkit & Marketing Resources -->
   <div class="sp-section" id="marketing">
     <div class="sp-section-center">
@@ -2641,6 +2312,7 @@ def generate_html(events, lang="en"):
     <div class="sp-dir-controls">
       <div class="sp-filter-tabs">
         <button type="button" class="sp-filter-tab active" id="tab-all" onclick="filterSpEvents('all')">{t["filter_all"]}</button>
+        <button type="button" class="sp-filter-tab" id="tab-ongoing" onclick="filterSpEvents('ongoing')">{t["filter_ongoing"]}</button>
         <button type="button" class="sp-filter-tab" id="tab-upcoming" onclick="filterSpEvents('upcoming')">{t["filter_upcoming"]}</button>
         <button type="button" class="sp-filter-tab" id="tab-past" onclick="filterSpEvents('past')">{t["filter_past"]}</button>
       </div>
@@ -2700,11 +2372,8 @@ def generate_html(events, lang="en"):
   <!-- Dedicated Supporting Partner Section: Fondation de France -->
   <div class="sp-partner-section">
     <div class="sp-partner-badge-col">
-      <a href="https://www.fondationdefrance.org/" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-        <div class="sp-partner-logo-box">
-          <span class="sp-partner-logo-text">Fondation<br/>de France</span>
-          <span class="sp-partner-logo-sub">Toutes les envies d'agir</span>
-        </div>
+      <a href="https://www.fondationdefrance.org/" target="_blank" rel="noopener noreferrer" class="sp-partner-logo-link">
+        <img src="/images/texts/fondation-de-france.svg" alt="Fondation de France" class="sp-partner-logo-img" width="112" height="112" loading="lazy" />
       </a>
     </div>
 
@@ -2726,11 +2395,9 @@ def generate_html(events, lang="en"):
 <script>
 const SP_EVENTS = {events_json};
 const SP_HERO_PHOTOS = {hero_photos_json};
-const SP_SAMPLE_PRODUCTS = {sample_products_json};
 const SP_CHECKLIST = {checklist_json};
 
 let spCurrentFilter = "all";
-let spSimScans = 0;
 let spCheckedTasks = new Set();
 
 function switchSpHeroPhoto(index) {{
@@ -2756,67 +2423,6 @@ function switchSpHeroPhoto(index) {{
       else thumb.classList.remove("active");
     }}
   }});
-}}
-
-function renderSpSimulator() {{
-  const container = document.getElementById("sp-shelf-container");
-  if (!container) return;
-
-  container.innerHTML = SP_SAMPLE_PRODUCTS.map(p => `
-    <div class="sp-prod-card" onclick="scanSpProduct(${{p.id}})" id="sp-prod-${{p.id}}">
-      <span class="sp-prod-emoji">${{p.icon}}</span>
-      <div class="sp-prod-info">
-        <h5>${{p.name}}</h5>
-        <p>${{p.brand}}</p>
-        <span class="sp-prod-ean">${{p.barcode}}</span>
-      </div>
-      <span style="margin-left: auto; font-size: 0.78rem; font-weight: 700; color: #ea580c;">
-        {t["sim_scan_btn"]}
-      </span>
-    </div>
-  `).join("");
-
-  scanSpProduct(1);
-}}
-
-function scanSpProduct(id) {{
-  const item = SP_SAMPLE_PRODUCTS.find(p => p.id === id);
-  if (!item) return;
-
-  spSimScans++;
-
-  SP_SAMPLE_PRODUCTS.forEach(p => {{
-    const el = document.getElementById("sp-prod-" + p.id);
-    if (el) {{
-      if (p.id === id) el.classList.add("active");
-      else el.classList.remove("active");
-    }}
-  }});
-
-  document.getElementById("sp-sim-icon").innerText = item.icon;
-  document.getElementById("sp-sim-title").innerText = item.name;
-  document.getElementById("sp-sim-brand").innerText = item.brand;
-  document.getElementById("sp-sim-code").innerText = item.barcode;
-  document.getElementById("sp-sim-pkg").innerText = item.packaging;
-  
-  const nutriEl = document.getElementById("sp-sim-nutri");
-  nutriEl.innerText = item.nutri;
-  nutriEl.style.color = item.nutriColor;
-
-  document.getElementById("sp-sim-nova").innerText = "Groupe " + item.nova;
-  document.getElementById("sp-sim-eco").innerText = "Classe " + item.eco;
-
-  const now = new Date();
-  document.getElementById("sp-sim-time").innerText = now.toLocaleTimeString();
-
-  const target = 50;
-  const current = Math.min(spSimScans * 10, target);
-  const pct = Math.min((current / target) * 100, 100);
-
-  document.getElementById("sp-sim-counter").innerText = current + " / " + target + " scans";
-  document.getElementById("sp-sim-progress").style.width = pct + "%";
-
-  triggerSpConfetti();
 }}
 
 function renderSpChecklist() {{
@@ -2847,9 +2453,6 @@ function updateSpChecklistProgress() {{
   if (el) {{
     el.innerText = spCheckedTasks.size + " / " + SP_CHECKLIST.length + " complétées";
   }}
-  if (spCheckedTasks.size === SP_CHECKLIST.length && SP_CHECKLIST.length > 0) {{
-    triggerSpConfetti();
-  }}
 }}
 
 function renderSpEvents(filter = "all", searchQuery = "") {{
@@ -2859,6 +2462,7 @@ function renderSpEvents(filter = "all", searchQuery = "") {{
   const q = (searchQuery || "").toLowerCase().trim();
 
   const filtered = SP_EVENTS.filter(e => {{
+    if (filter === "ongoing" && e.type !== "ongoing") return false;
     if (filter === "upcoming" && e.type !== "upcoming") return false;
     if (filter === "past" && e.type !== "past") return false;
     if (q) {{
@@ -2881,8 +2485,8 @@ function renderSpEvents(filter = "all", searchQuery = "") {{
     <div class="sp-event-card">
       <div>
         <div class="sp-event-top">
-          <span class="sp-event-badge ${{e.type === 'upcoming' ? 'sp-badge-upcoming' : 'sp-badge-past'}}">
-            ${{e.type === 'upcoming' ? '{t["js_upcoming"]}' : '{t["js_past"]}'}}
+          <span class="sp-event-badge ${{e.type === 'ongoing' ? 'sp-badge-ongoing' : (e.type === 'upcoming' ? 'sp-badge-upcoming' : 'sp-badge-past')}}">
+            ${{e.type === 'ongoing' ? '{t["js_ongoing"]}' : (e.type === 'upcoming' ? '{t["js_upcoming"]}' : '{t["js_past"]}')}}
           </span>
           <span class="sp-event-date">📅 ${{e.date}}</span>
         </div>
@@ -2914,7 +2518,7 @@ function renderSpEvents(filter = "all", searchQuery = "") {{
 
 function filterSpEvents(tab) {{
   spCurrentFilter = tab;
-  ['all', 'upcoming', 'past'].forEach(t => {{
+  ['all', 'ongoing', 'upcoming', 'past'].forEach(t => {{
     const el = document.getElementById("tab-" + t);
     if (el) {{
       if (t === tab) el.classList.add('active');
@@ -2930,72 +2534,13 @@ function searchSpEvents() {{
   renderSpEvents(spCurrentFilter, search ? search.value : "");
 }}
 
-
-function triggerSpConfetti() {{
-  const canvas = document.getElementById('sp-confetti-canvas');
-  if (!canvas) return;
-  const ctx = canvas.getContext('2d');
-  if (!ctx) return;
-
-  const dpr = window.devicePixelRatio || 1;
-  const width = window.innerWidth;
-  const height = window.innerHeight;
-
-  canvas.width = width * dpr;
-  canvas.height = height * dpr;
-  ctx.scale(dpr, dpr);
-
-  const particles = [];
-  const colors = ['#ea580c', '#16a34a', '#0284c7', '#7c3aed', '#f59e0b'];
-
-  for (let i = 0; i < 25; i++) {{
-    particles.push({{
-      x: width * 0.7 + (Math.random() - 0.5) * 80,
-      y: height * 0.6 + (Math.random() - 0.5) * 40,
-      vx: (Math.random() - 0.5) * 8,
-      vy: Math.random() * -6 - 3,
-      size: Math.random() * 7 + 4,
-      color: colors[Math.floor(Math.random() * colors.length)],
-      alpha: 1
-    }});
-  }}
-
-  function animate() {{
-    ctx.clearRect(0, 0, width, height);
-    let active = false;
-
-    particles.forEach(p => {{
-      p.x += p.vx;
-      p.y += p.vy;
-      p.vy += 0.25;
-      p.alpha -= 0.02;
-
-      if (p.alpha > 0) {{
-        active = true;
-        ctx.save();
-        ctx.globalAlpha = Math.max(0, p.alpha);
-        ctx.fillStyle = p.color;
-        ctx.fillRect(p.x, p.y, p.size, p.size);
-        ctx.restore();
-      }}
-    }});
-
-    if (active) requestAnimationFrame(animate);
-    else ctx.clearRect(0, 0, width, height);
-  }}
-
-  animate();
-}}
-
 // Initialize
 if (document.readyState === 'loading') {{
   document.addEventListener('DOMContentLoaded', () => {{
-    renderSpSimulator();
     renderSpChecklist();
     renderSpEvents('all');
   }});
 }} else {{
-  renderSpSimulator();
   renderSpChecklist();
   renderSpEvents('all');
 }}
@@ -3018,11 +2563,12 @@ def compile_scan_parties(check_only=False, verbose=True):
             print(f"  - {e}")
         return False
 
+    ongoing_count = sum(1 for e in items if e.get("type") == "ongoing")
     upcoming_count = sum(1 for e in items if e.get("type") == "upcoming")
     past_count = sum(1 for e in items if e.get("type") == "past")
 
     if verbose:
-        print(f"✅ Validated {len(items)} scan parties (Upcoming: {upcoming_count}, Past: {past_count})")
+        print(f"✅ Validated {len(items)} scan parties (Ongoing: {ongoing_count}, Upcoming: {upcoming_count}, Past: {past_count})")
 
     if check_only:
         return True

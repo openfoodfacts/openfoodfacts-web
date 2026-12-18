@@ -32,7 +32,7 @@ jobs:
           python-version: '3.x'
 
       - name: Sync knowledge panels
-        uses: crowdin/github-action@v3.6.0
+        uses: crowdin/github-action@v3.6.1
         with:
           upload_sources: true
           upload_translations: false
@@ -52,7 +52,7 @@ jobs:
 
       - name: Upload cleaned translations to Crowdin (manual re-upload only)
         if: github.event_name == 'workflow_dispatch' && inputs.reupload_clean_translations == true
-        uses: crowdin/github-action@v3.6.0
+        uses: crowdin/github-action@v3.6.1
         with:
           upload_sources: true
           upload_translations: true
@@ -72,7 +72,7 @@ jobs:
           git clean -fd lang/
 
       - name: Sync static pages
-        uses: crowdin/github-action@v3.6.0
+        uses: crowdin/github-action@v3.6.1
         with:
           upload_sources: true
           upload_translations: false
