@@ -3,10 +3,13 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/actions-lock.yml':
+        - 'actions/checkout@v7.0.1'
     '.github/workflows/auto-assign-pr.yml':
-        - 'toshimaru/auto-author-assign@v3.1.1'
+        - 'actions/github-script@v9.0.0'
     '.github/workflows/build-knowledge-panels.yml':
         - 'actions/checkout@v7.0.1'
+        - 'actions/setup-python@v7.1.0'
         - 'mskri/check-uncommitted-changes-action@v1.0.1'
         - 'peter-evans/create-pull-request@v8.1.3'
     '.github/workflows/check_includes.yml':
@@ -103,6 +106,16 @@ workflows:
         - 'actions/github-script@v9.0.0'
         - 'actions/setup-python@v7.1.0'
         - 'peter-evans/create-pull-request@v8.1.3'
+    '.github/workflows/reuse-odbl-check.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'actions/create-github-app-token@v3.4.0'
+        - 'actions/github-script@v9.0.0'
+        - 'google-github-actions/run-gemini-cli@v0.1.22'
+    '.github/workflows/reuse-pr-rebase.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'actions/create-github-app-token@v3.4.0'
+        - 'actions/github-script@v9.0.0'
+        - 'actions/setup-python@v7.1.0'
     '.github/workflows/reuses-ci.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
@@ -234,8 +247,3 @@ dependencies:
         commit: 'sha1-4dc6a2eaa28d93d9006234eba20f1ae71db6dced'
         owner_id: 1080923
         repo_id: 191163758
-    'toshimaru/auto-author-assign@v3.1.1':
-        ref: 'v3.1.1'
-        commit: 'sha1-415448809ea5ba0e171b251632720b009df3d8d6'
-        owner_id: 803398
-        repo_id: 255515795

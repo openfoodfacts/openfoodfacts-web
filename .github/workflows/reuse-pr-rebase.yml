@@ -40,14 +40,14 @@ jobs:
       - name: Generate GitHub App Token
         id: generate_token
         if: ${{ vars.APP_ID }}
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # ratchet:actions/create-github-app-token@v2
+        uses: actions/create-github-app-token@v3.4.0
         with:
           app-id: ${{ vars.APP_ID }}
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
 
       - name: Inspect Pull Request
         id: pr
-        uses: actions/github-script@v9
+        uses: actions/github-script@v9.0.0
         with:
           github-token: ${{ steps.generate_token.outputs.token || secrets.GITHUB_TOKEN }}
           script: |
@@ -112,14 +112,14 @@ jobs:
 
       - name: Checkout repository
         if: steps.pr.outputs.should_run == 'true'
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
           token: ${{ steps.generate_token.outputs.token || secrets.GITHUB_TOKEN }}
 
       - name: Set up Python
         if: steps.pr.outputs.should_run == 'true'
-        uses: actions/setup-python@v7
+        uses: actions/setup-python@v7.1.0
         with:
           python-version: "3.11"
 
@@ -205,7 +205,7 @@ jobs:
 
       - name: Comment on PR and clean up conflict label
         if: steps.pr.outputs.should_run == 'true' && always()
-        uses: actions/github-script@v9
+        uses: actions/github-script@v9.0.0
         with:
           github-token: ${{ steps.generate_token.outputs.token || secrets.GITHUB_TOKEN }}
           script: |
