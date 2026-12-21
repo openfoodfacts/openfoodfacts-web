@@ -26,3 +26,12 @@ Price scraping is a considered option in a future version of Open Prices, but it
 Price information is of paramount importance to understand food systems. It’s a key factor in understanding the cost of food and to promote healthier diets. Opening price data is a way to make it easier for researchers, journalists, and citizens to have a better understanding of how food prices vary geographically and in time.
 
 ---
+
+## Should mandatory taxes be added as part of product price?
+
+Yes, they should be counted as part of product price. So if you have some product for 9.5$ and 0.4$ tax for it, then you should add one 9.9$ price. Relevant discussion on forum: https://forum.openfoodfacts.org/t/open-prices-should-be-bottle-and-other-taxes-added-to-product-prices/2140/
+
+
+*Sources:* https://forum.openfoodfacts.org/t/open-prices-should-be-bottle-and-other-taxes-added-to-product-prices/2140/
+
+---
