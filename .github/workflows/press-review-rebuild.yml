@@ -1,15 +1,9 @@
 name: "Press Review: Rebuild Catalog & Pages"
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'data/press-review/**'
-      - 'scripts/compile_press_review.py'
-      - 'scripts/generate_press_review.py'
-      - 'scripts/generate_country_presskits.py'
-      - 'scripts/generate_press_hub.py'
+  schedule:
+    # Run twice daily (02:26 and 14:26 UTC) to avoid merge conflicts on compiled outputs
+    - cron: '26 2,14 * * *'
   workflow_dispatch:
 
 permissions:
