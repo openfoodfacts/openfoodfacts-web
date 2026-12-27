@@ -1,12 +1,9 @@
 name: "FAQ: Rebuild Catalog & Pages"
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'data/faq/**'
-      - 'scripts/compile_faq.py'
+  schedule:
+    # Run twice daily (02:12 and 14:12 UTC) to avoid merge conflicts on compiled outputs
+    - cron: '12 2,14 * * *'
   workflow_dispatch:
 
 permissions:

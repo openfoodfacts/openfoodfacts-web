@@ -1,12 +1,9 @@
 name: "Useful Queries: Rebuild Catalog & Pages"
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'data/queries/**'
-      - 'scripts/compile_queries.py'
+  schedule:
+    # Run twice daily (02:19 and 14:19 UTC) to avoid merge conflicts on compiled outputs
+    - cron: '19 2,14 * * *'
   workflow_dispatch:
 
 permissions:

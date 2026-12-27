@@ -1,12 +1,9 @@
 name: "Scan Parties: Rebuild Catalog & Pages"
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'data/scan_parties/**'
-      - 'scripts/compile_scan_parties.py'
+  schedule:
+    # Run twice daily (02:40 and 14:40 UTC) to avoid merge conflicts on compiled outputs
+    - cron: '40 2,14 * * *'
   workflow_dispatch:
 
 permissions:

@@ -1,13 +1,9 @@
 name: "Reuses: Rebuild Catalog & Pages"
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'data/reuses/**'
-      - 'scripts/compile_reuses.py'
-      - 'scripts/generate_showcase.py'
+  schedule:
+    # Run twice daily (02:05 and 14:05 UTC) to avoid merge conflicts on compiled outputs
+    - cron: '5 2,14 * * *'
   workflow_dispatch:
 
 permissions:

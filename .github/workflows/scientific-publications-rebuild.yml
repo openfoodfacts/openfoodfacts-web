@@ -1,12 +1,9 @@
 name: "Scientific Publications: Rebuild Catalog & Pages"
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'data/scientific_publications/**'
-      - 'scripts/build_scientific_publications.py'
+  schedule:
+    # Run twice daily (02:47 and 14:47 UTC) to avoid merge conflicts on compiled outputs
+    - cron: '47 2,14 * * *'
   workflow_dispatch:
 
 permissions:
