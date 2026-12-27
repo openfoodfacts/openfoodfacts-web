@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.16.0](https://github.com/openfoodfacts/openfoodfacts-web/compare/v1.15.0...v1.16.0) (2026-12-27)
+
+
+### Features
+
+* Create sample "Category" knowledge panels for Open Pet Food Facts ([#662](https://github.com/openfoodfacts/openfoodfacts-web/issues/662)) ([2aa30a0](https://github.com/openfoodfacts/openfoodfacts-web/commit/2aa30a06b612bd8f94ab219e782ad2c365f6a23b))
+
+
+### Bug Fixes
+
+* **ci:** fallback to title prefix for reuse issues and raise Gemini CLI timeouts ([#1195](https://github.com/openfoodfacts/openfoodfacts-web/issues/1195)) ([be64c6f](https://github.com/openfoodfacts/openfoodfacts-web/commit/be64c6f53b846bbee8080a374972e51c9f7f3971))
+* **reuses:** update InTolerApp website to intoler.app ([#1228](https://github.com/openfoodfacts/openfoodfacts-web/issues/1228)) ([da1de19](https://github.com/openfoodfacts/openfoodfacts-web/commit/da1de19b6be2af31952675850179c81d8bcdf6e3))
+* use the existing FAQ label on issue forms ([#1153](https://github.com/openfoodfacts/openfoodfacts-web/issues/1153)) ([2b05983](https://github.com/openfoodfacts/openfoodfacts-web/commit/2b05983bf2ddf84500e6a561a819bf509d6d9909))
+
 ## [1.15.0](https://github.com/openfoodfacts/openfoodfacts-web/compare/v1.14.0...v1.15.0) (2026-12-08)
 
 
